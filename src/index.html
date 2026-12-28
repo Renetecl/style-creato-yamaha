@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Yamaha Style Creator Studio PRO — do Rene · PSR-S670 · V11</title>
+<title>Yamaha Style Creator Studio PRO — do Rene · PSR-S670 · V12</title>
 <style>
 :root{--bg:#070b16;--panel:#10182b;--panel2:#16213a;--line:#2a3a5f;--gold:#e8b64c;--gold2:#f6d488;--txt:#eef2ff;--mut:#9fb0d0;--blue:#2f6fed;--red:#e05252;--green:#43c465}
 *{box-sizing:border-box}body{margin:0;font-family:Segoe UI,Arial,sans-serif;background:radial-gradient(1000px 500px at 80% -10%,#1c2c55,transparent),var(--bg);color:var(--txt)}
@@ -8846,5 +8846,241 @@ else setTimeout(initV11,50);
 window.__v11={setLayout:setLayout,refreshInspector:refreshInspector,sectionBpm:sectionBpm};
 })();
 </script>
+<style id="v12css">
+/* ===== V12: workstation densa em paineis (organizacao da foto, identidade do Rene) ===== */
+body.v12{height:100vh;overflow:hidden;display:flex;flex-direction:column;font-size:12px}
+body.v12 header{flex:0 0 auto;padding:3px 8px;gap:5px;flex-wrap:nowrap;overflow-x:auto}
+body.v12 .logo{font-size:13.5px;white-space:nowrap}
+body.v12 .logo small{font-size:9.5px}
+body.v12 .topbtn{min-width:52px;min-height:32px;font-size:11px;padding:3px 6px;border-radius:5px}
+body.v12 button,body.v12 select,body.v12 input{font-size:12px;padding:4px 7px;border-radius:5px}
+body.v12 #strip2{flex:0 0 auto;padding:3px 8px;gap:6px;flex-wrap:nowrap;overflow-x:auto}
+body.v12 #strip2 .grp{padding:2px 7px;border-radius:6px}
+body.v12 .tbtn{width:34px;height:32px;font-size:14px;border-radius:6px}
+body.v12 #playBtn{width:46px;height:36px;font-size:17px}
+body.v12 #stopBtn,body.v12 #recTopBtn{width:36px;height:36px}
+body.v12 #bpm{width:62px!important;font-size:17px;padding:1px}
+body.v12 #posDisplay{font-size:15px;min-width:92px}
+body.v12 #studioChord{font-size:16px;min-width:66px;padding:1px 7px}
+body.v12 .layout{flex:1 1 auto;min-height:0;display:grid;grid-template-columns:var(--v12left,168px) 172px minmax(0,1fr) var(--v12right,292px);grid-template-rows:minmax(0,1fr);gap:4px;padding:4px;max-width:none;margin:0;width:100%}
+body.v12 .v11split{display:none}
+body.v12 aside.panel,body.v12 #trackCtl,body.v12 main.panel,body.v12 #inspectorV11{min-height:0;overflow:auto;border-radius:5px;padding:6px}
+body.v12 main.panel{overflow:hidden;display:flex;flex-direction:column}
+body.v12 #inspectorV11{display:flex;flex-direction:column}
+body.v12 h2{font-size:12px;margin:1px 0 6px;letter-spacing:.05em;text-transform:uppercase}
+body.v12 h3{font-size:12px}
+body.v12 .secbtn{font-size:12px;padding:4px 7px;margin:2px 0;border-radius:4px}
+body.v12 .group{font-size:10px;margin:8px 0 2px}
+body.v12 .tabs{gap:3px;margin-bottom:5px}
+body.v12 .tabs button{padding:3px 7px;font-size:11.5px}
+body.v12 .trackrow{grid-template-columns:132px 1fr;gap:5px;margin:3px 0}
+body.v12 .trackhead{padding:4px 6px;border-radius:4px;font-size:12px}
+body.v12 canvas.arr{height:32px;border-radius:4px}
+body.v12 .mut{font-size:11.5px}
+body.v12 .drawer{position:absolute;inset:36px 0 0 0;z-index:30;border-radius:0}
+body.v12 footer#statusbar{flex:0 0 auto;font-size:11px;padding:2px 8px}
+/* faixa inferior: mini-mixer a esquerda + MIXER grande dominante centro-direita */
+#v12bottom{display:none}
+body.v12 #v12bottom{display:flex;flex:0 0 auto;gap:4px;padding:0 4px 4px;align-items:stretch}
+body.v12 #bottomMixer{flex:1 1 auto;min-width:0;margin:0;padding:5px 8px;border-radius:5px}
+body.v12 #bmStrips{display:flex;gap:4px;overflow-x:auto;align-items:stretch}
+body.v12 .bmStrip{flex:1 1 0;min-width:104px;padding:5px 6px;border-radius:5px;display:flex;flex-direction:column}
+body.v12 .bmStrip .nm{font-size:11.5px;font-weight:800;cursor:pointer;white-space:nowrap;overflow:hidden}
+body.v12 .bmStrip .vc{font-size:10.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+body.v12 .v12fx{display:grid;grid-template-columns:1fr 1fr;gap:1px 6px;margin:4px 0}
+body.v12 .v12fx label{font-size:9.5px;gap:0}
+body.v12 .v12fx input[type=range]{width:100%;height:12px;margin:0}
+body.v12 .v12fx .fxv{font-size:9.5px;text-align:right}
+body.v12 .faderWrap{display:flex;align-items:flex-end;gap:4px;flex:1}
+body.v12 .bmStrip input[type=range].fader{writing-mode:vertical-lr;direction:rtl;width:22px;height:104px;flex:0 0 auto}
+body.v12 .bmMeter{width:10px;height:104px}
+body.v12 .bmStrip input[type=range].pan{width:100%;height:14px}
+body.v12 .smbtns button{padding:1px 8px;font-size:11px}
+#miniMixerV12{display:none}
+body.v12 #miniMixerV12{display:flex;flex-direction:column;flex:0 0 var(--v12mini,340px);border-radius:5px;padding:5px 7px;overflow:hidden}
+#miniMixerV12 h2{margin:0 0 4px}
+#miniStripsV12{display:flex;gap:3px;flex:1;align-items:stretch;overflow-x:auto}
+.miniStripV12{flex:1 1 0;min-width:34px;display:flex;flex-direction:column;align-items:center;gap:2px;padding:3px 1px;border-radius:4px;cursor:pointer}
+.miniStripV12 .mn{font-size:9px;font-weight:800;writing-mode:vertical-rl;max-height:52px;overflow:hidden}
+.miniStripV12 input[type=range]{writing-mode:vertical-lr;direction:rtl;width:16px;height:64px}
+.miniStripV12 .mv{font-size:9px}
+/* inspetor denso estilo lista de parametros */
+body.v12 .v11tabs button{padding:3px 6px;font-size:11px}
+body.v12 .v11kv{grid-template-columns:84px 1fr;font-size:12px;gap:3px 7px}
+body.v12 .v11trackrow{padding:3px 6px;margin:2px 0;font-size:12px;border-radius:4px}
+/* ===== paleta teal/ciano da foto (padrao V12) ===== */
+body.v12.teal{background:#03141a;color:#dff6f3}
+body.v12.teal header{background:linear-gradient(180deg,#07222b,#04161d);border-bottom:1px solid #0f4a55}
+body.v12.teal #strip2{background:#04161d;border-bottom:1px solid #0f3d47}
+body.v12.teal #strip2 .grp{background:#06202a;border-color:#0f3d47}
+body.v12.teal .layout{background:#03141a}
+body.v12.teal .panel,body.v12.teal #inspectorV11,body.v12.teal #bottomMixer,body.v12.teal #miniMixerV12{background:linear-gradient(180deg,#07222b,#041a21);border:1px solid #0f3d47}
+body.v12.teal button,body.v12.teal select,body.v12.teal input{background:#06202a;color:#dff6f3;border-color:#14505e}
+body.v12.teal button:hover{border-color:#19d3c5}
+body.v12.teal .topbtn.active,body.v12.teal .tabs button.active,body.v12.teal .seg button.active,body.v12.teal .bmTab.active,body.v12.teal .v11tabs button.active{background:#0e8f86;color:#fff}
+body.v12.teal button.primary,body.v12.teal #playBtn{background:linear-gradient(180deg,#17c9b8,#0a7d74);color:#fff;border-color:#19d3c5}
+body.v12.teal .logo,body.v12.teal h2,body.v12.teal h3,body.v12.teal aside.panel h2,body.v12.teal #trackCtl h2,body.v12.teal #inspectorV11 h2,body.v12.teal #bottomMixer .bmHead b,body.v12.teal .group,body.v12.teal th{color:#3fe8d8}
+body.v12.teal .logo small,body.v12.teal .mut,body.v12.teal label{color:#8fc7c2}
+body.v12.teal .secbtn{background:#06202a;border-color:#0f3d47}
+body.v12.teal .secbtn.active{background:linear-gradient(90deg,rgba(25,211,197,.34),rgba(25,211,197,.07));border-color:#19d3c5;border-left:4px solid #19d3c5;color:#fff}
+body.v12.teal .card,body.v12.teal .scrollbox,body.v12.teal .trackhead,body.v12.teal .strip,body.v12.teal .bmStrip,body.v12.teal .miniStripV12{background:#06202a;border-color:#0f3d47}
+body.v12.teal .trackhead.sel,body.v12.teal .bmStrip.sel,body.v12.teal .v11trackrow.sel,body.v12.teal .miniStripV12.sel{outline:2px solid #19d3c5}
+body.v12.teal canvas.arr,body.v12.teal #arrangeWrap,body.v12.teal #pianoWrap{background:#03181f;border-color:#0f3d47}
+body.v12.teal #playhead{background:#19d3c5;box-shadow:0 0 9px #19d3c5}
+body.v12.teal #bpm,body.v12.teal #posDisplay,body.v12.teal #studioChord{color:#3fe8d8;border-color:#19d3c5;background:#04202a}
+body.v12.teal .badge{background:#0a3540;color:#3fe8d8}
+body.v12.teal .bmMeterFill{background:linear-gradient(0deg,#19d3c5 0%,#3ddc84 62%,#ffb020 85%,#ff5252 100%)}
+body.v12.teal input[type=range]{accent-color:#19d3c5}
+body.v12.teal .drawer{background:linear-gradient(180deg,#07222b,#041a21);border-color:#19d3c5}
+body.v12.teal footer#statusbar{background:#04161d;border-top:1px solid #0f3d47}
+body.v12.teal ::-webkit-scrollbar-thumb{background:#14505e}
+body.v12.teal ::-webkit-scrollbar-track{background:#04161d}
+@media(max-width:1250px){body.v12 .layout{grid-template-columns:148px 150px minmax(0,1fr) 248px}body.v12 #miniMixerV12{flex-basis:280px}}
+@media(max-height:800px){body.v12 .bmStrip input[type=range].fader,body.v12 .bmMeter{height:72px}.miniStripV12 input[type=range]{height:44px}}
+</style>
+<script>
+(function(){
+"use strict";
+var KEY="yscsLayoutV12",PKEY="yscsPaletaV12";
+function $(id){return document.getElementById(id)}
+function savedMode(){try{return localStorage.getItem(KEY)||"v12"}catch(e){return "v12"}}
+function savedPaleta(){try{return localStorage.getItem(PKEY)||"teal"}catch(e){return "teal"}}
+var bottomHome=null;
+function ensureBottom(){
+ var bm=$("bottomMixer");if(!bm)return null;
+ var wrap=$("v12bottom");
+ if(!wrap){wrap=document.createElement("div");wrap.id="v12bottom";
+  var mini=document.createElement("section");mini.id="miniMixerV12";mini.className="panel";
+  mini.innerHTML="<h2>Mini-mixer · pistas 9–16</h2><div id='miniStripsV12'></div>";
+  wrap.appendChild(mini);
+  bm.parentNode.insertBefore(wrap,bm);
+  bottomHome={parent:bm.parentNode,next:bm.nextSibling};}
+ if(bm.parentNode!==wrap)wrap.appendChild(bm);
+ return wrap;
+}
+function restoreBottom(){
+ var bm=$("bottomMixer"),wrap=$("v12bottom");
+ if(bm&&bottomHome&&bm.parentNode===wrap){
+  if(bottomHome.next)bottomHome.parent.insertBefore(bm,bottomHome.next);
+  else bottomHome.parent.appendChild(bm);}
+}
+var FX=[["eqLow","EQ grav"],["eqMid","EQ méd"],["eqHigh","EQ agud"],["cutoff","Filtro"],["reverb","Reverb"],["chorus","Chorus"],["dsp","DSP"],["resonance","Resson"]];
+function decorateStrips(){
+ if(!document.body.classList.contains("v12")||typeof project==="undefined"||!project)return;
+ var strips=document.querySelectorAll("#bmStrips .bmStrip");
+ var tracks=(typeof TRACKS!=="undefined")?TRACKS.filter(function(t){
+   return (typeof mixerMode!=="undefined"&&mixerMode==="apoio")?t.support:!t.support;}):[];
+ strips.forEach(function(d,i){
+  if(d.classList.contains("master")||d.querySelector(".v12fx"))return;
+  var t=tracks[i];if(!t)return;
+  var st=project.tracks[t.id];if(!st)return;
+  var box=document.createElement("div");box.className="v12fx";
+  FX.forEach(function(f){
+   var lab=document.createElement("label");
+   var val=st[f[0]]==null?(f[0]==="cutoff"?110:f[0]==="reverb"?40:0):st[f[0]];
+   lab.innerHTML="<span>"+f[1]+" <span class='fxv'>"+val+"</span></span>";
+   var inp=document.createElement("input");inp.type="range";inp.min=0;inp.max=127;inp.value=val;
+   inp.title=f[1]+" — "+t.name+" (MIDI, vai no projeto/MIDI/STY)";
+   inp.oninput=function(){st[f[0]]=+inp.value;
+     lab.querySelector(".fxv").textContent=inp.value;
+     if(typeof autosave==="function")autosave();
+     if(typeof updateTrackControl==="function")updateTrackControl();};
+   lab.appendChild(inp);box.appendChild(lab);});
+  var fw=d.querySelector(".faderWrap");
+  if(fw)d.insertBefore(box,fw);else d.appendChild(box);
+ });
+ renderMini();
+}
+function miniSig(){
+ return TRACKS.filter(function(t){return !t.support}).map(function(t){
+  var st=project.tracks[t.id]||{};return t.id+":"+st.volume+":"+(t.id===currentTrack?1:0)}).join("|");}
+function renderMini(){
+ var box=$("miniStripsV12");
+ if(!box||typeof project==="undefined"||!project||typeof TRACKS==="undefined")return;
+ var sig=miniSig();
+ if(box.dataset.sig===sig)return;box.dataset.sig=sig;
+ box.innerHTML="";
+ TRACKS.filter(function(t){return !t.support}).forEach(function(t){
+  var st=project.tracks[t.id];if(!st)return;
+  var d=document.createElement("div");
+  d.className="miniStripV12"+(t.id===currentTrack?" sel":"");
+  d.style.borderTop="4px solid "+(typeof trackColor==="function"?trackColor(t):"#19d3c5");
+  d.title=t.name+" — clique seleciona a pista";
+  d.innerHTML="<span class='mn'>"+t.name.split(" · ")[0]+"</span>";
+  var inp=document.createElement("input");inp.type="range";inp.min=0;inp.max=127;inp.value=st.volume;
+  inp.title="Volume "+t.name;
+  var val=document.createElement("span");val.className="mv";val.textContent=st.volume;
+  inp.onclick=function(e){e.stopPropagation()};
+  inp.oninput=function(){st.volume=+inp.value;val.textContent=inp.value;
+    box.dataset.sig=miniSig();
+    if(typeof autosave==="function")autosave();
+    if(typeof updateTrackControl==="function")updateTrackControl();};
+  inp.onchange=function(){if(typeof renderBottomMixer==="function")renderBottomMixer();};
+  d.onclick=function(){if(typeof selectTrackV3==="function")selectTrackV3(t.id);else currentTrack=t.id;renderMini();};
+  d.appendChild(inp);d.appendChild(val);box.appendChild(d);});
+}
+function applyMode(mode){
+ document.body.classList.toggle("v12",mode==="v12");
+ document.body.classList.toggle("teal",mode==="v12"&&savedPaleta()==="teal");
+ if(mode==="v12"){ensureBottom();
+   if(window.__v11&&window.__v11.setLayout)window.__v11.setLayout("v11");
+   document.body.classList.add("v12");
+   document.body.classList.toggle("teal",savedPaleta()==="teal");
+ }else{restoreBottom();
+   if(window.__v11&&window.__v11.setLayout)window.__v11.setLayout(mode);}
+ try{localStorage.setItem(KEY,mode)}catch(e){}
+ var b=$("btnLayoutV12");
+ if(b)b.textContent=mode==="v12"?"🗂 Layout V12 (foto)":"🗂 Layout "+mode.toUpperCase();
+ var sel=$("v11LayoutSel");if(sel)sel.value=mode;
+ if(typeof renderArrange==="function")renderArrange();
+ if(typeof renderBottomMixer==="function")renderBottomMixer();
+ setTimeout(decorateStrips,60);
+}
+function buildButtons(){
+ var header=document.querySelector("header");if(!header||$("btnLayoutV12"))return;
+ var b=document.createElement("button");b.id="btnLayoutV12";b.className="topbtn";
+ b.title="Alternar: V12 organizado como a foto → V11 → V10";
+ b.onclick=function(){
+   var cur=savedMode();
+   var next=cur==="v12"?"v11":(cur==="v11"?"v10":"v12");
+   applyMode(next);
+   if(typeof statusMsg==="function")statusMsg(
+     next==="v12"?"Layout V12: painéis como a foto — mixer grande no centro, inspetor à direita, mini-mixer embaixo à esquerda.":
+     "Layout "+next.toUpperCase()+" restaurado. Funções e projetos não mudam.","ok");};
+ header.appendChild(b);
+ var p=document.createElement("button");p.id="btnPaletaV12";p.className="topbtn";
+ p.title="Cor da interface: teal/ciano (foto) ou azul elétrico";
+ function palLabel(){p.textContent=savedPaleta()==="teal"?"🎨 Teal":"🎨 Azul"}
+ palLabel();
+ p.onclick=function(){
+   var next=savedPaleta()==="teal"?"azul":"teal";
+   try{localStorage.setItem(PKEY,next)}catch(e){}
+   document.body.classList.toggle("teal",document.body.classList.contains("v12")&&next==="teal");
+   palLabel();};
+ header.appendChild(p);
+ var sel=$("v11LayoutSel");
+ if(sel){
+  sel.innerHTML="<option value='v12'>V12 organizado (como a foto)</option>"+
+   "<option value='v11'>V11 organizado (painéis)</option>"+
+   "<option value='v10'>V10 (anterior)</option>";
+  sel.value=savedMode();
+  sel.onchange=function(){applyMode(sel.value)};}
+}
+function initV12(){
+ buildButtons();
+ applyMode(savedMode());
+ document.addEventListener("click",function(){setTimeout(decorateStrips,80)},true);
+ setInterval(function(){if(document.body.classList.contains("v12"))decorateStrips()},1600);
+ function versao(){var logo=document.querySelector(".logo");
+  if(logo)logo.innerHTML=logo.innerHTML.replace(/V1[01]/g,"V12");
+  document.title=document.title.replace(/V1[01]/g,"V12");}
+ versao();setTimeout(versao,900);
+}
+if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",function(){setTimeout(initV12,140)});
+else setTimeout(initV12,140);
+window.__v12={applyMode:applyMode,decorateStrips:decorateStrips,renderMini:renderMini};
+})();
+</script>
 </body>
 </html>
+
