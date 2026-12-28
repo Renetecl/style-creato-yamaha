@@ -1,0 +1,17 @@
+# Gerado pela compilação (o GitHub gera de novo sozinho)
+node_modules/
+dist/
+dist-package/
+bin/
+*.zip
+.neutralino-temp/
+
+# Arquivos pessoais do Rene — NUNCA subir para o GitHub
+meus-timbres-rene.json
+recuperacao-automatica-rene.yscs
+*.yscs
+*.log
+
+# Sistema
+.DS_Store
+Thumbs.db

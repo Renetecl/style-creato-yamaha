@@ -1,0 +1,51 @@
+{
+  "$schema": "https://raw.githubusercontent.com/neutralinojs/neutralinojs/main/schemas/neutralino.config.schema.json",
+  "applicationId": "br.rene.editorritmos",
+  "cli": {
+    "binaryName": "editor-ritmos-rene",
+    "binaryVersion": "6.11.0",
+    "clientLibrary": "/src/js/neutralino.js",
+    "clientVersion": "6.11.0",
+    "extensionsPath": "/extensions/",
+    "resourcesPath": "/src/"
+  },
+  "defaultMode": "window",
+  "documentRoot": "/src/",
+  "enableNativeAPI": true,
+  "enableServer": true,
+  "logging": {
+    "enabled": true,
+    "writeToLogFile": true
+  },
+  "modes": {
+    "window": {
+      "alwaysOnTop": false,
+      "borderless": false,
+      "center": true,
+      "enableInspector": false,
+      "exitProcessOnClose": true,
+      "fullScreen": false,
+      "height": 900,
+      "hidden": false,
+      "icon": "/src/icons/appIcon.png",
+      "maximize": true,
+      "minHeight": 640,
+      "minWidth": 1024,
+      "resizable": true,
+      "title": "Yamaha Style Creator Studio PRO — do Rene",
+      "width": 1440
+    }
+  },
+  "nativeAllowList": [
+    "app.*",
+    "os.*",
+    "filesystem.*",
+    "debug.log",
+    "window.*",
+    "events.*"
+  ],
+  "port": 0,
+  "tokenSecurity": "one-time",
+  "url": "/",
+  "version": "11.0.0"
+}
