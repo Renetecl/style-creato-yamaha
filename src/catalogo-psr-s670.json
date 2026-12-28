@@ -1,0 +1,10763 @@
+{
+ "model": "Yamaha PSR-S670",
+ "source": "Yamaha PSR-S670 Data List (psrs670_en_dl_b0.pdf), Voice List",
+ "url": "https://br.yamaha.com/files/download/other_assets/8/467808/psrs670_en_dl_b0.pdf",
+ "count": 1195,
+ "voices": [
+  {
+   "name": "ConcertGrand",
+   "category": "Piano&E.Piano",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 115,
+   "prg": 1,
+   "type": "Live!"
+  },
+  {
+   "name": "DynamicNylon",
+   "category": "Guitar&Bass",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 116,
+   "prg": 25,
+   "type": "Regular"
+  },
+  {
+   "name": "BrightPiano",
+   "category": "Piano&E.Piano",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 112,
+   "prg": 2,
+   "type": "Live!"
+  },
+  {
+   "name": "DynamicSteel",
+   "category": "Guitar&Bass",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 116,
+   "prg": 26,
+   "type": "Live!"
+  },
+  {
+   "name": "MIDIGrand",
+   "category": "Piano&E.Piano",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 112,
+   "prg": 3,
+   "type": "Regular"
+  },
+  {
+   "name": "WarmSolid",
+   "category": "Guitar&Bass",
+   "group": "Preset",
+   "msb": 104,
+   "lsb": 9,
+   "prg": 28,
+   "type": "Cool!"
+  },
+  {
+   "name": "HonkyTonk",
+   "category": "Piano&E.Piano",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 112,
+   "prg": 4,
+   "type": "Regular"
+  },
+  {
+   "name": "SlideSolid",
+   "category": "Guitar&Bass",
+   "group": "Preset",
+   "msb": 104,
+   "lsb": 12,
+   "prg": 28,
+   "type": "Cool!"
+  },
+  {
+   "name": "OctavePiano1",
+   "category": "Piano&E.Piano",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 113,
+   "prg": 4,
+   "type": "Regular"
+  },
+  {
+   "name": "SolidJazz",
+   "category": "Guitar&Bass",
+   "group": "Preset",
+   "msb": 104,
+   "lsb": 11,
+   "prg": 28,
+   "type": "Regular"
+  },
+  {
+   "name": "GrandPiano",
+   "category": "Piano&E.Piano",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 113,
+   "prg": 1,
+   "type": "Live!"
+  },
+  {
+   "name": "Cavaquinho",
+   "category": "Guitar&Bass",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 121,
+   "prg": 25,
+   "type": "Regular"
+  },
+  {
+   "name": "WarmGrand",
+   "category": "Piano&E.Piano",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 114,
+   "prg": 1,
+   "type": "Live!"
+  },
+  {
+   "name": "ViolaCaipira",
+   "category": "Guitar&Bass",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 120,
+   "prg": 25,
+   "type": "Regular"
+  },
+  {
+   "name": "BalladLayer",
+   "category": "Piano&E.Piano",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 115,
+   "prg": 3,
+   "type": "Regular"
+  },
+  {
+   "name": "Bandolim",
+   "category": "Guitar&Bass",
+   "group": "Preset",
+   "msb": 104,
+   "lsb": 14,
+   "prg": 26,
+   "type": "Regular"
+  },
+  {
+   "name": "CP80",
+   "category": "Piano&E.Piano",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 113,
+   "prg": 3,
+   "type": "Regular"
+  },
+  {
+   "name": "TremoloBandolim",
+   "category": "Guitar&Bass",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 127,
+   "prg": 26,
+   "type": "Regular"
+  },
+  {
+   "name": "OctavePiano2",
+   "category": "Piano&E.Piano",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 114,
+   "prg": 4,
+   "type": "Regular"
+  },
+  {
+   "name": "BandolimTouchTrem",
+   "category": "Guitar&Bass",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 126,
+   "prg": 26,
+   "type": "Regular"
+  },
+  {
+   "name": "SuitcaseEP",
+   "category": "Piano&E.Piano",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 118,
+   "prg": 5,
+   "type": "Cool!"
+  },
+  {
+   "name": "12StringGuitar",
+   "category": "Guitar&Bass",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 113,
+   "prg": 26,
+   "type": "Live!"
+  },
+  {
+   "name": "JazzChorus",
+   "category": "Piano&E.Piano",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 118,
+   "prg": 6,
+   "type": "Regular"
+  },
+  {
+   "name": "Slide12String",
+   "category": "Guitar&Bass",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 125,
+   "prg": 26,
+   "type": "Live!"
+  },
+  {
+   "name": "ElectricPiano",
+   "category": "Piano&E.Piano",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 119,
+   "prg": 5,
+   "type": "Cool!"
+  },
+  {
+   "name": "RockGuitar",
+   "category": "Guitar&Bass",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 116,
+   "prg": 30,
+   "type": "Regular"
+  },
+  {
+   "name": "PhaseEP",
+   "category": "Piano&E.Piano",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 120,
+   "prg": 5,
+   "type": "Regular"
+  },
+  {
+   "name": "MutedGuitar",
+   "category": "Guitar&Bass",
+   "group": "Preset",
+   "msb": 104,
+   "lsb": 10,
+   "prg": 28,
+   "type": "Cool!"
+  },
+  {
+   "name": "FunkEP",
+   "category": "Piano&E.Piano",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 112,
+   "prg": 5,
+   "type": "Regular"
+  },
+  {
+   "name": "SmoothJazz",
+   "category": "Guitar&Bass",
+   "group": "Preset",
+   "msb": 104,
+   "lsb": 13,
+   "prg": 28,
+   "type": "Regular"
+  },
+  {
+   "name": "TremoloEP",
+   "category": "Piano&E.Piano",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 113,
+   "prg": 5,
+   "type": "Cool!"
+  },
+  {
+   "name": "DynoDistortion",
+   "category": "Guitar&Bass",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 118,
+   "prg": 31,
+   "type": "Regular"
+  },
+  {
+   "name": "StageEP",
+   "category": "Piano&E.Piano",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 117,
+   "prg": 5,
+   "type": "Regular"
+  },
+  {
+   "name": "DynoFeedback",
+   "category": "Guitar&Bass",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 119,
+   "prg": 31,
+   "type": "Regular"
+  },
+  {
+   "name": "VintageEP",
+   "category": "Piano&E.Piano",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 116,
+   "prg": 5,
+   "type": "Regular"
+  },
+  {
+   "name": "VintageLead",
+   "category": "Guitar&Bass",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 125,
+   "prg": 28,
+   "type": "Cool!"
+  },
+  {
+   "name": "Clavi",
+   "category": "Piano&E.Piano",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 112,
+   "prg": 8,
+   "type": "Regular"
+  },
+  {
+   "name": "PowerLead",
+   "category": "Guitar&Bass",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 115,
+   "prg": 31,
+   "type": "Cool!"
+  },
+  {
+   "name": "WahClavi",
+   "category": "Piano&E.Piano",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 113,
+   "prg": 8,
+   "type": "Regular"
+  },
+  {
+   "name": "BluesGuitar",
+   "category": "Guitar&Bass",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 117,
+   "prg": 30,
+   "type": "Cool!"
+  },
+  {
+   "name": "SuperDX",
+   "category": "Piano&E.Piano",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 117,
+   "prg": 6,
+   "type": "Regular"
+  },
+  {
+   "name": "CleanGuitar",
+   "category": "Guitar&Bass",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 112,
+   "prg": 28,
+   "type": "Cool!"
+  },
+  {
+   "name": "ModernEP",
+   "category": "Piano&E.Piano",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 115,
+   "prg": 6,
+   "type": "Regular"
+  },
+  {
+   "name": "SlideClean",
+   "category": "Guitar&Bass",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 117,
+   "prg": 29,
+   "type": "Cool!"
+  },
+  {
+   "name": "VenusEP",
+   "category": "Piano&E.Piano",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 114,
+   "prg": 6,
+   "type": "Regular"
+  },
+  {
+   "name": "ElectricGuitar",
+   "category": "Guitar&Bass",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 114,
+   "prg": 29,
+   "type": "Cool!"
+  },
+  {
+   "name": "DX Modern",
+   "category": "Piano&E.Piano",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 112,
+   "prg": 6,
+   "type": "Regular"
+  },
+  {
+   "name": "VintageStrum",
+   "category": "Guitar&Bass",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 126,
+   "prg": 28,
+   "type": "Regular"
+  },
+  {
+   "name": "Harpsichord",
+   "category": "Piano&E.Piano",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 112,
+   "prg": 7,
+   "type": "Regular"
+  },
+  {
+   "name": "PowerChord",
+   "category": "Guitar&Bass",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 117,
+   "prg": 31,
+   "type": "Regular"
+  },
+  {
+   "name": "NewTines",
+   "category": "Piano&E.Piano",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 116,
+   "prg": 6,
+   "type": "Regular"
+  },
+  {
+   "name": "60sClean",
+   "category": "Guitar&Bass",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 117,
+   "prg": 28,
+   "type": "Regular"
+  },
+  {
+   "name": "HyperTines",
+   "category": "Piano&E.Piano",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 113,
+   "prg": 6,
+   "type": "Regular"
+  },
+  {
+   "name": "SmoothLead",
+   "category": "Guitar&Bass",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 119,
+   "prg": 27,
+   "type": "Regular"
+  },
+  {
+   "name": "PolarisEP",
+   "category": "Piano&E.Piano",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 115,
+   "prg": 5,
+   "type": "Regular"
+  },
+  {
+   "name": "PedalSteel",
+   "category": "Guitar&Bass",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 115,
+   "prg": 28,
+   "type": "Regular"
+  },
+  {
+   "name": "GalaxyEP",
+   "category": "Piano&E.Piano",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 114,
+   "prg": 5,
+   "type": "Cool!"
+  },
+  {
+   "name": "AlohaGuitar",
+   "category": "Guitar&Bass",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 118,
+   "prg": 27,
+   "type": "Regular"
+  },
+  {
+   "name": "GrandHarpsi",
+   "category": "Piano&E.Piano",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 113,
+   "prg": 7,
+   "type": "Regular"
+  },
+  {
+   "name": "Mandolin",
+   "category": "Guitar&Bass",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 114,
+   "prg": 26,
+   "type": "Sweet!"
+  },
+  {
+   "name": "ScannerJazz",
+   "category": "Organ",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 118,
+   "prg": 19,
+   "type": "Cool!"
+  },
+  {
+   "name": "VintageAmp",
+   "category": "Guitar&Bass",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 115,
+   "prg": 30,
+   "type": "Regular"
+  },
+  {
+   "name": "ClassicJazz",
+   "category": "Organ",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 117,
+   "prg": 17,
+   "type": "Cool!"
+  },
+  {
+   "name": "CrunchGuitar",
+   "category": "Guitar&Bass",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 113,
+   "prg": 31,
+   "type": "Regular"
+  },
+  {
+   "name": "KeyClickJazz",
+   "category": "Organ",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 120,
+   "prg": 17,
+   "type": "Regular"
+  },
+  {
+   "name": "CampfireGuitar",
+   "category": "Guitar&Bass",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 115,
+   "prg": 26,
+   "type": "Regular"
+  },
+  {
+   "name": "CurvedBars",
+   "category": "Organ",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 121,
+   "prg": 17,
+   "type": "Cool!"
+  },
+  {
+   "name": "SolidGuitar",
+   "category": "Guitar&Bass",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 118,
+   "prg": 28,
+   "type": "Regular"
+  },
+  {
+   "name": "ElectricOrgan",
+   "category": "Organ",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 118,
+   "prg": 18,
+   "type": "Regular"
+  },
+  {
+   "name": "VintageOpen",
+   "category": "Guitar&Bass",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 123,
+   "prg": 28,
+   "type": "Regular"
+  },
+  {
+   "name": "ChoraleJazz",
+   "category": "Organ",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 112,
+   "prg": 17,
+   "type": "Regular"
+  },
+  {
+   "name": "VintageMutedGt",
+   "category": "Guitar&Bass",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 115,
+   "prg": 29,
+   "type": "Regular"
+  },
+  {
+   "name": "RotaryJazz",
+   "category": "Organ",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 113,
+   "prg": 17,
+   "type": "Regular"
+  },
+  {
+   "name": "LeadGuitar",
+   "category": "Guitar&Bass",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 114,
+   "prg": 30,
+   "type": "Regular"
+  },
+  {
+   "name": "ClickOrgan",
+   "category": "Organ",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 112,
+   "prg": 18,
+   "type": "Regular"
+  },
+  {
+   "name": "ChorusGuitar",
+   "category": "Guitar&Bass",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 124,
+   "prg": 28,
+   "type": "Regular"
+  },
+  {
+   "name": "EvenBars",
+   "category": "Organ",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 111,
+   "prg": 17,
+   "type": "Cool!"
+  },
+  {
+   "name": "VintageTrem",
+   "category": "Guitar&Bass",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 120,
+   "prg": 28,
+   "type": "Regular"
+  },
+  {
+   "name": "RotorOrgan",
+   "category": "Organ",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 117,
+   "prg": 19,
+   "type": "Cool!"
+  },
+  {
+   "name": "OctaveGuitar",
+   "category": "Guitar&Bass",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 113,
+   "prg": 27,
+   "type": "Regular"
+  },
+  {
+   "name": "FullRocker",
+   "category": "Organ",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 115,
+   "prg": 19,
+   "type": "Cool!"
+  },
+  {
+   "name": "DeepChorus",
+   "category": "Guitar&Bass",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 114,
+   "prg": 28,
+   "type": "Regular"
+  },
+  {
+   "name": "BrightBars",
+   "category": "Organ",
+   "group": "Preset",
+   "msb": 104,
+   "lsb": 37,
+   "prg": 17,
+   "type": "Regular"
+  },
+  {
+   "name": "BrightClean",
+   "category": "Guitar&Bass",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 116,
+   "prg": 28,
+   "type": "Regular"
+  },
+  {
+   "name": "DrivenBars",
+   "category": "Organ",
+   "group": "Preset",
+   "msb": 104,
+   "lsb": 38,
+   "prg": 17,
+   "type": "Regular"
+  },
+  {
+   "name": "TremoloGuitar",
+   "category": "Guitar&Bass",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 113,
+   "prg": 28,
+   "type": "Regular"
+  },
+  {
+   "name": "GospelOrgan",
+   "category": "Organ",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 119,
+   "prg": 17,
+   "type": "Regular"
+  },
+  {
+   "name": "HeavyStack",
+   "category": "Guitar&Bass",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 114,
+   "prg": 31,
+   "type": "Regular"
+  },
+  {
+   "name": "PurpleOrgan",
+   "category": "Organ",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 114,
+   "prg": 19,
+   "type": "Regular"
+  },
+  {
+   "name": "MutedGuitar",
+   "category": "Guitar&Bass",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 112,
+   "prg": 29,
+   "type": "Regular"
+  },
+  {
+   "name": "RockChorale",
+   "category": "Organ",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 112,
+   "prg": 19,
+   "type": "Regular"
+  },
+  {
+   "name": "Electric12String",
+   "category": "Guitar&Bass",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 119,
+   "prg": 28,
+   "type": "Regular"
+  },
+  {
+   "name": "RockTremolo",
+   "category": "Organ",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 113,
+   "prg": 19,
+   "type": "Regular"
+  },
+  {
+   "name": "18StringGuitar",
+   "category": "Guitar&Bass",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 119,
+   "prg": 26,
+   "type": "Regular"
+  },
+  {
+   "name": "FullBars",
+   "category": "Organ",
+   "group": "Preset",
+   "msb": 104,
+   "lsb": 40,
+   "prg": 17,
+   "type": "Regular"
+  },
+  {
+   "name": "FeedbackGuitar",
+   "category": "Guitar&Bass",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 113,
+   "prg": 30,
+   "type": "Regular"
+  },
+  {
+   "name": "60sOrgan",
+   "category": "Organ",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 116,
+   "prg": 18,
+   "type": "Regular"
+  },
+  {
+   "name": "DistortionGuitar",
+   "category": "Guitar&Bass",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 112,
+   "prg": 31,
+   "type": "Regular"
+  },
+  {
+   "name": "RotaryDrive",
+   "category": "Organ",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 116,
+   "prg": 19,
+   "type": "Regular"
+  },
+  {
+   "name": "FunkGuitar",
+   "category": "Guitar&Bass",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 113,
+   "prg": 29,
+   "type": "Regular"
+  },
+  {
+   "name": "ChapelOrgan",
+   "category": "Organ",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 113,
+   "prg": 20,
+   "type": "Regular"
+  },
+  {
+   "name": "WahGuitar",
+   "category": "Guitar&Bass",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 122,
+   "prg": 28,
+   "type": "Regular"
+  },
+  {
+   "name": "HymnOrgan",
+   "category": "Organ",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 114,
+   "prg": 20,
+   "type": "Regular"
+  },
+  {
+   "name": "VodooLead",
+   "category": "Guitar&Bass",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 116,
+   "prg": 31,
+   "type": "Regular"
+  },
+  {
+   "name": "ChurchOrgan",
+   "category": "Organ",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 115,
+   "prg": 20,
+   "type": "Regular"
+  },
+  {
+   "name": "ClassicalGuitar",
+   "category": "Guitar&Bass",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 115,
+   "prg": 25,
+   "type": "Regular"
+  },
+  {
+   "name": "PipeOrgan",
+   "category": "Organ",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 112,
+   "prg": 20,
+   "type": "Regular"
+  },
+  {
+   "name": "FolkGuitar",
+   "category": "Guitar&Bass",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 112,
+   "prg": 26,
+   "type": "Regular"
+  },
+  {
+   "name": "HarmoniumDouble",
+   "category": "Organ",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 114,
+   "prg": 21,
+   "type": "Regular"
+  },
+  {
+   "name": "OverdriveGuitar",
+   "category": "Guitar&Bass",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 112,
+   "prg": 30,
+   "type": "Regular"
+  },
+  {
+   "name": "HomeTheater",
+   "category": "Organ",
+   "group": "Preset",
+   "msb": 104,
+   "lsb": 39,
+   "prg": 17,
+   "type": "Regular"
+  },
+  {
+   "name": "SteelGuitar",
+   "category": "Guitar&Bass",
+   "group": "Preset",
+   "msb": 8,
+   "lsb": 0,
+   "prg": 2,
+   "type": "MegaVoice"
+  },
+  {
+   "name": "OpenTibias",
+   "category": "Organ",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 114,
+   "prg": 17,
+   "type": "Regular"
+  },
+  {
+   "name": "12StringGuitar",
+   "category": "Guitar&Bass",
+   "group": "Preset",
+   "msb": 8,
+   "lsb": 1,
+   "prg": 3,
+   "type": "MegaVoice"
+  },
+  {
+   "name": "TibiaChorus",
+   "category": "Organ",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 114,
+   "prg": 18,
+   "type": "Regular"
+  },
+  {
+   "name": "HiStringGuitar",
+   "category": "Guitar&Bass",
+   "group": "Preset",
+   "msb": 8,
+   "lsb": 0,
+   "prg": 3,
+   "type": "MegaVoice"
+  },
+  {
+   "name": "ReedOrgan",
+   "category": "Organ",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 112,
+   "prg": 21,
+   "type": "Regular"
+  },
+  {
+   "name": "NylonGuitar",
+   "category": "Guitar&Bass",
+   "group": "Preset",
+   "msb": 8,
+   "lsb": 0,
+   "prg": 1,
+   "type": "MegaVoice"
+  },
+  {
+   "name": "HarmoniumTriple",
+   "category": "Organ",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 115,
+   "prg": 21,
+   "type": "Regular"
+  },
+  {
+   "name": "SolidGuitar",
+   "category": "Guitar&Bass",
+   "group": "Preset",
+   "msb": 8,
+   "lsb": 2,
+   "prg": 4,
+   "type": "MegaVoice"
+  },
+  {
+   "name": "EuroOrgan",
+   "category": "Organ",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 118,
+   "prg": 17,
+   "type": "Regular"
+  },
+  {
+   "name": "DistortionGuitar",
+   "category": "Guitar&Bass",
+   "group": "Preset",
+   "msb": 8,
+   "lsb": 0,
+   "prg": 6,
+   "type": "MegaVoice"
+  },
+  {
+   "name": "GameShow",
+   "category": "Organ",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 115,
+   "prg": 17,
+   "type": "Regular"
+  },
+  {
+   "name": "Cavaquinho",
+   "category": "Guitar&Bass",
+   "group": "Preset",
+   "msb": 8,
+   "lsb": 1,
+   "prg": 90,
+   "type": "MegaVoice"
+  },
+  {
+   "name": "BalladOrgan",
+   "category": "Organ",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 115,
+   "prg": 18,
+   "type": "Regular"
+  },
+  {
+   "name": "Bandolim",
+   "category": "Guitar&Bass",
+   "group": "Preset",
+   "msb": 8,
+   "lsb": 1,
+   "prg": 91,
+   "type": "MegaVoice"
+  },
+  {
+   "name": "BrightWheels",
+   "category": "Organ",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 116,
+   "prg": 17,
+   "type": "Regular"
+  },
+  {
+   "name": "ElectricBass",
+   "category": "Guitar&Bass",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 114,
+   "prg": 34,
+   "type": "Cool!"
+  },
+  {
+   "name": "DanceOrgan",
+   "category": "Organ",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 113,
+   "prg": 18,
+   "type": "Regular"
+  },
+  {
+   "name": "DynoPickBass",
+   "category": "Guitar&Bass",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 113,
+   "prg": 35,
+   "type": "Cool!"
+  },
+  {
+   "name": "ClickOrganBass",
+   "category": "Organ",
+   "group": "Preset",
+   "msb": 104,
+   "lsb": 27,
+   "prg": 18,
+   "type": "Regular"
+  },
+  {
+   "name": "FretlessBass",
+   "category": "Guitar&Bass",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 112,
+   "prg": 36,
+   "type": "Cool!"
+  },
+  {
+   "name": "DynoClassicGuitar",
+   "category": "Guitar&Bass",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 113,
+   "prg": 25,
+   "type": "Regular"
+  },
+  {
+   "name": "PickBass",
+   "category": "Guitar&Bass",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 112,
+   "prg": 35,
+   "type": "Regular"
+  },
+  {
+   "name": "SlideClassicGuitar",
+   "category": "Guitar&Bass",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 114,
+   "prg": 25,
+   "type": "Regular"
+  },
+  {
+   "name": "MutedPickBass",
+   "category": "Guitar&Bass",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 115,
+   "prg": 35,
+   "type": "Regular"
+  },
+  {
+   "name": "SteelGuitar",
+   "category": "Guitar&Bass",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 117,
+   "prg": 26,
+   "type": "Live!"
+  },
+  {
+   "name": "AcousticBass",
+   "category": "Guitar&Bass",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 112,
+   "prg": 33,
+   "type": "Regular"
+  },
+  {
+   "name": "SlideSteelGuitar",
+   "category": "Guitar&Bass",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 118,
+   "prg": 26,
+   "type": "Live!"
+  },
+  {
+   "name": "MellowAcoBass",
+   "category": "Guitar&Bass",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 116,
+   "prg": 33,
+   "type": "Regular"
+  },
+  {
+   "name": "JazzGuitar",
+   "category": "Guitar&Bass",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 115,
+   "prg": 27,
+   "type": "Cool!"
+  },
+  {
+   "name": "RockBass",
+   "category": "Guitar&Bass",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 114,
+   "prg": 35,
+   "type": "Regular"
+  },
+  {
+   "name": "SixtiesSolid",
+   "category": "Guitar&Bass",
+   "group": "Preset",
+   "msb": 104,
+   "lsb": 14,
+   "prg": 28,
+   "type": "Cool!"
+  },
+  {
+   "name": "DynoSlapBass",
+   "category": "Guitar&Bass",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 114,
+   "prg": 37,
+   "type": "Regular"
+  },
+  {
+   "name": "CleanSolidDelay",
+   "category": "Guitar&Bass",
+   "group": "Preset",
+   "msb": 104,
+   "lsb": 18,
+   "prg": 28,
+   "type": "Cool!"
+  },
+  {
+   "name": "SlapBass",
+   "category": "Guitar&Bass",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 112,
+   "prg": 37,
+   "type": "Regular"
+  },
+  {
+   "name": "CreamyLeadGuitar",
+   "category": "Guitar&Bass",
+   "group": "Preset",
+   "msb": 104,
+   "lsb": 16,
+   "prg": 28,
+   "type": "Cool!"
+  },
+  {
+   "name": "Bass&Cymbal",
+   "category": "Guitar&Bass",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 114,
+   "prg": 33,
+   "type": "Regular"
+  },
+  {
+   "name": "HalfWahLead",
+   "category": "Guitar&Bass",
+   "group": "Preset",
+   "msb": 104,
+   "lsb": 17,
+   "prg": 28,
+   "type": "Cool!"
+  },
+  {
+   "name": "HardBass",
+   "category": "Guitar&Bass",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 114,
+   "prg": 39,
+   "type": "Regular"
+  },
+  {
+   "name": "DistortionWah",
+   "category": "Guitar&Bass",
+   "group": "Preset",
+   "msb": 104,
+   "lsb": 15,
+   "prg": 28,
+   "type": "Cool!"
+  },
+  {
+   "name": "ResoBass",
+   "category": "Guitar&Bass",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 112,
+   "prg": 39,
+   "type": "Regular"
+  },
+  {
+   "name": "SuperFretless",
+   "category": "Guitar&Bass",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 113,
+   "prg": 36,
+   "type": "Regular"
+  },
+  {
+   "name": "GospelVoices",
+   "category": "Strings&Choir",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 116,
+   "prg": 53,
+   "type": "Regular"
+  },
+  {
+   "name": "FusionBass",
+   "category": "Guitar&Bass",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 113,
+   "prg": 37,
+   "type": "Regular"
+  },
+  {
+   "name": "StringQuartet",
+   "category": "Strings&Choir",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 114,
+   "prg": 50,
+   "type": "Regular"
+  },
+  {
+   "name": "SubBass",
+   "category": "Guitar&Bass",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 114,
+   "prg": 40,
+   "type": "Regular"
+  },
+  {
+   "name": "ChamberStrings",
+   "category": "Strings&Choir",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 112,
+   "prg": 50,
+   "type": "Regular"
+  },
+  {
+   "name": "MultiSawBass",
+   "category": "Guitar&Bass",
+   "group": "Preset",
+   "msb": 104,
+   "lsb": 20,
+   "prg": 88,
+   "type": "Regular"
+  },
+  {
+   "name": "OrchestraHit",
+   "category": "Strings&Choir",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 112,
+   "prg": 56,
+   "type": "Regular"
+  },
+  {
+   "name": "FilterEnvBass",
+   "category": "Guitar&Bass",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 121,
+   "prg": 40,
+   "type": "Regular"
+  },
+  {
+   "name": "PopBrass",
+   "category": "Brass",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 117,
+   "prg": 63,
+   "type": "Live!"
+  },
+  {
+   "name": "DX100Bass",
+   "category": "Guitar&Bass",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 118,
+   "prg": 40,
+   "type": "Regular"
+  },
+  {
+   "name": "OctaveBrass",
+   "category": "Brass",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 116,
+   "prg": 63,
+   "type": "Live!"
+  },
+  {
+   "name": "FatLoBass",
+   "category": "Guitar&Bass",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 119,
+   "prg": 39,
+   "type": "Regular"
+  },
+  {
+   "name": "BrightBrass",
+   "category": "Brass",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 120,
+   "prg": 62,
+   "type": "Regular"
+  },
+  {
+   "name": "RampBass",
+   "category": "Guitar&Bass",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 119,
+   "prg": 40,
+   "type": "Regular"
+  },
+  {
+   "name": "MellowBrass",
+   "category": "Brass",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 116,
+   "prg": 62,
+   "type": "Regular"
+  },
+  {
+   "name": "DarkCoreBass",
+   "category": "Guitar&Bass",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 120,
+   "prg": 40,
+   "type": "Regular"
+  },
+  {
+   "name": "SoftBrass",
+   "category": "Brass",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 123,
+   "prg": 62,
+   "type": "Regular"
+  },
+  {
+   "name": "BleepBass",
+   "category": "Guitar&Bass",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 122,
+   "prg": 40,
+   "type": "Regular"
+  },
+  {
+   "name": "FullHorns",
+   "category": "Brass",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 114,
+   "prg": 62,
+   "type": "Regular"
+  },
+  {
+   "name": "AnalogBass",
+   "category": "Guitar&Bass",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 112,
+   "prg": 40,
+   "type": "Regular"
+  },
+  {
+   "name": "MellowHorns",
+   "category": "Brass",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 119,
+   "prg": 62,
+   "type": "Regular"
+  },
+  {
+   "name": "DrySynthBass",
+   "category": "Guitar&Bass",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 116,
+   "prg": 40,
+   "type": "Regular"
+  },
+  {
+   "name": "PopBrass",
+   "category": "Brass",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 118,
+   "prg": 62,
+   "type": "Regular"
+  },
+  {
+   "name": "80sSynthBass",
+   "category": "Guitar&Bass",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 115,
+   "prg": 40,
+   "type": "Regular"
+  },
+  {
+   "name": "BigBrass",
+   "category": "Brass",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 121,
+   "prg": 62,
+   "type": "Regular"
+  },
+  {
+   "name": "HiQBass",
+   "category": "Guitar&Bass",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 113,
+   "prg": 39,
+   "type": "Regular"
+  },
+  {
+   "name": "BrassSection",
+   "category": "Brass",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 112,
+   "prg": 62,
+   "type": "Regular"
+  },
+  {
+   "name": "FunkBass",
+   "category": "Guitar&Bass",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 112,
+   "prg": 38,
+   "type": "Regular"
+  },
+  {
+   "name": "HyperBrass",
+   "category": "Brass",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 118,
+   "prg": 63,
+   "type": "Live!"
+  },
+  {
+   "name": "ClickBass",
+   "category": "Guitar&Bass",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 115,
+   "prg": 39,
+   "type": "Regular"
+  },
+  {
+   "name": "80sBrass",
+   "category": "Brass",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 113,
+   "prg": 63,
+   "type": "Regular"
+  },
+  {
+   "name": "MellowFingerBass",
+   "category": "Guitar&Bass",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 112,
+   "prg": 34,
+   "type": "Regular"
+  },
+  {
+   "name": "HighBrass",
+   "category": "Brass",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 115,
+   "prg": 62,
+   "type": "Regular"
+  },
+  {
+   "name": "LFOSynBass",
+   "category": "Guitar&Bass",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 110,
+   "prg": 102,
+   "type": "Regular"
+  },
+  {
+   "name": "OberBrass",
+   "category": "Brass",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 113,
+   "prg": 64,
+   "type": "Regular"
+  },
+  {
+   "name": "AcousticBass",
+   "category": "Guitar&Bass",
+   "group": "Preset",
+   "msb": 8,
+   "lsb": 0,
+   "prg": 17,
+   "type": "MegaVoice"
+  },
+  {
+   "name": "AnalogBrass",
+   "category": "Brass",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 112,
+   "prg": 64,
+   "type": "Regular"
+  },
+  {
+   "name": "ElectricBass",
+   "category": "Guitar&Bass",
+   "group": "Preset",
+   "msb": 8,
+   "lsb": 0,
+   "prg": 18,
+   "type": "MegaVoice"
+  },
+  {
+   "name": "SoftAnalog",
+   "category": "Brass",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 114,
+   "prg": 64,
+   "type": "Regular"
+  },
+  {
+   "name": "PickBass",
+   "category": "Guitar&Bass",
+   "group": "Preset",
+   "msb": 8,
+   "lsb": 0,
+   "prg": 19,
+   "type": "MegaVoice"
+  },
+  {
+   "name": "FunkyAnalog",
+   "category": "Brass",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 115,
+   "prg": 63,
+   "type": "Regular"
+  },
+  {
+   "name": "Accordion",
+   "category": "Accordion&Harmonica",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 116,
+   "prg": 22,
+   "type": "Regular"
+  },
+  {
+   "name": "TechnoBrass",
+   "category": "Brass",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 114,
+   "prg": 63,
+   "type": "Regular"
+  },
+  {
+   "name": "SmallAccordion",
+   "category": "Accordion&Harmonica",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 115,
+   "prg": 22,
+   "type": "Regular"
+  },
+  {
+   "name": "SynthBrass",
+   "category": "Brass",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 112,
+   "prg": 63,
+   "type": "Regular"
+  },
+  {
+   "name": "TuttiAccordion",
+   "category": "Accordion&Harmonica",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 113,
+   "prg": 22,
+   "type": "Regular"
+  },
+  {
+   "name": "BrassHit",
+   "category": "Brass",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 113,
+   "prg": 56,
+   "type": "Regular"
+  },
+  {
+   "name": "Steirisch",
+   "category": "Accordion&Harmonica",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 117,
+   "prg": 22,
+   "type": "Regular"
+  },
+  {
+   "name": "FrenchHorns",
+   "category": "Brass",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 112,
+   "prg": 61,
+   "type": "Live!"
+  },
+  {
+   "name": "Musette",
+   "category": "Accordion&Harmonica",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 112,
+   "prg": 22,
+   "type": "Regular"
+  },
+  {
+   "name": "Sforzando",
+   "category": "Brass",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 125,
+   "prg": 62,
+   "type": "Regular"
+  },
+  {
+   "name": "Harmonica",
+   "category": "Accordion&Harmonica",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 112,
+   "prg": 23,
+   "type": "Sweet!"
+  },
+  {
+   "name": "SmoothTrombone",
+   "category": "Brass",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 118,
+   "prg": 58,
+   "type": "Regular"
+  },
+  {
+   "name": "ModernHarp",
+   "category": "Accordion&Harmonica",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 113,
+   "prg": 23,
+   "type": "Regular"
+  },
+  {
+   "name": "TrumpetEns",
+   "category": "Brass",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 122,
+   "prg": 62,
+   "type": "Regular"
+  },
+  {
+   "name": "BluesHarp",
+   "category": "Accordion&Harmonica",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 114,
+   "prg": 23,
+   "type": "Regular"
+  },
+  {
+   "name": "TromboneSection",
+   "category": "Brass",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 113,
+   "prg": 58,
+   "type": "Regular"
+  },
+  {
+   "name": "Bandoneon",
+   "category": "Accordion&Harmonica",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 113,
+   "prg": 24,
+   "type": "Regular"
+  },
+  {
+   "name": "BrassCombo",
+   "category": "Brass",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 115,
+   "prg": 67,
+   "type": "Regular"
+  },
+  {
+   "name": "SoftAccordion",
+   "category": "Accordion&Harmonica",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 114,
+   "prg": 22,
+   "type": "Regular"
+  },
+  {
+   "name": "BallroomBrass",
+   "category": "Brass",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 113,
+   "prg": 60,
+   "type": "Regular"
+  },
+  {
+   "name": "BallroomAcc",
+   "category": "Accordion&Harmonica",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 112,
+   "prg": 24,
+   "type": "Regular"
+  },
+  {
+   "name": "BigBandBrass",
+   "category": "Brass",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 113,
+   "prg": 62,
+   "type": "Regular"
+  },
+  {
+   "name": "Strings",
+   "category": "Strings&Choir",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 117,
+   "prg": 50,
+   "type": "Live!"
+  },
+  {
+   "name": "SmallBrass",
+   "category": "Brass",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 117,
+   "prg": 62,
+   "type": "Regular"
+  },
+  {
+   "name": "StudioStrings",
+   "category": "Strings&Choir",
+   "group": "Preset",
+   "msb": 104,
+   "lsb": 0,
+   "prg": 49,
+   "type": "Regular"
+  },
+  {
+   "name": "Tuba",
+   "category": "Brass",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 112,
+   "prg": 59,
+   "type": "Regular"
+  },
+  {
+   "name": "Allegro",
+   "category": "Strings&Choir",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 122,
+   "prg": 50,
+   "type": "Live!"
+  },
+  {
+   "name": "Trumpet",
+   "category": "Brass",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 115,
+   "prg": 57,
+   "type": "Sweet!"
+  },
+  {
+   "name": "SlowStrings",
+   "category": "Strings&Choir",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 113,
+   "prg": 50,
+   "type": "Regular"
+  },
+  {
+   "name": "MutedTrumpet",
+   "category": "Brass",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 114,
+   "prg": 60,
+   "type": "Sweet!"
+  },
+  {
+   "name": "OctaveStrings",
+   "category": "Strings&Choir",
+   "group": "Preset",
+   "msb": 104,
+   "lsb": 1,
+   "prg": 49,
+   "type": "Regular"
+  },
+  {
+   "name": "JazzTrumpet",
+   "category": "Brass",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 116,
+   "prg": 57,
+   "type": "Regular"
+  },
+  {
+   "name": "Marcato",
+   "category": "Strings&Choir",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 115,
+   "prg": 50,
+   "type": "Regular"
+  },
+  {
+   "name": "FlugelHorn",
+   "category": "Brass",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 118,
+   "prg": 57,
+   "type": "Sweet!"
+  },
+  {
+   "name": "ConcertoStrings",
+   "category": "Strings&Choir",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 115,
+   "prg": 49,
+   "type": "Regular"
+  },
+  {
+   "name": "Trombone",
+   "category": "Brass",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 117,
+   "prg": 58,
+   "type": "Sweet!"
+  },
+  {
+   "name": "OrchStrings",
+   "category": "Strings&Choir",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 113,
+   "prg": 49,
+   "type": "Regular"
+  },
+  {
+   "name": "SoftTrombone",
+   "category": "Brass",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 115,
+   "prg": 58,
+   "type": "Regular"
+  },
+  {
+   "name": "TremoloStrings",
+   "category": "Strings&Choir",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 112,
+   "prg": 45,
+   "type": "Regular"
+  },
+  {
+   "name": "SoloTrombone",
+   "category": "Brass",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 112,
+   "prg": 58,
+   "type": "Regular"
+  },
+  {
+   "name": "Pizzicato",
+   "category": "Strings&Choir",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 112,
+   "prg": 46,
+   "type": "Regular"
+  },
+  {
+   "name": "BaritoneHorn",
+   "category": "Brass",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 113,
+   "prg": 59,
+   "type": "Regular"
+  },
+  {
+   "name": "Violin",
+   "category": "Strings&Choir",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 113,
+   "prg": 41,
+   "type": "Sweet!"
+  },
+  {
+   "name": "BaritoneHit",
+   "category": "Brass",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 114,
+   "prg": 59,
+   "type": "Regular"
+  },
+  {
+   "name": "Viola",
+   "category": "Strings&Choir",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 112,
+   "prg": 42,
+   "type": "Regular"
+  },
+  {
+   "name": "AlpBass",
+   "category": "Brass",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 113,
+   "prg": 34,
+   "type": "Regular"
+  },
+  {
+   "name": "Cello",
+   "category": "Strings&Choir",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 112,
+   "prg": 43,
+   "type": "Regular"
+  },
+  {
+   "name": "SoloTrumpet",
+   "category": "Brass",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 112,
+   "prg": 57,
+   "type": "Regular"
+  },
+  {
+   "name": "Contrabass",
+   "category": "Strings&Choir",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 112,
+   "prg": 44,
+   "type": "Regular"
+  },
+  {
+   "name": "MutedTrumpet",
+   "category": "Brass",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 112,
+   "prg": 60,
+   "type": "Regular"
+  },
+  {
+   "name": "Harp",
+   "category": "Strings&Choir",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 112,
+   "prg": 47,
+   "type": "Regular"
+  },
+  {
+   "name": "Trombone",
+   "category": "Brass",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 116,
+   "prg": 58,
+   "type": "Regular"
+  },
+  {
+   "name": "Strings&Flutes",
+   "category": "Strings&Choir",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 126,
+   "prg": 50,
+   "type": "Regular"
+  },
+  {
+   "name": "FlugelHorn",
+   "category": "Brass",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 113,
+   "prg": 57,
+   "type": "Regular"
+  },
+  {
+   "name": "OctStrings&Flutes",
+   "category": "Strings&Choir",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 119,
+   "prg": 50,
+   "type": "Regular"
+  },
+  {
+   "name": "MellowTrombone",
+   "category": "Brass",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 114,
+   "prg": 58,
+   "type": "Regular"
+  },
+  {
+   "name": "OrchestralPad",
+   "category": "Strings&Choir",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 118,
+   "prg": 50,
+   "type": "Regular"
+  },
+  {
+   "name": "TenorSax",
+   "category": "Woodwind",
+   "group": "Preset",
+   "msb": 104,
+   "lsb": 0,
+   "prg": 67,
+   "type": "Sweet!"
+  },
+  {
+   "name": "Horns&Strings",
+   "category": "Strings&Choir",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 127,
+   "prg": 50,
+   "type": "Regular"
+  },
+  {
+   "name": "AltoSax",
+   "category": "Woodwind",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 114,
+   "prg": 66,
+   "type": "Sweet!"
+  },
+  {
+   "name": "Tutti",
+   "category": "Strings&Choir",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 120,
+   "prg": 50,
+   "type": "Regular"
+  },
+  {
+   "name": "SopranoSax",
+   "category": "Woodwind",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 113,
+   "prg": 65,
+   "type": "Sweet!"
+  },
+  {
+   "name": "SoloViolin",
+   "category": "Strings&Choir",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 112,
+   "prg": 41,
+   "type": "Regular"
+  },
+  {
+   "name": "JazzTenor",
+   "category": "Woodwind",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 125,
+   "prg": 67,
+   "type": "Sweet!"
+  },
+  {
+   "name": "FastStrings",
+   "category": "Strings&Choir",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 112,
+   "prg": 49,
+   "type": "Regular"
+  },
+  {
+   "name": "PopTenor",
+   "category": "Woodwind",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 127,
+   "prg": 67,
+   "type": "Sweet!"
+  },
+  {
+   "name": "BowStrings",
+   "category": "Strings&Choir",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 116,
+   "prg": 49,
+   "type": "Regular"
+  },
+  {
+   "name": "GrowlSax",
+   "category": "Woodwind",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 118,
+   "prg": 67,
+   "type": "Regular"
+  },
+  {
+   "name": "AnalogStrings",
+   "category": "Strings&Choir",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 112,
+   "prg": 52,
+   "type": "Regular"
+  },
+  {
+   "name": "SaxSection",
+   "category": "Woodwind",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 116,
+   "prg": 67,
+   "type": "Live!"
+  },
+  {
+   "name": "SynthStrings",
+   "category": "Strings&Choir",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 112,
+   "prg": 51,
+   "type": "Regular"
+  },
+  {
+   "name": "SaxSectionHard",
+   "category": "Woodwind",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 122,
+   "prg": 67,
+   "type": "Live!"
+  },
+  {
+   "name": "HahChoir",
+   "category": "Strings&Choir",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 114,
+   "prg": 53,
+   "type": "Regular"
+  },
+  {
+   "name": "SaxSectionSoft",
+   "category": "Woodwind",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 121,
+   "prg": 67,
+   "type": "Live!"
+  },
+  {
+   "name": "Choir",
+   "category": "Strings&Choir",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 112,
+   "prg": 53,
+   "type": "Regular"
+  },
+  {
+   "name": "BaritoneSax",
+   "category": "Woodwind",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 112,
+   "prg": 68,
+   "type": "Regular"
+  },
+  {
+   "name": "GothicVox",
+   "category": "Strings&Choir",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 113,
+   "prg": 54,
+   "type": "Regular"
+  },
+  {
+   "name": "BalladTenor",
+   "category": "Woodwind",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 126,
+   "prg": 67,
+   "type": "Sweet!"
+  },
+  {
+   "name": "AirChoir",
+   "category": "Strings&Choir",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 112,
+   "prg": 55,
+   "type": "Regular"
+  },
+  {
+   "name": "AltoSax",
+   "category": "Woodwind",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 112,
+   "prg": 66,
+   "type": "Regular"
+  },
+  {
+   "name": "VoxHumana",
+   "category": "Strings&Choir",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 112,
+   "prg": 54,
+   "type": "Regular"
+  },
+  {
+   "name": "SoftSoprano",
+   "category": "Woodwind",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 112,
+   "prg": 65,
+   "type": "Regular"
+  },
+  {
+   "name": "Fiddle",
+   "category": "Strings&Choir",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 112,
+   "prg": 111,
+   "type": "Regular"
+  },
+  {
+   "name": "BreathyTenor",
+   "category": "Woodwind",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 117,
+   "prg": 67,
+   "type": "Sweet!"
+  },
+  {
+   "name": "Banjo",
+   "category": "Strings&Choir",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 112,
+   "prg": 106,
+   "type": "Regular"
+  },
+  {
+   "name": "HardTenor",
+   "category": "Woodwind",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 112,
+   "prg": 67,
+   "type": "Regular"
+  },
+  {
+   "name": "Hackbrett",
+   "category": "Strings&Choir",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 113,
+   "prg": 47,
+   "type": "Regular"
+  },
+  {
+   "name": "ClassicalFlute",
+   "category": "Woodwind",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 115,
+   "prg": 74,
+   "type": "Sweet!"
+  },
+  {
+   "name": "Sitar",
+   "category": "Strings&Choir",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 112,
+   "prg": 105,
+   "type": "Regular"
+  },
+  {
+   "name": "ClassicalClarinet",
+   "category": "Woodwind",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 112,
+   "prg": 72,
+   "type": "Regular"
+  },
+  {
+   "name": "BrightSitar",
+   "category": "Strings&Choir",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 113,
+   "prg": 105,
+   "type": "Regular"
+  },
+  {
+   "name": "ClassicalOboe",
+   "category": "Woodwind",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 113,
+   "prg": 69,
+   "type": "Sweet!"
+  },
+  {
+   "name": "Koto",
+   "category": "Strings&Choir",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 112,
+   "prg": 108,
+   "type": "Regular"
+  },
+  {
+   "name": "EnglishHorn",
+   "category": "Woodwind",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 112,
+   "prg": 70,
+   "type": "Regular"
+  },
+  {
+   "name": "Shamisen",
+   "category": "Strings&Choir",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 112,
+   "prg": 107,
+   "type": "Regular"
+  },
+  {
+   "name": "Bassoon",
+   "category": "Woodwind",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 112,
+   "prg": 71,
+   "type": "Regular"
+  },
+  {
+   "name": "Oud",
+   "category": "Strings&Choir",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 113,
+   "prg": 106,
+   "type": "Regular"
+  },
+  {
+   "name": "JazzFlute",
+   "category": "Woodwind",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 114,
+   "prg": 74,
+   "type": "Sweet!"
+  },
+  {
+   "name": "Kanoun",
+   "category": "Strings&Choir",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 113,
+   "prg": 108,
+   "type": "Regular"
+  },
+  {
+   "name": "BreathyFlute",
+   "category": "Woodwind",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 112,
+   "prg": 74,
+   "type": "Regular"
+  },
+  {
+   "name": "Watariyat",
+   "category": "Strings&Choir",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 125,
+   "prg": 49,
+   "type": "Regular"
+  },
+  {
+   "name": "OrchestralOboe",
+   "category": "Woodwind",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 112,
+   "prg": 69,
+   "type": "Regular"
+  },
+  {
+   "name": "ErHu",
+   "category": "Strings&Choir",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 113,
+   "prg": 111,
+   "type": "Regular"
+  },
+  {
+   "name": "JazzClarinet",
+   "category": "Woodwind",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 114,
+   "prg": 72,
+   "type": "Sweet!"
+  },
+  {
+   "name": "PiPa",
+   "category": "Strings&Choir",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 119,
+   "prg": 106,
+   "type": "Regular"
+  },
+  {
+   "name": "Piccolo",
+   "category": "Woodwind",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 112,
+   "prg": 73,
+   "type": "Regular"
+  },
+  {
+   "name": "Orchestra",
+   "category": "Strings&Choir",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 116,
+   "prg": 50,
+   "type": "Live!"
+  },
+  {
+   "name": "BalladPanFlute",
+   "category": "Woodwind",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 113,
+   "prg": 76,
+   "type": "Sweet!"
+  },
+  {
+   "name": "Symphonic",
+   "category": "Strings&Choir",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 114,
+   "prg": 49,
+   "type": "Regular"
+  },
+  {
+   "name": "ChiffPanFlute",
+   "category": "Woodwind",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 113,
+   "prg": 74,
+   "type": "Regular"
+  },
+  {
+   "name": "Whistle",
+   "category": "Woodwind",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 112,
+   "prg": 79,
+   "type": "Regular"
+  },
+  {
+   "name": "Wave2001",
+   "category": "Synth",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 112,
+   "prg": 96,
+   "type": "Regular"
+  },
+  {
+   "name": "Recorder",
+   "category": "Woodwind",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 112,
+   "prg": 75,
+   "type": "Regular"
+  },
+  {
+   "name": "Atmosphere",
+   "category": "Synth",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 112,
+   "prg": 100,
+   "type": "Regular"
+  },
+  {
+   "name": "WoodwindsEns",
+   "category": "Woodwind",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 113,
+   "prg": 67,
+   "type": "Regular"
+  },
+  {
+   "name": "XenonPad",
+   "category": "Synth",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 112,
+   "prg": 92,
+   "type": "Regular"
+  },
+  {
+   "name": "Ocarina",
+   "category": "Woodwind",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 112,
+   "prg": 80,
+   "type": "Regular"
+  },
+  {
+   "name": "Equinox",
+   "category": "Synth",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 112,
+   "prg": 95,
+   "type": "Regular"
+  },
+  {
+   "name": "Bagpipe",
+   "category": "Woodwind",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 112,
+   "prg": 110,
+   "type": "Regular"
+  },
+  {
+   "name": "Fantasia",
+   "category": "Synth",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 112,
+   "prg": 89,
+   "type": "Regular"
+  },
+  {
+   "name": "EthnicFlute",
+   "category": "Woodwind",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 112,
+   "prg": 76,
+   "type": "Regular"
+  },
+  {
+   "name": "DX Pad",
+   "category": "Synth",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 112,
+   "prg": 93,
+   "type": "Regular"
+  },
+  {
+   "name": "Shakuhachi",
+   "category": "Woodwind",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 112,
+   "prg": 78,
+   "type": "Regular"
+  },
+  {
+   "name": "Symbiont",
+   "category": "Synth",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 113,
+   "prg": 89,
+   "type": "Regular"
+  },
+  {
+   "name": "Nay",
+   "category": "Woodwind",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 114,
+   "prg": 78,
+   "type": "Regular"
+  },
+  {
+   "name": "Stargate",
+   "category": "Synth",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 114,
+   "prg": 89,
+   "type": "Regular"
+  },
+  {
+   "name": "DiZi",
+   "category": "Woodwind",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 118,
+   "prg": 74,
+   "type": "Regular"
+  },
+  {
+   "name": "Area51",
+   "category": "Synth",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 112,
+   "prg": 90,
+   "type": "Regular"
+  },
+  {
+   "name": "Sheng",
+   "category": "Woodwind",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 116,
+   "prg": 110,
+   "type": "Regular"
+  },
+  {
+   "name": "DarkMoon",
+   "category": "Synth",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 113,
+   "prg": 90,
+   "type": "Regular"
+  },
+  {
+   "name": "Gemini",
+   "category": "Synth",
+   "group": "Preset",
+   "msb": 104,
+   "lsb": 20,
+   "prg": 91,
+   "type": "Regular"
+  },
+  {
+   "name": "Ionosphere",
+   "category": "Synth",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 115,
+   "prg": 95,
+   "type": "Regular"
+  },
+  {
+   "name": "HandsUp!",
+   "category": "Synth",
+   "group": "Preset",
+   "msb": 104,
+   "lsb": 21,
+   "prg": 91,
+   "type": "Regular"
+  },
+  {
+   "name": "GoldenAge",
+   "category": "Synth",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 115,
+   "prg": 89,
+   "type": "Regular"
+  },
+  {
+   "name": "PunchyChordz",
+   "category": "Synth",
+   "group": "Preset",
+   "msb": 104,
+   "lsb": 24,
+   "prg": 91,
+   "type": "Regular"
+  },
+  {
+   "name": "Solaris",
+   "category": "Synth",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 114,
+   "prg": 95,
+   "type": "Regular"
+  },
+  {
+   "name": "DeepSubMW",
+   "category": "Synth",
+   "group": "Preset",
+   "msb": 104,
+   "lsb": 18,
+   "prg": 88,
+   "type": "Regular"
+  },
+  {
+   "name": "Millennium",
+   "category": "Synth",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 117,
+   "prg": 89,
+   "type": "Regular"
+  },
+  {
+   "name": "RS DualSquare",
+   "category": "Synth",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 127,
+   "prg": 81,
+   "type": "Regular"
+  },
+  {
+   "name": "Dunes",
+   "category": "Synth",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 114,
+   "prg": 90,
+   "type": "Regular"
+  },
+  {
+   "name": "RS SawLead1",
+   "category": "Synth",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 104,
+   "prg": 82,
+   "type": "Regular"
+  },
+  {
+   "name": "LFO Sync1",
+   "category": "Synth",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 108,
+   "prg": 102,
+   "type": "Regular"
+  },
+  {
+   "name": "RS SawLead2",
+   "category": "Synth",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 106,
+   "prg": 82,
+   "type": "Regular"
+  },
+  {
+   "name": "LFO Sync2",
+   "category": "Synth",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 107,
+   "prg": 102,
+   "type": "Regular"
+  },
+  {
+   "name": "RS DualSaw",
+   "category": "Synth",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 109,
+   "prg": 82,
+   "type": "Regular"
+  },
+  {
+   "name": "LFO Sync3",
+   "category": "Synth",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 109,
+   "prg": 102,
+   "type": "Regular"
+  },
+  {
+   "name": "RS TechSaw",
+   "category": "Synth",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 108,
+   "prg": 82,
+   "type": "Regular"
+  },
+  {
+   "name": "LFO Sync4",
+   "category": "Synth",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 106,
+   "prg": 102,
+   "type": "Regular"
+  },
+  {
+   "name": "RS RampLead",
+   "category": "Synth",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 107,
+   "prg": 82,
+   "type": "Regular"
+  },
+  {
+   "name": "LFO Sync5",
+   "category": "Synth",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 105,
+   "prg": 102,
+   "type": "Regular"
+  },
+  {
+   "name": "RS DistortionLead",
+   "category": "Synth",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 114,
+   "prg": 84,
+   "type": "Regular"
+  },
+  {
+   "name": "LFO Pad",
+   "category": "Synth",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 104,
+   "prg": 102,
+   "type": "Regular"
+  },
+  {
+   "name": "RS QuackLead",
+   "category": "Synth",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 119,
+   "prg": 85,
+   "type": "Regular"
+  },
+  {
+   "name": "Noise",
+   "category": "Synth",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 120,
+   "prg": 123,
+   "type": "Regular"
+  },
+  {
+   "name": "BriteDecay",
+   "category": "Synth",
+   "group": "Preset",
+   "msb": 104,
+   "lsb": 5,
+   "prg": 85,
+   "type": "Regular"
+  },
+  {
+   "name": "Vibraphone",
+   "category": "Perc.&Drums",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 112,
+   "prg": 12,
+   "type": "Regular"
+  },
+  {
+   "name": "RS Sync1",
+   "category": "Synth",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 105,
+   "prg": 82,
+   "type": "Regular"
+  },
+  {
+   "name": "JazzVibes",
+   "category": "Perc.&Drums",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 113,
+   "prg": 12,
+   "type": "Regular"
+  },
+  {
+   "name": "RS Sync2",
+   "category": "Synth",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 119,
+   "prg": 88,
+   "type": "Regular"
+  },
+  {
+   "name": "Glockenspiel",
+   "category": "Perc.&Drums",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 112,
+   "prg": 10,
+   "type": "Regular"
+  },
+  {
+   "name": "RS ShortResonance",
+   "category": "Synth",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 116,
+   "prg": 91,
+   "type": "Regular"
+  },
+  {
+   "name": "Xylophone",
+   "category": "Perc.&Drums",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 112,
+   "prg": 14,
+   "type": "Regular"
+  },
+  {
+   "name": "DancyHook",
+   "category": "Synth",
+   "group": "Preset",
+   "msb": 104,
+   "lsb": 9,
+   "prg": 82,
+   "type": "Regular"
+  },
+  {
+   "name": "Marimba",
+   "category": "Perc.&Drums",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 112,
+   "prg": 13,
+   "type": "Regular"
+  },
+  {
+   "name": "ClubLead",
+   "category": "Synth",
+   "group": "Preset",
+   "msb": 104,
+   "lsb": 21,
+   "prg": 82,
+   "type": "Regular"
+  },
+  {
+   "name": "Celesta",
+   "category": "Perc.&Drums",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 112,
+   "prg": 9,
+   "type": "Regular"
+  },
+  {
+   "name": "ResoLead",
+   "category": "Synth",
+   "group": "Preset",
+   "msb": 104,
+   "lsb": 22,
+   "prg": 82,
+   "type": "Regular"
+  },
+  {
+   "name": "TubularBells",
+   "category": "Perc.&Drums",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 112,
+   "prg": 15,
+   "type": "Regular"
+  },
+  {
+   "name": "DanceLead",
+   "category": "Synth",
+   "group": "Preset",
+   "msb": 104,
+   "lsb": 23,
+   "prg": 82,
+   "type": "Regular"
+  },
+  {
+   "name": "SteelDrums",
+   "category": "Perc.&Drums",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 112,
+   "prg": 115,
+   "type": "Regular"
+  },
+  {
+   "name": "VCF Dance",
+   "category": "Synth",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 114,
+   "prg": 87,
+   "type": "Regular"
+  },
+  {
+   "name": "MusicBox",
+   "category": "Perc.&Drums",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 112,
+   "prg": 11,
+   "type": "Regular"
+  },
+  {
+   "name": "DanceHook",
+   "category": "Synth",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 112,
+   "prg": 87,
+   "type": "Regular"
+  },
+  {
+   "name": "Timpani",
+   "category": "Perc.&Drums",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 112,
+   "prg": 48,
+   "type": "Regular"
+  },
+  {
+   "name": "TranceSeq",
+   "category": "Synth",
+   "group": "Preset",
+   "msb": 104,
+   "lsb": 4,
+   "prg": 88,
+   "type": "Regular"
+  },
+  {
+   "name": "FastRotaryVibes",
+   "category": "Perc.&Drums",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 115,
+   "prg": 12,
+   "type": "Regular"
+  },
+  {
+   "name": "Oxygen",
+   "category": "Synth",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 122,
+   "prg": 82,
+   "type": "Regular"
+  },
+  {
+   "name": "StraightVibes",
+   "category": "Perc.&Drums",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 116,
+   "prg": 12,
+   "type": "Regular"
+  },
+  {
+   "name": "Matrix",
+   "category": "Synth",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 123,
+   "prg": 82,
+   "type": "Regular"
+  },
+  {
+   "name": "Kalimba",
+   "category": "Perc.&Drums",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 112,
+   "prg": 109,
+   "type": "Regular"
+  },
+  {
+   "name": "WireLead",
+   "category": "Synth",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 120,
+   "prg": 82,
+   "type": "Regular"
+  },
+  {
+   "name": "Dulcimer",
+   "category": "Perc.&Drums",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 112,
+   "prg": 16,
+   "type": "Regular"
+  },
+  {
+   "name": "HipLead",
+   "category": "Synth",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 113,
+   "prg": 81,
+   "type": "Regular"
+  },
+  {
+   "name": "PowerKit1",
+   "category": "Perc.&Drums",
+   "group": "Preset",
+   "msb": 127,
+   "lsb": 0,
+   "prg": 88,
+   "type": "Drums"
+  },
+  {
+   "name": "HopLead",
+   "category": "Synth",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 117,
+   "prg": 81,
+   "type": "Regular"
+  },
+  {
+   "name": "PowerKit2",
+   "category": "Perc.&Drums",
+   "group": "Preset",
+   "msb": 127,
+   "lsb": 0,
+   "prg": 89,
+   "type": "Drums"
+  },
+  {
+   "name": "FireWire",
+   "category": "Synth",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 116,
+   "prg": 82,
+   "type": "Regular"
+  },
+  {
+   "name": "StandardKit1",
+   "category": "Perc.&Drums",
+   "group": "Preset",
+   "msb": 127,
+   "lsb": 0,
+   "prg": 1,
+   "type": "Drums"
+  },
+  {
+   "name": "Analogon",
+   "category": "Synth",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 115,
+   "prg": 82,
+   "type": "Regular"
+  },
+  {
+   "name": "StandardKit2",
+   "category": "Perc.&Drums",
+   "group": "Preset",
+   "msb": 127,
+   "lsb": 0,
+   "prg": 2,
+   "type": "Drums"
+  },
+  {
+   "name": "Blaster",
+   "category": "Synth",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 114,
+   "prg": 82,
+   "type": "Regular"
+  },
+  {
+   "name": "HitKit",
+   "category": "Perc.&Drums",
+   "group": "Preset",
+   "msb": 127,
+   "lsb": 0,
+   "prg": 5,
+   "type": "Drums"
+  },
+  {
+   "name": "Skyline",
+   "category": "Synth",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 115,
+   "prg": 85,
+   "type": "Regular"
+  },
+  {
+   "name": "JazzKit",
+   "category": "Perc.&Drums",
+   "group": "Preset",
+   "msb": 127,
+   "lsb": 0,
+   "prg": 33,
+   "type": "Drums"
+  },
+  {
+   "name": "SquareLead",
+   "category": "Synth",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 112,
+   "prg": 81,
+   "type": "Regular"
+  },
+  {
+   "name": "BrushKit",
+   "category": "Perc.&Drums",
+   "group": "Preset",
+   "msb": 127,
+   "lsb": 0,
+   "prg": 41,
+   "type": "Drums"
+  },
+  {
+   "name": "SawLead",
+   "category": "Synth",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 112,
+   "prg": 82,
+   "type": "Regular"
+  },
+  {
+   "name": "RoomKit",
+   "category": "Perc.&Drums",
+   "group": "Preset",
+   "msb": 127,
+   "lsb": 0,
+   "prg": 9,
+   "type": "Drums"
+  },
+  {
+   "name": "TinyLead",
+   "category": "Synth",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 118,
+   "prg": 81,
+   "type": "Regular"
+  },
+  {
+   "name": "RockKit",
+   "category": "Perc.&Drums",
+   "group": "Preset",
+   "msb": 127,
+   "lsb": 0,
+   "prg": 17,
+   "type": "Drums"
+  },
+  {
+   "name": "FunkyLead",
+   "category": "Synth",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 121,
+   "prg": 82,
+   "type": "Regular"
+  },
+  {
+   "name": "ElectroKit",
+   "category": "Perc.&Drums",
+   "group": "Preset",
+   "msb": 127,
+   "lsb": 0,
+   "prg": 25,
+   "type": "Drums"
+  },
+  {
+   "name": "Paraglide",
+   "category": "Synth",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 114,
+   "prg": 85,
+   "type": "Regular"
+  },
+  {
+   "name": "HouseKit",
+   "category": "Perc.&Drums",
+   "group": "Preset",
+   "msb": 127,
+   "lsb": 0,
+   "prg": 61,
+   "type": "Drums"
+  },
+  {
+   "name": "Portatone",
+   "category": "Synth",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 112,
+   "prg": 85,
+   "type": "Regular"
+  },
+  {
+   "name": "AnalogT8Kit",
+   "category": "Perc.&Drums",
+   "group": "Preset",
+   "msb": 127,
+   "lsb": 0,
+   "prg": 59,
+   "type": "Drums"
+  },
+  {
+   "name": "BigLead",
+   "category": "Synth",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 113,
+   "prg": 82,
+   "type": "Regular"
+  },
+  {
+   "name": "AnalogT9Kit",
+   "category": "Perc.&Drums",
+   "group": "Preset",
+   "msb": 127,
+   "lsb": 0,
+   "prg": 60,
+   "type": "Drums"
+  },
+  {
+   "name": "Warp",
+   "category": "Synth",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 117,
+   "prg": 82,
+   "type": "Regular"
+  },
+  {
+   "name": "BreakKit",
+   "category": "Perc.&Drums",
+   "group": "Preset",
+   "msb": 127,
+   "lsb": 0,
+   "prg": 58,
+   "type": "Drums"
+  },
+  {
+   "name": "Fargo",
+   "category": "Synth",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 119,
+   "prg": 82,
+   "type": "Regular"
+  },
+  {
+   "name": "HipHopKit",
+   "category": "Perc.&Drums",
+   "group": "Preset",
+   "msb": 127,
+   "lsb": 0,
+   "prg": 57,
+   "type": "Drums"
+  },
+  {
+   "name": "Adrenaline",
+   "category": "Synth",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 113,
+   "prg": 85,
+   "type": "Regular"
+  },
+  {
+   "name": "AnalogKit",
+   "category": "Perc.&Drums",
+   "group": "Preset",
+   "msb": 127,
+   "lsb": 0,
+   "prg": 26,
+   "type": "Drums"
+  },
+  {
+   "name": "Stardust",
+   "category": "Synth",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 112,
+   "prg": 99,
+   "type": "Regular"
+  },
+  {
+   "name": "DanceKit",
+   "category": "Perc.&Drums",
+   "group": "Preset",
+   "msb": 127,
+   "lsb": 0,
+   "prg": 28,
+   "type": "Drums"
+  },
+  {
+   "name": "AeroLead",
+   "category": "Synth",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 112,
+   "prg": 84,
+   "type": "Regular"
+  },
+  {
+   "name": "SymphonyKit",
+   "category": "Perc.&Drums",
+   "group": "Preset",
+   "msb": 127,
+   "lsb": 0,
+   "prg": 49,
+   "type": "Drums"
+  },
+  {
+   "name": "MiniLead",
+   "category": "Synth",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 114,
+   "prg": 81,
+   "type": "Regular"
+  },
+  {
+   "name": "BrasilKit1",
+   "category": "Perc.&Drums",
+   "group": "Preset",
+   "msb": 126,
+   "lsb": 0,
+   "prg": 98,
+   "type": "SFX Kit"
+  },
+  {
+   "name": "Impact",
+   "category": "Synth",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 113,
+   "prg": 88,
+   "type": "Regular"
+  },
+  {
+   "name": "BrasilKit2",
+   "category": "Perc.&Drums",
+   "group": "Preset",
+   "msb": 126,
+   "lsb": 0,
+   "prg": 99,
+   "type": "SFX Kit"
+  },
+  {
+   "name": "SunBell",
+   "category": "Synth",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 113,
+   "prg": 99,
+   "type": "Regular"
+  },
+  {
+   "name": "Berimbau&Surdo",
+   "category": "Perc.&Drums",
+   "group": "Preset",
+   "msb": 126,
+   "lsb": 0,
+   "prg": 42,
+   "type": "SFX Kit"
+  },
+  {
+   "name": "UnderHeim",
+   "category": "Synth",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 112,
+   "prg": 88,
+   "type": "Regular"
+  },
+  {
+   "name": "CubanKit",
+   "category": "Perc.&Drums",
+   "group": "Preset",
+   "msb": 126,
+   "lsb": 0,
+   "prg": 41,
+   "type": "SFX Kit"
+  },
+  {
+   "name": "HiBias",
+   "category": "Synth",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 116,
+   "prg": 81,
+   "type": "Regular"
+  },
+  {
+   "name": "PopLatinKit",
+   "category": "Perc.&Drums",
+   "group": "Preset",
+   "msb": 126,
+   "lsb": 0,
+   "prg": 44,
+   "type": "SFX Kit"
+  },
+  {
+   "name": "VinylLead",
+   "category": "Synth",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 115,
+   "prg": 81,
+   "type": "Regular"
+  },
+  {
+   "name": "ArabicKit1",
+   "category": "Perc.&Drums",
+   "group": "Preset",
+   "msb": 126,
+   "lsb": 0,
+   "prg": 37,
+   "type": "SFX Kit"
+  },
+  {
+   "name": "RS WarmPad",
+   "category": "Synth",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 113,
+   "prg": 92,
+   "type": "Regular"
+  },
+  {
+   "name": "ArabicKit2",
+   "category": "Perc.&Drums",
+   "group": "Preset",
+   "msb": 126,
+   "lsb": 0,
+   "prg": 36,
+   "type": "SFX Kit"
+  },
+  {
+   "name": "RS NoisePad",
+   "category": "Synth",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 124,
+   "prg": 90,
+   "type": "Regular"
+  },
+  {
+   "name": "ArabicMixtureKit",
+   "category": "Perc.&Drums",
+   "group": "Preset",
+   "msb": 126,
+   "lsb": 0,
+   "prg": 65,
+   "type": "SFX Kit"
+  },
+  {
+   "name": "RS TeknoMan",
+   "category": "Synth",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 125,
+   "prg": 90,
+   "type": "Regular"
+  },
+  {
+   "name": "IndianKit",
+   "category": "Perc.&Drums",
+   "group": "Preset",
+   "msb": 126,
+   "lsb": 0,
+   "prg": 115,
+   "type": "SFX Kit"
+  },
+  {
+   "name": "RS AnalogPad",
+   "category": "Synth",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 126,
+   "prg": 90,
+   "type": "Regular"
+  },
+  {
+   "name": "ChineseKit",
+   "category": "Perc.&Drums",
+   "group": "Preset",
+   "msb": 126,
+   "lsb": 0,
+   "prg": 125,
+   "type": "SFX Kit"
+  },
+  {
+   "name": "RS SynthPad",
+   "category": "Synth",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 123,
+   "prg": 90,
+   "type": "Regular"
+  },
+  {
+   "name": "ChineseMixtureKit",
+   "category": "Perc.&Drums",
+   "group": "Preset",
+   "msb": 127,
+   "lsb": 0,
+   "prg": 128,
+   "type": "SFX Kit"
+  },
+  {
+   "name": "VP Soft",
+   "category": "Synth",
+   "group": "Preset",
+   "msb": 104,
+   "lsb": 0,
+   "prg": 90,
+   "type": "Regular"
+  },
+  {
+   "name": "BassDrumKit",
+   "category": "Perc.&Drums",
+   "group": "Preset",
+   "msb": 126,
+   "lsb": 0,
+   "prg": 21,
+   "type": "SFX Kit"
+  },
+  {
+   "name": "DarkFatSaw",
+   "category": "Synth",
+   "group": "Preset",
+   "msb": 104,
+   "lsb": 2,
+   "prg": 90,
+   "type": "Regular"
+  },
+  {
+   "name": "ReverseBsDrumKit",
+   "category": "Perc.&Drums",
+   "group": "Preset",
+   "msb": 126,
+   "lsb": 0,
+   "prg": 22,
+   "type": "SFX Kit"
+  },
+  {
+   "name": "LightPad",
+   "category": "Synth",
+   "group": "Preset",
+   "msb": 104,
+   "lsb": 2,
+   "prg": 52,
+   "type": "Regular"
+  },
+  {
+   "name": "SFX Kit1",
+   "category": "Perc.&Drums",
+   "group": "Preset",
+   "msb": 126,
+   "lsb": 0,
+   "prg": 1,
+   "type": "SFX Kit"
+  },
+  {
+   "name": "VanillaPad",
+   "category": "Synth",
+   "group": "Preset",
+   "msb": 104,
+   "lsb": 24,
+   "prg": 95,
+   "type": "Regular"
+  },
+  {
+   "name": "SFX Kit2",
+   "category": "Perc.&Drums",
+   "group": "Preset",
+   "msb": 126,
+   "lsb": 0,
+   "prg": 2,
+   "type": "SFX Kit"
+  },
+  {
+   "name": "VanillaWarmth",
+   "category": "Synth",
+   "group": "Preset",
+   "msb": 104,
+   "lsb": 25,
+   "prg": 95,
+   "type": "Regular"
+  },
+  {
+   "name": "AnimalKit",
+   "category": "Perc.&Drums",
+   "group": "Preset",
+   "msb": 126,
+   "lsb": 0,
+   "prg": 112,
+   "type": "SFX Kit"
+  },
+  {
+   "name": "ButterStrings",
+   "category": "Synth",
+   "group": "Preset",
+   "msb": 104,
+   "lsb": 2,
+   "prg": 51,
+   "type": "Regular"
+  },
+  {
+   "name": "SweetHeaven",
+   "category": "Synth",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 118,
+   "prg": 89,
+   "type": "Regular"
+  },
+  {
+   "name": "DreamHeaven",
+   "category": "Synth",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 121,
+   "prg": 89,
+   "type": "Regular"
+  },
+  {
+   "name": "Insomnia",
+   "category": "Synth",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 113,
+   "prg": 95,
+   "type": "Regular"
+  },
+  {
+   "name": "NeoWarmPad",
+   "category": "Synth",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 115,
+   "prg": 90,
+   "type": "Regular"
+  },
+  {
+   "name": "CyberPad",
+   "category": "Synth",
+   "group": "Preset",
+   "msb": 0,
+   "lsb": 113,
+   "prg": 100,
+   "type": "Regular"
+  },
+  {
+   "name": "GrandPiano",
+   "category": "Piano",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 0,
+   "prg": 1,
+   "type": "Regular"
+  },
+  {
+   "name": "Perc.Organ2",
+   "category": "Organ",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 37,
+   "prg": 18,
+   "type": "Regular"
+  },
+  {
+   "name": "GrndPianoKSP",
+   "category": "Piano",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 1,
+   "prg": 1,
+   "type": "Regular"
+  },
+  {
+   "name": "RockOrgan",
+   "category": "Organ",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 0,
+   "prg": 19,
+   "type": "Regular"
+  },
+  {
+   "name": "MellowGrPno",
+   "category": "Piano",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 18,
+   "prg": 1,
+   "type": "Regular"
+  },
+  {
+   "name": "RotaryOrgan",
+   "category": "Organ",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 64,
+   "prg": 19,
+   "type": "Regular"
+  },
+  {
+   "name": "PianoStrings",
+   "category": "Piano",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 40,
+   "prg": 1,
+   "type": "Regular"
+  },
+  {
+   "name": "SlowRotaryOrg",
+   "category": "Organ",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 65,
+   "prg": 19,
+   "type": "Regular"
+  },
+  {
+   "name": "Dream",
+   "category": "Piano",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 41,
+   "prg": 1,
+   "type": "Regular"
+  },
+  {
+   "name": "FastRotaryOrg",
+   "category": "Organ",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 66,
+   "prg": 19,
+   "type": "Regular"
+  },
+  {
+   "name": "BrightPiano",
+   "category": "Piano",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 0,
+   "prg": 2,
+   "type": "Regular"
+  },
+  {
+   "name": "ChurchOrgan",
+   "category": "Organ",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 0,
+   "prg": 20,
+   "type": "Regular"
+  },
+  {
+   "name": "BritePnoKSP",
+   "category": "Piano",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 1,
+   "prg": 2,
+   "type": "Regular"
+  },
+  {
+   "name": "ChurchOrgan3",
+   "category": "Organ",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 32,
+   "prg": 20,
+   "type": "Regular"
+  },
+  {
+   "name": "ElecGrandPno",
+   "category": "Piano",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 0,
+   "prg": 3,
+   "type": "Regular"
+  },
+  {
+   "name": "ChurchOrgan2",
+   "category": "Organ",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 35,
+   "prg": 20,
+   "type": "Regular"
+  },
+  {
+   "name": "ElecGrPnoKSP",
+   "category": "Piano",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 1,
+   "prg": 3,
+   "type": "Regular"
+  },
+  {
+   "name": "NotreDame",
+   "category": "Organ",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 40,
+   "prg": 20,
+   "type": "Regular"
+  },
+  {
+   "name": "DetunedCP80",
+   "category": "Piano",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 32,
+   "prg": 3,
+   "type": "Regular"
+  },
+  {
+   "name": "OrganFlute",
+   "category": "Organ",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 64,
+   "prg": 20,
+   "type": "Regular"
+  },
+  {
+   "name": "LayeredCP1",
+   "category": "Piano",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 40,
+   "prg": 3,
+   "type": "Regular"
+  },
+  {
+   "name": "Trem.OrganFl",
+   "category": "Organ",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 65,
+   "prg": 20,
+   "type": "Regular"
+  },
+  {
+   "name": "LayeredCP2",
+   "category": "Piano",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 41,
+   "prg": 3,
+   "type": "Regular"
+  },
+  {
+   "name": "ReedOrgan",
+   "category": "Organ",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 0,
+   "prg": 21,
+   "type": "Regular"
+  },
+  {
+   "name": "Honkytonk",
+   "category": "Piano",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 0,
+   "prg": 4,
+   "type": "Regular"
+  },
+  {
+   "name": "PuffOrgan",
+   "category": "Organ",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 40,
+   "prg": 21,
+   "type": "Regular"
+  },
+  {
+   "name": "HonkytonkKSP",
+   "category": "Piano",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 1,
+   "prg": 4,
+   "type": "Regular"
+  },
+  {
+   "name": "Accordion",
+   "category": "Organ",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 0,
+   "prg": 22,
+   "type": "Regular"
+  },
+  {
+   "name": "El.Piano1",
+   "category": "Piano",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 0,
+   "prg": 5,
+   "type": "Regular"
+  },
+  {
+   "name": "AccordIt",
+   "category": "Organ",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 32,
+   "prg": 22,
+   "type": "Regular"
+  },
+  {
+   "name": "El.Piano1KSP",
+   "category": "Piano",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 1,
+   "prg": 5,
+   "type": "Regular"
+  },
+  {
+   "name": "Harmonica",
+   "category": "Organ",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 0,
+   "prg": 23,
+   "type": "Regular"
+  },
+  {
+   "name": "MellowEP",
+   "category": "Piano",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 18,
+   "prg": 5,
+   "type": "Regular"
+  },
+  {
+   "name": "Harmonica2",
+   "category": "Organ",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 32,
+   "prg": 23,
+   "type": "Regular"
+  },
+  {
+   "name": "ChorusEP1",
+   "category": "Piano",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 32,
+   "prg": 5,
+   "type": "Regular"
+  },
+  {
+   "name": "TangoAccord",
+   "category": "Organ",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 0,
+   "prg": 24,
+   "type": "Regular"
+  },
+  {
+   "name": "HardEl.Piano",
+   "category": "Piano",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 40,
+   "prg": 5,
+   "type": "Regular"
+  },
+  {
+   "name": "TangoAccord2",
+   "category": "Organ",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 64,
+   "prg": 24,
+   "type": "Regular"
+  },
+  {
+   "name": "VXfadeEl.P1",
+   "category": "Piano",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 45,
+   "prg": 5,
+   "type": "Regular"
+  },
+  {
+   "name": "NylonGuitar",
+   "category": "Guitar",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 0,
+   "prg": 25,
+   "type": "Regular"
+  },
+  {
+   "name": "60sEl.Piano",
+   "category": "Piano",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 64,
+   "prg": 5,
+   "type": "Regular"
+  },
+  {
+   "name": "NylonGuitar2",
+   "category": "Guitar",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 16,
+   "prg": 25,
+   "type": "Regular"
+  },
+  {
+   "name": "El.Piano2",
+   "category": "Piano",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 0,
+   "prg": 6,
+   "type": "Regular"
+  },
+  {
+   "name": "NylonGuitar3",
+   "category": "Guitar",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 25,
+   "prg": 25,
+   "type": "Regular"
+  },
+  {
+   "name": "El.Piano2KSP",
+   "category": "Piano",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 1,
+   "prg": 6,
+   "type": "Regular"
+  },
+  {
+   "name": "VelGtrHarmo",
+   "category": "Guitar",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 43,
+   "prg": 25,
+   "type": "Regular"
+  },
+  {
+   "name": "ChorusEP2",
+   "category": "Piano",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 32,
+   "prg": 6,
+   "type": "Regular"
+  },
+  {
+   "name": "Ukulele",
+   "category": "Guitar",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 96,
+   "prg": 25,
+   "type": "Regular"
+  },
+  {
+   "name": "DXEPHard",
+   "category": "Piano",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 33,
+   "prg": 6,
+   "type": "Regular"
+  },
+  {
+   "name": "SteelGuitar",
+   "category": "Guitar",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 0,
+   "prg": 26,
+   "type": "Regular"
+  },
+  {
+   "name": "DXLegendEP",
+   "category": "Piano",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 34,
+   "prg": 6,
+   "type": "Regular"
+  },
+  {
+   "name": "SteelGuitar2",
+   "category": "Guitar",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 16,
+   "prg": 26,
+   "type": "Regular"
+  },
+  {
+   "name": "DXPhaseEP",
+   "category": "Piano",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 40,
+   "prg": 6,
+   "type": "Regular"
+  },
+  {
+   "name": "12StrGuitar",
+   "category": "Guitar",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 35,
+   "prg": 26,
+   "type": "Regular"
+  },
+  {
+   "name": "DX+AnalogEP",
+   "category": "Piano",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 41,
+   "prg": 6,
+   "type": "Regular"
+  },
+  {
+   "name": "Nylon&Steel",
+   "category": "Guitar",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 40,
+   "prg": 26,
+   "type": "Regular"
+  },
+  {
+   "name": "DXKotoEP",
+   "category": "Piano",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 42,
+   "prg": 6,
+   "type": "Regular"
+  },
+  {
+   "name": "Steel&Body",
+   "category": "Guitar",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 41,
+   "prg": 26,
+   "type": "Regular"
+  },
+  {
+   "name": "VXfadeEl.P2",
+   "category": "Piano",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 45,
+   "prg": 6,
+   "type": "Regular"
+  },
+  {
+   "name": "Mandolin",
+   "category": "Guitar",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 96,
+   "prg": 26,
+   "type": "Regular"
+  },
+  {
+   "name": "Harpsichord",
+   "category": "Piano",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 0,
+   "prg": 7,
+   "type": "Regular"
+  },
+  {
+   "name": "JazzGuitar",
+   "category": "Guitar",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 0,
+   "prg": 27,
+   "type": "Regular"
+  },
+  {
+   "name": "Harpsi.KSP",
+   "category": "Piano",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 1,
+   "prg": 7,
+   "type": "Regular"
+  },
+  {
+   "name": "MellowGuitar",
+   "category": "Guitar",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 18,
+   "prg": 27,
+   "type": "Regular"
+  },
+  {
+   "name": "Harpsichord2",
+   "category": "Piano",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 25,
+   "prg": 7,
+   "type": "Regular"
+  },
+  {
+   "name": "JazzAmp",
+   "category": "Guitar",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 32,
+   "prg": 27,
+   "type": "Regular"
+  },
+  {
+   "name": "Harpsichord3",
+   "category": "Piano",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 35,
+   "prg": 7,
+   "type": "Regular"
+  },
+  {
+   "name": "CleanGuitar",
+   "category": "Guitar",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 0,
+   "prg": 28,
+   "type": "Regular"
+  },
+  {
+   "name": "Clavi.",
+   "category": "Piano",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 0,
+   "prg": 8,
+   "type": "Regular"
+  },
+  {
+   "name": "ChorusGuitar",
+   "category": "Guitar",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 32,
+   "prg": 28,
+   "type": "Regular"
+  },
+  {
+   "name": "Clavi.KSP",
+   "category": "Piano",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 1,
+   "prg": 8,
+   "type": "Regular"
+  },
+  {
+   "name": "MutedGuitar",
+   "category": "Guitar",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 0,
+   "prg": 29,
+   "type": "Regular"
+  },
+  {
+   "name": "Clavi.Wah",
+   "category": "Piano",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 27,
+   "prg": 8,
+   "type": "Regular"
+  },
+  {
+   "name": "FunkGuitar1",
+   "category": "Guitar",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 40,
+   "prg": 29,
+   "type": "Regular"
+  },
+  {
+   "name": "PulseClavi.",
+   "category": "Piano",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 64,
+   "prg": 8,
+   "type": "Regular"
+  },
+  {
+   "name": "MuteSteelGtr",
+   "category": "Guitar",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 41,
+   "prg": 29,
+   "type": "Regular"
+  },
+  {
+   "name": "PierceClavi.",
+   "category": "Piano",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 65,
+   "prg": 8,
+   "type": "Regular"
+  },
+  {
+   "name": "FunkGuitar2",
+   "category": "Guitar",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 43,
+   "prg": 29,
+   "type": "Regular"
+  },
+  {
+   "name": "Celesta",
+   "category": "ChromaticPerc",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 0,
+   "prg": 9,
+   "type": "Regular"
+  },
+  {
+   "name": "JazzMan",
+   "category": "Guitar",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 45,
+   "prg": 29,
+   "type": "Regular"
+  },
+  {
+   "name": "Glockenspiel",
+   "category": "ChromaticPerc",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 0,
+   "prg": 10,
+   "type": "Regular"
+  },
+  {
+   "name": "Overdriven",
+   "category": "Guitar",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 0,
+   "prg": 30,
+   "type": "Regular"
+  },
+  {
+   "name": "MusicBox",
+   "category": "ChromaticPerc",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 0,
+   "prg": 11,
+   "type": "Regular"
+  },
+  {
+   "name": "GuitarPinch",
+   "category": "Guitar",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 43,
+   "prg": 30,
+   "type": "Regular"
+  },
+  {
+   "name": "MusicBox2",
+   "category": "ChromaticPerc",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 64,
+   "prg": 11,
+   "type": "Regular"
+  },
+  {
+   "name": "Distortion",
+   "category": "Guitar",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 0,
+   "prg": 31,
+   "type": "Regular"
+  },
+  {
+   "name": "Vibraphone",
+   "category": "ChromaticPerc",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 0,
+   "prg": 12,
+   "type": "Regular"
+  },
+  {
+   "name": "FeedbackGtr",
+   "category": "Guitar",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 40,
+   "prg": 31,
+   "type": "Regular"
+  },
+  {
+   "name": "VibesKSP",
+   "category": "ChromaticPerc",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 1,
+   "prg": 12,
+   "type": "Regular"
+  },
+  {
+   "name": "FeedbackGtr2",
+   "category": "Guitar",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 41,
+   "prg": 31,
+   "type": "Regular"
+  },
+  {
+   "name": "HardVibes",
+   "category": "ChromaticPerc",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 45,
+   "prg": 12,
+   "type": "Regular"
+  },
+  {
+   "name": "GtrHarmonics",
+   "category": "Guitar",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 0,
+   "prg": 32,
+   "type": "Regular"
+  },
+  {
+   "name": "Marimba",
+   "category": "ChromaticPerc",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 0,
+   "prg": 13,
+   "type": "Regular"
+  },
+  {
+   "name": "GtrFeedback",
+   "category": "Guitar",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 65,
+   "prg": 32,
+   "type": "Regular"
+  },
+  {
+   "name": "MarimbaKSP",
+   "category": "ChromaticPerc",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 1,
+   "prg": 13,
+   "type": "Regular"
+  },
+  {
+   "name": "GtrHarmonics2",
+   "category": "Guitar",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 66,
+   "prg": 32,
+   "type": "Regular"
+  },
+  {
+   "name": "SineMarimba",
+   "category": "ChromaticPerc",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 64,
+   "prg": 13,
+   "type": "Regular"
+  },
+  {
+   "name": "AcousticBass",
+   "category": "Bass",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 0,
+   "prg": 33,
+   "type": "Regular"
+  },
+  {
+   "name": "Balimba",
+   "category": "ChromaticPerc",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 97,
+   "prg": 13,
+   "type": "Regular"
+  },
+  {
+   "name": "JazzRhythm",
+   "category": "Bass",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 40,
+   "prg": 33,
+   "type": "Regular"
+  },
+  {
+   "name": "LogDrums",
+   "category": "ChromaticPerc",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 98,
+   "prg": 13,
+   "type": "Regular"
+  },
+  {
+   "name": "VXUprghtBass",
+   "category": "Bass",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 45,
+   "prg": 33,
+   "type": "Regular"
+  },
+  {
+   "name": "Xylophone",
+   "category": "ChromaticPerc",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 0,
+   "prg": 14,
+   "type": "Regular"
+  },
+  {
+   "name": "FingerBass",
+   "category": "Bass",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 0,
+   "prg": 34,
+   "type": "Regular"
+  },
+  {
+   "name": "TubularBells",
+   "category": "ChromaticPerc",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 0,
+   "prg": 15,
+   "type": "Regular"
+  },
+  {
+   "name": "FingerBassDark",
+   "category": "Bass",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 18,
+   "prg": 34,
+   "type": "Regular"
+  },
+  {
+   "name": "ChurchBells",
+   "category": "ChromaticPerc",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 96,
+   "prg": 15,
+   "type": "Regular"
+  },
+  {
+   "name": "FlangeBass",
+   "category": "Bass",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 27,
+   "prg": 34,
+   "type": "Regular"
+  },
+  {
+   "name": "Carillon",
+   "category": "ChromaticPerc",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 97,
+   "prg": 15,
+   "type": "Regular"
+  },
+  {
+   "name": "Bass&DistEG",
+   "category": "Bass",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 40,
+   "prg": 34,
+   "type": "Regular"
+  },
+  {
+   "name": "Dulcimer",
+   "category": "ChromaticPerc",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 0,
+   "prg": 16,
+   "type": "Regular"
+  },
+  {
+   "name": "FingerSlap",
+   "category": "Bass",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 43,
+   "prg": 34,
+   "type": "Regular"
+  },
+  {
+   "name": "Dulcimer2",
+   "category": "ChromaticPerc",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 35,
+   "prg": 16,
+   "type": "Regular"
+  },
+  {
+   "name": "FingerBass2",
+   "category": "Bass",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 45,
+   "prg": 34,
+   "type": "Regular"
+  },
+  {
+   "name": "Cimbalom",
+   "category": "ChromaticPerc",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 96,
+   "prg": 16,
+   "type": "Regular"
+  },
+  {
+   "name": "Mod.Bass",
+   "category": "Bass",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 65,
+   "prg": 34,
+   "type": "Regular"
+  },
+  {
+   "name": "Santur",
+   "category": "ChromaticPerc",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 97,
+   "prg": 16,
+   "type": "Regular"
+  },
+  {
+   "name": "PickBass",
+   "category": "Bass",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 0,
+   "prg": 35,
+   "type": "Regular"
+  },
+  {
+   "name": "DrawbarOrgan",
+   "category": "Organ",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 0,
+   "prg": 17,
+   "type": "Regular"
+  },
+  {
+   "name": "MutePickBass",
+   "category": "Bass",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 28,
+   "prg": 35,
+   "type": "Regular"
+  },
+  {
+   "name": "DetDrawOrgan",
+   "category": "Organ",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 32,
+   "prg": 17,
+   "type": "Regular"
+  },
+  {
+   "name": "FretlessBass",
+   "category": "Bass",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 0,
+   "prg": 36,
+   "type": "Regular"
+  },
+  {
+   "name": "60sDrawOrg1",
+   "category": "Organ",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 33,
+   "prg": 17,
+   "type": "Regular"
+  },
+  {
+   "name": "Fretless2",
+   "category": "Bass",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 32,
+   "prg": 36,
+   "type": "Regular"
+  },
+  {
+   "name": "60sDrawOrg2",
+   "category": "Organ",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 34,
+   "prg": 17,
+   "type": "Regular"
+  },
+  {
+   "name": "Fretless3",
+   "category": "Bass",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 33,
+   "prg": 36,
+   "type": "Regular"
+  },
+  {
+   "name": "70sDrawOrg1",
+   "category": "Organ",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 35,
+   "prg": 17,
+   "type": "Regular"
+  },
+  {
+   "name": "Fretless4",
+   "category": "Bass",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 34,
+   "prg": 36,
+   "type": "Regular"
+  },
+  {
+   "name": "DrawbarOrg2",
+   "category": "Organ",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 36,
+   "prg": 17,
+   "type": "Regular"
+  },
+  {
+   "name": "SynthFretless",
+   "category": "Bass",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 96,
+   "prg": 36,
+   "type": "Regular"
+  },
+  {
+   "name": "60sDrawOrg3",
+   "category": "Organ",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 37,
+   "prg": 17,
+   "type": "Regular"
+  },
+  {
+   "name": "SmthFretless",
+   "category": "Bass",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 97,
+   "prg": 36,
+   "type": "Regular"
+  },
+  {
+   "name": "EvenBarOrgan",
+   "category": "Organ",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 38,
+   "prg": 17,
+   "type": "Regular"
+  },
+  {
+   "name": "SlapBass1",
+   "category": "Bass",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 0,
+   "prg": 37,
+   "type": "Regular"
+  },
+  {
+   "name": "16+2'2_3Organ",
+   "category": "Organ",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 40,
+   "prg": 17,
+   "type": "Regular"
+  },
+  {
+   "name": "ResonantSlap",
+   "category": "Bass",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 27,
+   "prg": 37,
+   "type": "Regular"
+  },
+  {
+   "name": "OrganBass",
+   "category": "Organ",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 64,
+   "prg": 17,
+   "type": "Regular"
+  },
+  {
+   "name": "PunchThumb",
+   "category": "Bass",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 32,
+   "prg": 37,
+   "type": "Regular"
+  },
+  {
+   "name": "70sDrawOrg2",
+   "category": "Organ",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 65,
+   "prg": 17,
+   "type": "Regular"
+  },
+  {
+   "name": "SlapBass2",
+   "category": "Bass",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 0,
+   "prg": 38,
+   "type": "Regular"
+  },
+  {
+   "name": "CheezyOrgan",
+   "category": "Organ",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 66,
+   "prg": 17,
+   "type": "Regular"
+  },
+  {
+   "name": "Velo.Sw.Slap",
+   "category": "Bass",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 43,
+   "prg": 38,
+   "type": "Regular"
+  },
+  {
+   "name": "DrawbarOrg3",
+   "category": "Organ",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 67,
+   "prg": 17,
+   "type": "Regular"
+  },
+  {
+   "name": "SynthBass1",
+   "category": "Bass",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 0,
+   "prg": 39,
+   "type": "Regular"
+  },
+  {
+   "name": "Perc.Organ",
+   "category": "Organ",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 0,
+   "prg": 18,
+   "type": "Regular"
+  },
+  {
+   "name": "SynthBass1Dark",
+   "category": "Bass",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 18,
+   "prg": 39,
+   "type": "Regular"
+  },
+  {
+   "name": "70sPercOrg1",
+   "category": "Organ",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 24,
+   "prg": 18,
+   "type": "Regular"
+  },
+  {
+   "name": "FastResoBass",
+   "category": "Bass",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 20,
+   "prg": 39,
+   "type": "Regular"
+  },
+  {
+   "name": "DetPercOrgan",
+   "category": "Organ",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 32,
+   "prg": 18,
+   "type": "Regular"
+  },
+  {
+   "name": "AcidBass",
+   "category": "Bass",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 24,
+   "prg": 39,
+   "type": "Regular"
+  },
+  {
+   "name": "LightOrgan",
+   "category": "Organ",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 33,
+   "prg": 18,
+   "type": "Regular"
+  },
+  {
+   "name": "ClaviBass",
+   "category": "Bass",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 35,
+   "prg": 39,
+   "type": "Regular"
+  },
+  {
+   "name": "TechnoBass",
+   "category": "Bass",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 40,
+   "prg": 39,
+   "type": "Regular"
+  },
+  {
+   "name": "HighBrass",
+   "category": "Brass",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 41,
+   "prg": 62,
+   "type": "Regular"
+  },
+  {
+   "name": "Orbiter",
+   "category": "Bass",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 64,
+   "prg": 39,
+   "type": "Regular"
+  },
+  {
+   "name": "MellowBrass",
+   "category": "Brass",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 42,
+   "prg": 62,
+   "type": "Regular"
+  },
+  {
+   "name": "SquareBass",
+   "category": "Bass",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 65,
+   "prg": 39,
+   "type": "Regular"
+  },
+  {
+   "name": "SynthBrass1",
+   "category": "Brass",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 0,
+   "prg": 63,
+   "type": "Regular"
+  },
+  {
+   "name": "RubberBass",
+   "category": "Bass",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 66,
+   "prg": 39,
+   "type": "Regular"
+  },
+  {
+   "name": "QuackBrass",
+   "category": "Brass",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 12,
+   "prg": 63,
+   "type": "Regular"
+  },
+  {
+   "name": "Hammer",
+   "category": "Bass",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 96,
+   "prg": 39,
+   "type": "Regular"
+  },
+  {
+   "name": "ResoSynBrass",
+   "category": "Brass",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 20,
+   "prg": 63,
+   "type": "Regular"
+  },
+  {
+   "name": "SynthBass2",
+   "category": "Bass",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 0,
+   "prg": 40,
+   "type": "Regular"
+  },
+  {
+   "name": "PolyBrass",
+   "category": "Brass",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 24,
+   "prg": 63,
+   "type": "Regular"
+  },
+  {
+   "name": "MellowSyBass",
+   "category": "Bass",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 6,
+   "prg": 40,
+   "type": "Regular"
+  },
+  {
+   "name": "SynthBrass3",
+   "category": "Brass",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 27,
+   "prg": 63,
+   "type": "Regular"
+  },
+  {
+   "name": "SequenceBass",
+   "category": "Bass",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 12,
+   "prg": 40,
+   "type": "Regular"
+  },
+  {
+   "name": "JumpBrass",
+   "category": "Brass",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 32,
+   "prg": 63,
+   "type": "Regular"
+  },
+  {
+   "name": "ClickSynthBass",
+   "category": "Bass",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 18,
+   "prg": 40,
+   "type": "Regular"
+  },
+  {
+   "name": "AnaVelBrass1",
+   "category": "Brass",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 45,
+   "prg": 63,
+   "type": "Regular"
+  },
+  {
+   "name": "SynthBass2Dark",
+   "category": "Bass",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 19,
+   "prg": 40,
+   "type": "Regular"
+  },
+  {
+   "name": "AnalogBrass1",
+   "category": "Brass",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 64,
+   "prg": 63,
+   "type": "Regular"
+  },
+  {
+   "name": "SmoothSynBass",
+   "category": "Bass",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 32,
+   "prg": 40,
+   "type": "Regular"
+  },
+  {
+   "name": "SynthBrass2",
+   "category": "Brass",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 0,
+   "prg": 64,
+   "type": "Regular"
+  },
+  {
+   "name": "ModulrSynBass",
+   "category": "Bass",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 40,
+   "prg": 40,
+   "type": "Regular"
+  },
+  {
+   "name": "SoftBrass",
+   "category": "Brass",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 18,
+   "prg": 64,
+   "type": "Regular"
+  },
+  {
+   "name": "DX Bass",
+   "category": "Bass",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 41,
+   "prg": 40,
+   "type": "Regular"
+  },
+  {
+   "name": "SynthBrass4",
+   "category": "Brass",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 40,
+   "prg": 64,
+   "type": "Regular"
+  },
+  {
+   "name": "XWireBass",
+   "category": "Bass",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 64,
+   "prg": 40,
+   "type": "Regular"
+  },
+  {
+   "name": "ChoirBrass",
+   "category": "Brass",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 41,
+   "prg": 64,
+   "type": "Regular"
+  },
+  {
+   "name": "Violin",
+   "category": "Strings",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 0,
+   "prg": 41,
+   "type": "Regular"
+  },
+  {
+   "name": "AnaVelBrass2",
+   "category": "Brass",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 45,
+   "prg": 64,
+   "type": "Regular"
+  },
+  {
+   "name": "SlwAtkViolin",
+   "category": "Strings",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 8,
+   "prg": 41,
+   "type": "Regular"
+  },
+  {
+   "name": "AnalogBrass2",
+   "category": "Brass",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 64,
+   "prg": 64,
+   "type": "Regular"
+  },
+  {
+   "name": "Viola",
+   "category": "Strings",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 0,
+   "prg": 42,
+   "type": "Regular"
+  },
+  {
+   "name": "SopranoSax",
+   "category": "Reed",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 0,
+   "prg": 65,
+   "type": "Regular"
+  },
+  {
+   "name": "Cello",
+   "category": "Strings",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 0,
+   "prg": 43,
+   "type": "Regular"
+  },
+  {
+   "name": "AltoSax",
+   "category": "Reed",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 0,
+   "prg": 66,
+   "type": "Regular"
+  },
+  {
+   "name": "Contrabass",
+   "category": "Strings",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 0,
+   "prg": 44,
+   "type": "Regular"
+  },
+  {
+   "name": "SaxSection",
+   "category": "Reed",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 40,
+   "prg": 66,
+   "type": "Regular"
+  },
+  {
+   "name": "TremoloStrings",
+   "category": "Strings",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 0,
+   "prg": 45,
+   "type": "Regular"
+  },
+  {
+   "name": "HyperAltoSax",
+   "category": "Reed",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 43,
+   "prg": 66,
+   "type": "Regular"
+  },
+  {
+   "name": "SlwAtkTremStr",
+   "category": "Strings",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 8,
+   "prg": 45,
+   "type": "Regular"
+  },
+  {
+   "name": "TenorSax",
+   "category": "Reed",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 0,
+   "prg": 67,
+   "type": "Regular"
+  },
+  {
+   "name": "SuspenseStr",
+   "category": "Strings",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 40,
+   "prg": 45,
+   "type": "Regular"
+  },
+  {
+   "name": "BreathyTenor",
+   "category": "Reed",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 40,
+   "prg": 67,
+   "type": "Regular"
+  },
+  {
+   "name": "PizzicatoStr",
+   "category": "Strings",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 0,
+   "prg": 46,
+   "type": "Regular"
+  },
+  {
+   "name": "SoftTenorSax",
+   "category": "Reed",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 41,
+   "prg": 67,
+   "type": "Regular"
+  },
+  {
+   "name": "Orch.Harp",
+   "category": "Strings",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 0,
+   "prg": 47,
+   "type": "Regular"
+  },
+  {
+   "name": "TenorSax2",
+   "category": "Reed",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 64,
+   "prg": 67,
+   "type": "Regular"
+  },
+  {
+   "name": "YangQin",
+   "category": "Strings",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 40,
+   "prg": 47,
+   "type": "Regular"
+  },
+  {
+   "name": "BaritoneSax",
+   "category": "Reed",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 0,
+   "prg": 68,
+   "type": "Regular"
+  },
+  {
+   "name": "Timpani",
+   "category": "Strings",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 0,
+   "prg": 48,
+   "type": "Regular"
+  },
+  {
+   "name": "Oboe",
+   "category": "Reed",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 0,
+   "prg": 69,
+   "type": "Regular"
+  },
+  {
+   "name": "Strings1",
+   "category": "Ensemble",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 0,
+   "prg": 49,
+   "type": "Regular"
+  },
+  {
+   "name": "EnglishHorn",
+   "category": "Reed",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 0,
+   "prg": 70,
+   "type": "Regular"
+  },
+  {
+   "name": "StereoStrings",
+   "category": "Ensemble",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 3,
+   "prg": 49,
+   "type": "Regular"
+  },
+  {
+   "name": "Bassoon",
+   "category": "Reed",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 0,
+   "prg": 71,
+   "type": "Regular"
+  },
+  {
+   "name": "SlwAtkStrings",
+   "category": "Ensemble",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 8,
+   "prg": 49,
+   "type": "Regular"
+  },
+  {
+   "name": "Clarinet",
+   "category": "Reed",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 0,
+   "prg": 72,
+   "type": "Regular"
+  },
+  {
+   "name": "ArcoStrings",
+   "category": "Ensemble",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 24,
+   "prg": 49,
+   "type": "Regular"
+  },
+  {
+   "name": "Piccolo",
+   "category": "Pipe",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 0,
+   "prg": 73,
+   "type": "Regular"
+  },
+  {
+   "name": "60sStrings",
+   "category": "Ensemble",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 35,
+   "prg": 49,
+   "type": "Regular"
+  },
+  {
+   "name": "Flute",
+   "category": "Pipe",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 0,
+   "prg": 74,
+   "type": "Regular"
+  },
+  {
+   "name": "Orchestra",
+   "category": "Ensemble",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 40,
+   "prg": 49,
+   "type": "Regular"
+  },
+  {
+   "name": "Recorder",
+   "category": "Pipe",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 0,
+   "prg": 75,
+   "type": "Regular"
+  },
+  {
+   "name": "Orchestra2",
+   "category": "Ensemble",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 41,
+   "prg": 49,
+   "type": "Regular"
+  },
+  {
+   "name": "PanFlute",
+   "category": "Pipe",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 0,
+   "prg": 76,
+   "type": "Regular"
+  },
+  {
+   "name": "TremOrchstra",
+   "category": "Ensemble",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 42,
+   "prg": 49,
+   "type": "Regular"
+  },
+  {
+   "name": "BlownBottle",
+   "category": "Pipe",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 0,
+   "prg": 77,
+   "type": "Regular"
+  },
+  {
+   "name": "Velo.Strings",
+   "category": "Ensemble",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 45,
+   "prg": 49,
+   "type": "Regular"
+  },
+  {
+   "name": "Shakuhachi",
+   "category": "Pipe",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 0,
+   "prg": 78,
+   "type": "Regular"
+  },
+  {
+   "name": "Strings2",
+   "category": "Ensemble",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 0,
+   "prg": 50,
+   "type": "Regular"
+  },
+  {
+   "name": "Whistle",
+   "category": "Pipe",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 0,
+   "prg": 79,
+   "type": "Regular"
+  },
+  {
+   "name": "S.SlowStrngs",
+   "category": "Ensemble",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 3,
+   "prg": 50,
+   "type": "Regular"
+  },
+  {
+   "name": "Ocarina",
+   "category": "Pipe",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 0,
+   "prg": 80,
+   "type": "Regular"
+  },
+  {
+   "name": "LegatoStrngs",
+   "category": "Ensemble",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 8,
+   "prg": 50,
+   "type": "Regular"
+  },
+  {
+   "name": "SquareLead",
+   "category": "Synth.Lead",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 0,
+   "prg": 81,
+   "type": "Regular"
+  },
+  {
+   "name": "WarmStrings",
+   "category": "Ensemble",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 40,
+   "prg": 50,
+   "type": "Regular"
+  },
+  {
+   "name": "SquareLead2",
+   "category": "Synth.Lead",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 6,
+   "prg": 81,
+   "type": "Regular"
+  },
+  {
+   "name": "Kingdom",
+   "category": "Ensemble",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 41,
+   "prg": 50,
+   "type": "Regular"
+  },
+  {
+   "name": "LMSquare",
+   "category": "Synth.Lead",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 8,
+   "prg": 81,
+   "type": "Regular"
+  },
+  {
+   "name": "70sStrings",
+   "category": "Ensemble",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 64,
+   "prg": 50,
+   "type": "Regular"
+  },
+  {
+   "name": "Hollow",
+   "category": "Synth.Lead",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 18,
+   "prg": 81,
+   "type": "Regular"
+  },
+  {
+   "name": "Strings3",
+   "category": "Ensemble",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 65,
+   "prg": 50,
+   "type": "Regular"
+  },
+  {
+   "name": "Shroud",
+   "category": "Synth.Lead",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 19,
+   "prg": 81,
+   "type": "Regular"
+  },
+  {
+   "name": "SynthStrings1",
+   "category": "Ensemble",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 0,
+   "prg": 51,
+   "type": "Regular"
+  },
+  {
+   "name": "Mellow",
+   "category": "Synth.Lead",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 64,
+   "prg": 81,
+   "type": "Regular"
+  },
+  {
+   "name": "ResoStrings",
+   "category": "Ensemble",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 27,
+   "prg": 51,
+   "type": "Regular"
+  },
+  {
+   "name": "SoloSine",
+   "category": "Synth.Lead",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 65,
+   "prg": 81,
+   "type": "Regular"
+  },
+  {
+   "name": "SynthStrings4",
+   "category": "Ensemble",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 64,
+   "prg": 51,
+   "type": "Regular"
+  },
+  {
+   "name": "SineLead",
+   "category": "Synth.Lead",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 66,
+   "prg": 81,
+   "type": "Regular"
+  },
+  {
+   "name": "SynthStrings5",
+   "category": "Ensemble",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 65,
+   "prg": 51,
+   "type": "Regular"
+  },
+  {
+   "name": "SawtoothLead",
+   "category": "Synth.Lead",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 0,
+   "prg": 82,
+   "type": "Regular"
+  },
+  {
+   "name": "SynthStrings2",
+   "category": "Ensemble",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 0,
+   "prg": 52,
+   "type": "Regular"
+  },
+  {
+   "name": "SawtoothLead2",
+   "category": "Synth.Lead",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 6,
+   "prg": 82,
+   "type": "Regular"
+  },
+  {
+   "name": "ChoirAahs",
+   "category": "Ensemble",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 0,
+   "prg": 53,
+   "type": "Regular"
+  },
+  {
+   "name": "ThickSaw",
+   "category": "Synth.Lead",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 8,
+   "prg": 82,
+   "type": "Regular"
+  },
+  {
+   "name": "StereoChoir",
+   "category": "Ensemble",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 3,
+   "prg": 53,
+   "type": "Regular"
+  },
+  {
+   "name": "DynamicSaw",
+   "category": "Synth.Lead",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 18,
+   "prg": 82,
+   "type": "Regular"
+  },
+  {
+   "name": "ChoirAahs2",
+   "category": "Ensemble",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 16,
+   "prg": 53,
+   "type": "Regular"
+  },
+  {
+   "name": "DigitalSaw",
+   "category": "Synth.Lead",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 19,
+   "prg": 82,
+   "type": "Regular"
+  },
+  {
+   "name": "MellowChoir",
+   "category": "Ensemble",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 32,
+   "prg": 53,
+   "type": "Regular"
+  },
+  {
+   "name": "BigLead",
+   "category": "Synth.Lead",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 20,
+   "prg": 82,
+   "type": "Regular"
+  },
+  {
+   "name": "ChoirStrings",
+   "category": "Ensemble",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 40,
+   "prg": 53,
+   "type": "Regular"
+  },
+  {
+   "name": "HeavySynth",
+   "category": "Synth.Lead",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 24,
+   "prg": 82,
+   "type": "Regular"
+  },
+  {
+   "name": "VoiceOohs",
+   "category": "Ensemble",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 0,
+   "prg": 54,
+   "type": "Regular"
+  },
+  {
+   "name": "WaspySynth",
+   "category": "Synth.Lead",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 25,
+   "prg": 82,
+   "type": "Regular"
+  },
+  {
+   "name": "SynthVoice",
+   "category": "Ensemble",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 0,
+   "prg": 55,
+   "type": "Regular"
+  },
+  {
+   "name": "PulseSaw",
+   "category": "Synth.Lead",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 40,
+   "prg": 82,
+   "type": "Regular"
+  },
+  {
+   "name": "SynthVoice2",
+   "category": "Ensemble",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 40,
+   "prg": 55,
+   "type": "Regular"
+  },
+  {
+   "name": "Dr.Lead",
+   "category": "Synth.Lead",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 41,
+   "prg": 82,
+   "type": "Regular"
+  },
+  {
+   "name": "Choral",
+   "category": "Ensemble",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 41,
+   "prg": 55,
+   "type": "Regular"
+  },
+  {
+   "name": "VelocityLead",
+   "category": "Synth.Lead",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 45,
+   "prg": 82,
+   "type": "Regular"
+  },
+  {
+   "name": "AnalogVoice",
+   "category": "Ensemble",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 64,
+   "prg": 55,
+   "type": "Regular"
+  },
+  {
+   "name": "Seq.Analog",
+   "category": "Synth.Lead",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 96,
+   "prg": 82,
+   "type": "Regular"
+  },
+  {
+   "name": "OrchestraHit",
+   "category": "Ensemble",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 0,
+   "prg": 56,
+   "type": "Regular"
+  },
+  {
+   "name": "CalliopeLead",
+   "category": "Synth.Lead",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 0,
+   "prg": 83,
+   "type": "Regular"
+  },
+  {
+   "name": "OrchestraHit2",
+   "category": "Ensemble",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 35,
+   "prg": 56,
+   "type": "Regular"
+  },
+  {
+   "name": "PureLead",
+   "category": "Synth.Lead",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 65,
+   "prg": 83,
+   "type": "Regular"
+  },
+  {
+   "name": "Impact",
+   "category": "Ensemble",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 64,
+   "prg": 56,
+   "type": "Regular"
+  },
+  {
+   "name": "ChiffLead",
+   "category": "Synth.Lead",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 0,
+   "prg": 84,
+   "type": "Regular"
+  },
+  {
+   "name": "Trumpet",
+   "category": "Brass",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 0,
+   "prg": 57,
+   "type": "Regular"
+  },
+  {
+   "name": "Rubby",
+   "category": "Synth.Lead",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 64,
+   "prg": 84,
+   "type": "Regular"
+  },
+  {
+   "name": "Trumpet2",
+   "category": "Brass",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 16,
+   "prg": 57,
+   "type": "Regular"
+  },
+  {
+   "name": "CharangLead",
+   "category": "Synth.Lead",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 0,
+   "prg": 85,
+   "type": "Regular"
+  },
+  {
+   "name": "BriteTrumpet",
+   "category": "Brass",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 17,
+   "prg": 57,
+   "type": "Regular"
+  },
+  {
+   "name": "DistortedLead",
+   "category": "Synth.Lead",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 64,
+   "prg": 85,
+   "type": "Regular"
+  },
+  {
+   "name": "WarmTrumpet",
+   "category": "Brass",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 32,
+   "prg": 57,
+   "type": "Regular"
+  },
+  {
+   "name": "WireLead",
+   "category": "Synth.Lead",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 65,
+   "prg": 85,
+   "type": "Regular"
+  },
+  {
+   "name": "Trombone",
+   "category": "Brass",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 0,
+   "prg": 58,
+   "type": "Regular"
+  },
+  {
+   "name": "VoiceLead",
+   "category": "Synth.Lead",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 0,
+   "prg": 86,
+   "type": "Regular"
+  },
+  {
+   "name": "Trombone2",
+   "category": "Brass",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 18,
+   "prg": 58,
+   "type": "Regular"
+  },
+  {
+   "name": "SynthAahs",
+   "category": "Synth.Lead",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 24,
+   "prg": 86,
+   "type": "Regular"
+  },
+  {
+   "name": "Tuba",
+   "category": "Brass",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 0,
+   "prg": 59,
+   "type": "Regular"
+  },
+  {
+   "name": "VoxLead",
+   "category": "Synth.Lead",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 64,
+   "prg": 86,
+   "type": "Regular"
+  },
+  {
+   "name": "Tuba2",
+   "category": "Brass",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 16,
+   "prg": 59,
+   "type": "Regular"
+  },
+  {
+   "name": "FifthsLead",
+   "category": "Synth.Lead",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 0,
+   "prg": 87,
+   "type": "Regular"
+  },
+  {
+   "name": "MutedTrumpet",
+   "category": "Brass",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 0,
+   "prg": 60,
+   "type": "Regular"
+  },
+  {
+   "name": "BigFive",
+   "category": "Synth.Lead",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 35,
+   "prg": 87,
+   "type": "Regular"
+  },
+  {
+   "name": "FrenchHorn",
+   "category": "Brass",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 0,
+   "prg": 61,
+   "type": "Regular"
+  },
+  {
+   "name": "Bass&Lead",
+   "category": "Synth.Lead",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 0,
+   "prg": 88,
+   "type": "Regular"
+  },
+  {
+   "name": "FrenchHornSolo",
+   "category": "Brass",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 6,
+   "prg": 61,
+   "type": "Regular"
+  },
+  {
+   "name": "Big&Low",
+   "category": "Synth.Lead",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 16,
+   "prg": 88,
+   "type": "Regular"
+  },
+  {
+   "name": "FrenchHorn2",
+   "category": "Brass",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 32,
+   "prg": 61,
+   "type": "Regular"
+  },
+  {
+   "name": "Fat&Perky",
+   "category": "Synth.Lead",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 64,
+   "prg": 88,
+   "type": "Regular"
+  },
+  {
+   "name": "HornOrchestra",
+   "category": "Brass",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 37,
+   "prg": 61,
+   "type": "Regular"
+  },
+  {
+   "name": "SoftWhirl",
+   "category": "Synth.Lead",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 65,
+   "prg": 88,
+   "type": "Regular"
+  },
+  {
+   "name": "BrassSection",
+   "category": "Brass",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 0,
+   "prg": 62,
+   "type": "Regular"
+  },
+  {
+   "name": "NewAgePad",
+   "category": "Synth.Pad",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 0,
+   "prg": 89,
+   "type": "Regular"
+  },
+  {
+   "name": "Tp&TbSection",
+   "category": "Brass",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 35,
+   "prg": 62,
+   "type": "Regular"
+  },
+  {
+   "name": "Fantasy",
+   "category": "Synth.Pad",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 64,
+   "prg": 89,
+   "type": "Regular"
+  },
+  {
+   "name": "BrassSection2",
+   "category": "Brass",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 40,
+   "prg": 62,
+   "type": "Regular"
+  },
+  {
+   "name": "WarmPad",
+   "category": "Synth.Pad",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 0,
+   "prg": 90,
+   "type": "Regular"
+  },
+  {
+   "name": "ThickPad",
+   "category": "Synth.Pad",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 16,
+   "prg": 90,
+   "type": "Regular"
+  },
+  {
+   "name": "SynthPiano",
+   "category": "Synth.Effect",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 66,
+   "prg": 103,
+   "type": "Regular"
+  },
+  {
+   "name": "SoftPad",
+   "category": "Synth.Pad",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 17,
+   "prg": 90,
+   "type": "Regular"
+  },
+  {
+   "name": "Creation",
+   "category": "Synth.Effect",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 67,
+   "prg": 103,
+   "type": "Regular"
+  },
+  {
+   "name": "SinePad",
+   "category": "Synth.Pad",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 18,
+   "prg": 90,
+   "type": "Regular"
+  },
+  {
+   "name": "Stardust",
+   "category": "Synth.Effect",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 68,
+   "prg": 103,
+   "type": "Regular"
+  },
+  {
+   "name": "HornPad",
+   "category": "Synth.Pad",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 64,
+   "prg": 90,
+   "type": "Regular"
+  },
+  {
+   "name": "Reso&Panning",
+   "category": "Synth.Effect",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 69,
+   "prg": 103,
+   "type": "Regular"
+  },
+  {
+   "name": "RotaryStrngs",
+   "category": "Synth.Pad",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 65,
+   "prg": 90,
+   "type": "Regular"
+  },
+  {
+   "name": "Sci-Fi",
+   "category": "Synth.Effect",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 0,
+   "prg": 104,
+   "type": "Regular"
+  },
+  {
+   "name": "PolySynthPad",
+   "category": "Synth.Pad",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 0,
+   "prg": 91,
+   "type": "Regular"
+  },
+  {
+   "name": "Starz",
+   "category": "Synth.Effect",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 64,
+   "prg": 104,
+   "type": "Regular"
+  },
+  {
+   "name": "PolyPad80",
+   "category": "Synth.Pad",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 64,
+   "prg": 91,
+   "type": "Regular"
+  },
+  {
+   "name": "Sitar",
+   "category": "Ethnic",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 0,
+   "prg": 105,
+   "type": "Regular"
+  },
+  {
+   "name": "ClickPad",
+   "category": "Synth.Pad",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 65,
+   "prg": 91,
+   "type": "Regular"
+  },
+  {
+   "name": "DetunedSitar",
+   "category": "Ethnic",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 32,
+   "prg": 105,
+   "type": "Regular"
+  },
+  {
+   "name": "AnalogPad",
+   "category": "Synth.Pad",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 66,
+   "prg": 91,
+   "type": "Regular"
+  },
+  {
+   "name": "Sitar2",
+   "category": "Ethnic",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 35,
+   "prg": 105,
+   "type": "Regular"
+  },
+  {
+   "name": "SquarePad",
+   "category": "Synth.Pad",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 67,
+   "prg": 91,
+   "type": "Regular"
+  },
+  {
+   "name": "Tambra",
+   "category": "Ethnic",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 96,
+   "prg": 105,
+   "type": "Regular"
+  },
+  {
+   "name": "ChoirPad",
+   "category": "Synth.Pad",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 0,
+   "prg": 92,
+   "type": "Regular"
+  },
+  {
+   "name": "Tamboura",
+   "category": "Ethnic",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 97,
+   "prg": 105,
+   "type": "Regular"
+  },
+  {
+   "name": "Heaven",
+   "category": "Synth.Pad",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 64,
+   "prg": 92,
+   "type": "Regular"
+  },
+  {
+   "name": "Banjo",
+   "category": "Ethnic",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 0,
+   "prg": 106,
+   "type": "Regular"
+  },
+  {
+   "name": "Itopia",
+   "category": "Synth.Pad",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 66,
+   "prg": 92,
+   "type": "Regular"
+  },
+  {
+   "name": "MutedBanjo",
+   "category": "Ethnic",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 28,
+   "prg": 106,
+   "type": "Regular"
+  },
+  {
+   "name": "CC Pad",
+   "category": "Synth.Pad",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 67,
+   "prg": 92,
+   "type": "Regular"
+  },
+  {
+   "name": "Rabab",
+   "category": "Ethnic",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 96,
+   "prg": 106,
+   "type": "Regular"
+  },
+  {
+   "name": "BowedPad",
+   "category": "Synth.Pad",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 0,
+   "prg": 93,
+   "type": "Regular"
+  },
+  {
+   "name": "Gopichant",
+   "category": "Ethnic",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 97,
+   "prg": 106,
+   "type": "Regular"
+  },
+  {
+   "name": "Glacier",
+   "category": "Synth.Pad",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 64,
+   "prg": 93,
+   "type": "Regular"
+  },
+  {
+   "name": "Oud",
+   "category": "Ethnic",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 98,
+   "prg": 106,
+   "type": "Regular"
+  },
+  {
+   "name": "GlassPad",
+   "category": "Synth.Pad",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 65,
+   "prg": 93,
+   "type": "Regular"
+  },
+  {
+   "name": "Shamisen",
+   "category": "Ethnic",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 0,
+   "prg": 107,
+   "type": "Regular"
+  },
+  {
+   "name": "MetallicPad",
+   "category": "Synth.Pad",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 0,
+   "prg": 94,
+   "type": "Regular"
+  },
+  {
+   "name": "Koto",
+   "category": "Ethnic",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 0,
+   "prg": 108,
+   "type": "Regular"
+  },
+  {
+   "name": "TinePad",
+   "category": "Synth.Pad",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 64,
+   "prg": 94,
+   "type": "Regular"
+  },
+  {
+   "name": "Taisho-kin",
+   "category": "Ethnic",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 96,
+   "prg": 108,
+   "type": "Regular"
+  },
+  {
+   "name": "PanPad",
+   "category": "Synth.Pad",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 65,
+   "prg": 94,
+   "type": "Regular"
+  },
+  {
+   "name": "Kanoon",
+   "category": "Ethnic",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 97,
+   "prg": 108,
+   "type": "Regular"
+  },
+  {
+   "name": "HaloPad",
+   "category": "Synth.Pad",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 0,
+   "prg": 95,
+   "type": "Regular"
+  },
+  {
+   "name": "Kalimba",
+   "category": "Ethnic",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 0,
+   "prg": 109,
+   "type": "Regular"
+  },
+  {
+   "name": "SweepPad",
+   "category": "Synth.Pad",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 0,
+   "prg": 96,
+   "type": "Regular"
+  },
+  {
+   "name": "Bagpipe",
+   "category": "Ethnic",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 0,
+   "prg": 110,
+   "type": "Regular"
+  },
+  {
+   "name": "Shwimmer",
+   "category": "Synth.Pad",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 20,
+   "prg": 96,
+   "type": "Regular"
+  },
+  {
+   "name": "Fiddle",
+   "category": "Ethnic",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 0,
+   "prg": 111,
+   "type": "Regular"
+  },
+  {
+   "name": "Converge",
+   "category": "Synth.Pad",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 27,
+   "prg": 96,
+   "type": "Regular"
+  },
+  {
+   "name": "Shanai",
+   "category": "Ethnic",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 0,
+   "prg": 112,
+   "type": "Regular"
+  },
+  {
+   "name": "PolarPad",
+   "category": "Synth.Pad",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 64,
+   "prg": 96,
+   "type": "Regular"
+  },
+  {
+   "name": "Shanai2",
+   "category": "Ethnic",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 64,
+   "prg": 112,
+   "type": "Regular"
+  },
+  {
+   "name": "Celestial",
+   "category": "Synth.Pad",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 66,
+   "prg": 96,
+   "type": "Regular"
+  },
+  {
+   "name": "Pungi",
+   "category": "Ethnic",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 96,
+   "prg": 112,
+   "type": "Regular"
+  },
+  {
+   "name": "Rain",
+   "category": "Synth.Effect",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 0,
+   "prg": 97,
+   "type": "Regular"
+  },
+  {
+   "name": "Hichiriki",
+   "category": "Ethnic",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 97,
+   "prg": 112,
+   "type": "Regular"
+  },
+  {
+   "name": "ClaviPad",
+   "category": "Synth.Effect",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 45,
+   "prg": 97,
+   "type": "Regular"
+  },
+  {
+   "name": "TinkleBell",
+   "category": "Percussive",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 0,
+   "prg": 113,
+   "type": "Regular"
+  },
+  {
+   "name": "HarmoRain",
+   "category": "Synth.Effect",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 64,
+   "prg": 97,
+   "type": "Regular"
+  },
+  {
+   "name": "Bonang",
+   "category": "Percussive",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 96,
+   "prg": 113,
+   "type": "Regular"
+  },
+  {
+   "name": "AfricanWind",
+   "category": "Synth.Effect",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 65,
+   "prg": 97,
+   "type": "Regular"
+  },
+  {
+   "name": "Altair",
+   "category": "Percussive",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 97,
+   "prg": 113,
+   "type": "Regular"
+  },
+  {
+   "name": "Carib",
+   "category": "Synth.Effect",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 66,
+   "prg": 97,
+   "type": "Regular"
+  },
+  {
+   "name": "GamelanGongs",
+   "category": "Percussive",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 98,
+   "prg": 113,
+   "type": "Regular"
+  },
+  {
+   "name": "SoundTrack",
+   "category": "Synth.Effect",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 0,
+   "prg": 98,
+   "type": "Regular"
+  },
+  {
+   "name": "StereoGamlan",
+   "category": "Percussive",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 99,
+   "prg": 113,
+   "type": "Regular"
+  },
+  {
+   "name": "Prologue",
+   "category": "Synth.Effect",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 27,
+   "prg": 98,
+   "type": "Regular"
+  },
+  {
+   "name": "RamaCymbal",
+   "category": "Percussive",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 100,
+   "prg": 113,
+   "type": "Regular"
+  },
+  {
+   "name": "Ancestral",
+   "category": "Synth.Effect",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 64,
+   "prg": 98,
+   "type": "Regular"
+  },
+  {
+   "name": "AsianBells",
+   "category": "Percussive",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 101,
+   "prg": 113,
+   "type": "Regular"
+  },
+  {
+   "name": "Crystal",
+   "category": "Synth.Effect",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 0,
+   "prg": 99,
+   "type": "Regular"
+  },
+  {
+   "name": "Agogo",
+   "category": "Percussive",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 0,
+   "prg": 114,
+   "type": "Regular"
+  },
+  {
+   "name": "SynthDr.Comp",
+   "category": "Synth.Effect",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 12,
+   "prg": 99,
+   "type": "Regular"
+  },
+  {
+   "name": "SteelDrums",
+   "category": "Percussive",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 0,
+   "prg": 115,
+   "type": "Regular"
+  },
+  {
+   "name": "Popcorn",
+   "category": "Synth.Effect",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 14,
+   "prg": 99,
+   "type": "Regular"
+  },
+  {
+   "name": "GlassPerc.",
+   "category": "Percussive",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 97,
+   "prg": 115,
+   "type": "Regular"
+  },
+  {
+   "name": "TinyBells",
+   "category": "Synth.Effect",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 18,
+   "prg": 99,
+   "type": "Regular"
+  },
+  {
+   "name": "ThaiBells",
+   "category": "Percussive",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 98,
+   "prg": 115,
+   "type": "Regular"
+  },
+  {
+   "name": "RoundGlocken",
+   "category": "Synth.Effect",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 35,
+   "prg": 99,
+   "type": "Regular"
+  },
+  {
+   "name": "Woodblock",
+   "category": "Percussive",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 0,
+   "prg": 116,
+   "type": "Regular"
+  },
+  {
+   "name": "GlockenChime",
+   "category": "Synth.Effect",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 40,
+   "prg": 99,
+   "type": "Regular"
+  },
+  {
+   "name": "Castanets",
+   "category": "Percussive",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 96,
+   "prg": 116,
+   "type": "Regular"
+  },
+  {
+   "name": "ClearBells",
+   "category": "Synth.Effect",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 41,
+   "prg": 99,
+   "type": "Regular"
+  },
+  {
+   "name": "TaikoDrum",
+   "category": "Percussive",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 0,
+   "prg": 117,
+   "type": "Regular"
+  },
+  {
+   "name": "ChorusBells",
+   "category": "Synth.Effect",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 42,
+   "prg": 99,
+   "type": "Regular"
+  },
+  {
+   "name": "GranCassa",
+   "category": "Percussive",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 96,
+   "prg": 117,
+   "type": "Regular"
+  },
+  {
+   "name": "SynthMallet",
+   "category": "Synth.Effect",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 64,
+   "prg": 99,
+   "type": "Regular"
+  },
+  {
+   "name": "MelodicTom",
+   "category": "Percussive",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 0,
+   "prg": 118,
+   "type": "Regular"
+  },
+  {
+   "name": "SoftCrystal",
+   "category": "Synth.Effect",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 65,
+   "prg": 99,
+   "type": "Regular"
+  },
+  {
+   "name": "MelodicTom2",
+   "category": "Percussive",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 64,
+   "prg": 118,
+   "type": "Regular"
+  },
+  {
+   "name": "LoudGlocken",
+   "category": "Synth.Effect",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 66,
+   "prg": 99,
+   "type": "Regular"
+  },
+  {
+   "name": "RealTom",
+   "category": "Percussive",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 65,
+   "prg": 118,
+   "type": "Regular"
+  },
+  {
+   "name": "ChristmasBel",
+   "category": "Synth.Effect",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 67,
+   "prg": 99,
+   "type": "Regular"
+  },
+  {
+   "name": "RockTom",
+   "category": "Percussive",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 66,
+   "prg": 118,
+   "type": "Regular"
+  },
+  {
+   "name": "VibeBells",
+   "category": "Synth.Effect",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 68,
+   "prg": 99,
+   "type": "Regular"
+  },
+  {
+   "name": "SynthDrum",
+   "category": "Percussive",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 0,
+   "prg": 119,
+   "type": "Regular"
+  },
+  {
+   "name": "DigitalBells",
+   "category": "Synth.Effect",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 69,
+   "prg": 99,
+   "type": "Regular"
+  },
+  {
+   "name": "AnalogTom",
+   "category": "Percussive",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 64,
+   "prg": 119,
+   "type": "Regular"
+  },
+  {
+   "name": "AirBells",
+   "category": "Synth.Effect",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 70,
+   "prg": 99,
+   "type": "Regular"
+  },
+  {
+   "name": "ElectroPerc.",
+   "category": "Percussive",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 65,
+   "prg": 119,
+   "type": "Regular"
+  },
+  {
+   "name": "BellHarp",
+   "category": "Synth.Effect",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 71,
+   "prg": 99,
+   "type": "Regular"
+  },
+  {
+   "name": "ReverseCymbal",
+   "category": "Percussive",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 0,
+   "prg": 120,
+   "type": "Regular"
+  },
+  {
+   "name": "Gamelimba",
+   "category": "Synth.Effect",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 72,
+   "prg": 99,
+   "type": "Regular"
+  },
+  {
+   "name": "GtrFretNoise",
+   "category": "SoundEffect",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 0,
+   "prg": 121,
+   "type": "Regular"
+  },
+  {
+   "name": "Atmosphere",
+   "category": "Synth.Effect",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 0,
+   "prg": 100,
+   "type": "Regular"
+  },
+  {
+   "name": "BreathNoise",
+   "category": "SoundEffect",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 0,
+   "prg": 122,
+   "type": "Regular"
+  },
+  {
+   "name": "WarmAtmos.",
+   "category": "Synth.Effect",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 18,
+   "prg": 100,
+   "type": "Regular"
+  },
+  {
+   "name": "Seashore",
+   "category": "SoundEffect",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 0,
+   "prg": 123,
+   "type": "Regular"
+  },
+  {
+   "name": "HollwRelease",
+   "category": "Synth.Effect",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 19,
+   "prg": 100,
+   "type": "Regular"
+  },
+  {
+   "name": "BirdTweet",
+   "category": "SoundEffect",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 0,
+   "prg": 124,
+   "type": "Regular"
+  },
+  {
+   "name": "NylonElPiano",
+   "category": "Synth.Effect",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 40,
+   "prg": 100,
+   "type": "Regular"
+  },
+  {
+   "name": "TelephonRing",
+   "category": "SoundEffect",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 0,
+   "prg": 125,
+   "type": "Regular"
+  },
+  {
+   "name": "NylonHarp",
+   "category": "Synth.Effect",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 64,
+   "prg": 100,
+   "type": "Regular"
+  },
+  {
+   "name": "Helicopter",
+   "category": "SoundEffect",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 0,
+   "prg": 126,
+   "type": "Regular"
+  },
+  {
+   "name": "HarpVox",
+   "category": "Synth.Effect",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 65,
+   "prg": 100,
+   "type": "Regular"
+  },
+  {
+   "name": "Applause",
+   "category": "SoundEffect",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 0,
+   "prg": 127,
+   "type": "Regular"
+  },
+  {
+   "name": "Atmos.Pad",
+   "category": "Synth.Effect",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 66,
+   "prg": 100,
+   "type": "Regular"
+  },
+  {
+   "name": "Gunshot",
+   "category": "SoundEffect",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 0,
+   "prg": 128,
+   "type": "Regular"
+  },
+  {
+   "name": "Planet",
+   "category": "Synth.Effect",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 67,
+   "prg": 100,
+   "type": "Regular"
+  },
+  {
+   "name": "CuttingNoise",
+   "category": "SoundEffect",
+   "group": "GM&XG",
+   "msb": 64,
+   "lsb": 0,
+   "prg": 1,
+   "type": "Regular"
+  },
+  {
+   "name": "Brightness",
+   "category": "Synth.Effect",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 0,
+   "prg": 101,
+   "type": "Regular"
+  },
+  {
+   "name": "CuttingNoise2",
+   "category": "SoundEffect",
+   "group": "GM&XG",
+   "msb": 64,
+   "lsb": 0,
+   "prg": 2,
+   "type": "Regular"
+  },
+  {
+   "name": "FantasyBells",
+   "category": "Synth.Effect",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 64,
+   "prg": 101,
+   "type": "Regular"
+  },
+  {
+   "name": "StringSlap",
+   "category": "SoundEffect",
+   "group": "GM&XG",
+   "msb": 64,
+   "lsb": 0,
+   "prg": 4,
+   "type": "Regular"
+  },
+  {
+   "name": "Smokey",
+   "category": "Synth.Effect",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 96,
+   "prg": 101,
+   "type": "Regular"
+  },
+  {
+   "name": "FluteKeyClick",
+   "category": "SoundEffect",
+   "group": "GM&XG",
+   "msb": 64,
+   "lsb": 0,
+   "prg": 17,
+   "type": "Regular"
+  },
+  {
+   "name": "Goblins",
+   "category": "Synth.Effect",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 0,
+   "prg": 102,
+   "type": "Regular"
+  },
+  {
+   "name": "Shower",
+   "category": "SoundEffect",
+   "group": "GM&XG",
+   "msb": 64,
+   "lsb": 0,
+   "prg": 33,
+   "type": "Regular"
+  },
+  {
+   "name": "GoblinsSynth",
+   "category": "Synth.Effect",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 64,
+   "prg": 102,
+   "type": "Regular"
+  },
+  {
+   "name": "Thunder",
+   "category": "SoundEffect",
+   "group": "GM&XG",
+   "msb": 64,
+   "lsb": 0,
+   "prg": 34,
+   "type": "Regular"
+  },
+  {
+   "name": "Creeper",
+   "category": "Synth.Effect",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 65,
+   "prg": 102,
+   "type": "Regular"
+  },
+  {
+   "name": "Wind",
+   "category": "SoundEffect",
+   "group": "GM&XG",
+   "msb": 64,
+   "lsb": 0,
+   "prg": 35,
+   "type": "Regular"
+  },
+  {
+   "name": "RingPad",
+   "category": "Synth.Effect",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 66,
+   "prg": 102,
+   "type": "Regular"
+  },
+  {
+   "name": "Stream",
+   "category": "SoundEffect",
+   "group": "GM&XG",
+   "msb": 64,
+   "lsb": 0,
+   "prg": 36,
+   "type": "Regular"
+  },
+  {
+   "name": "Ritual",
+   "category": "Synth.Effect",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 67,
+   "prg": 102,
+   "type": "Regular"
+  },
+  {
+   "name": "Bubble",
+   "category": "SoundEffect",
+   "group": "GM&XG",
+   "msb": 64,
+   "lsb": 0,
+   "prg": 37,
+   "type": "Regular"
+  },
+  {
+   "name": "ToHeaven",
+   "category": "Synth.Effect",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 68,
+   "prg": 102,
+   "type": "Regular"
+  },
+  {
+   "name": "Feed",
+   "category": "SoundEffect",
+   "group": "GM&XG",
+   "msb": 64,
+   "lsb": 0,
+   "prg": 38,
+   "type": "Regular"
+  },
+  {
+   "name": "Night",
+   "category": "Synth.Effect",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 70,
+   "prg": 102,
+   "type": "Regular"
+  },
+  {
+   "name": "Dog",
+   "category": "SoundEffect",
+   "group": "GM&XG",
+   "msb": 64,
+   "lsb": 0,
+   "prg": 49,
+   "type": "Regular"
+  },
+  {
+   "name": "Glisten",
+   "category": "Synth.Effect",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 71,
+   "prg": 102,
+   "type": "Regular"
+  },
+  {
+   "name": "Horse",
+   "category": "SoundEffect",
+   "group": "GM&XG",
+   "msb": 64,
+   "lsb": 0,
+   "prg": 50,
+   "type": "Regular"
+  },
+  {
+   "name": "BellChoir",
+   "category": "Synth.Effect",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 96,
+   "prg": 102,
+   "type": "Regular"
+  },
+  {
+   "name": "BirdTweet2",
+   "category": "SoundEffect",
+   "group": "GM&XG",
+   "msb": 64,
+   "lsb": 0,
+   "prg": 51,
+   "type": "Regular"
+  },
+  {
+   "name": "Echoes",
+   "category": "Synth.Effect",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 0,
+   "prg": 103,
+   "type": "Regular"
+  },
+  {
+   "name": "Ghost",
+   "category": "SoundEffect",
+   "group": "GM&XG",
+   "msb": 64,
+   "lsb": 0,
+   "prg": 55,
+   "type": "Regular"
+  },
+  {
+   "name": "Echoes2",
+   "category": "Synth.Effect",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 8,
+   "prg": 103,
+   "type": "Regular"
+  },
+  {
+   "name": "Maou",
+   "category": "SoundEffect",
+   "group": "GM&XG",
+   "msb": 64,
+   "lsb": 0,
+   "prg": 56,
+   "type": "Regular"
+  },
+  {
+   "name": "EchoPan",
+   "category": "Synth.Effect",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 14,
+   "prg": 103,
+   "type": "Regular"
+  },
+  {
+   "name": "PhoneCall",
+   "category": "SoundEffect",
+   "group": "GM&XG",
+   "msb": 64,
+   "lsb": 0,
+   "prg": 65,
+   "type": "Regular"
+  },
+  {
+   "name": "EchoBells",
+   "category": "Synth.Effect",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 64,
+   "prg": 103,
+   "type": "Regular"
+  },
+  {
+   "name": "DoorSqueak",
+   "category": "SoundEffect",
+   "group": "GM&XG",
+   "msb": 64,
+   "lsb": 0,
+   "prg": 66,
+   "type": "Regular"
+  },
+  {
+   "name": "BigPan",
+   "category": "Synth.Effect",
+   "group": "GM&XG",
+   "msb": 0,
+   "lsb": 65,
+   "prg": 103,
+   "type": "Regular"
+  },
+  {
+   "name": "DoorSlam",
+   "category": "SoundEffect",
+   "group": "GM&XG",
+   "msb": 64,
+   "lsb": 0,
+   "prg": 67,
+   "type": "Regular"
+  },
+  {
+   "name": "ScratchCut",
+   "category": "SoundEffect",
+   "group": "GM&XG",
+   "msb": 64,
+   "lsb": 0,
+   "prg": 68,
+   "type": "Regular"
+  },
+  {
+   "name": "ScratchSplit",
+   "category": "SoundEffect",
+   "group": "GM&XG",
+   "msb": 64,
+   "lsb": 0,
+   "prg": 69,
+   "type": "Regular"
+  },
+  {
+   "name": "WindChime",
+   "category": "SoundEffect",
+   "group": "GM&XG",
+   "msb": 64,
+   "lsb": 0,
+   "prg": 70,
+   "type": "Regular"
+  },
+  {
+   "name": "TelphonRing2",
+   "category": "SoundEffect",
+   "group": "GM&XG",
+   "msb": 64,
+   "lsb": 0,
+   "prg": 71,
+   "type": "Regular"
+  },
+  {
+   "name": "CarEngineIgn",
+   "category": "SoundEffect",
+   "group": "GM&XG",
+   "msb": 64,
+   "lsb": 0,
+   "prg": 81,
+   "type": "Regular"
+  },
+  {
+   "name": "CarTiresSqel",
+   "category": "SoundEffect",
+   "group": "GM&XG",
+   "msb": 64,
+   "lsb": 0,
+   "prg": 82,
+   "type": "Regular"
+  },
+  {
+   "name": "CarPassing",
+   "category": "SoundEffect",
+   "group": "GM&XG",
+   "msb": 64,
+   "lsb": 0,
+   "prg": 83,
+   "type": "Regular"
+  },
+  {
+   "name": "CarCrash",
+   "category": "SoundEffect",
+   "group": "GM&XG",
+   "msb": 64,
+   "lsb": 0,
+   "prg": 84,
+   "type": "Regular"
+  },
+  {
+   "name": "Siren",
+   "category": "SoundEffect",
+   "group": "GM&XG",
+   "msb": 64,
+   "lsb": 0,
+   "prg": 85,
+   "type": "Regular"
+  },
+  {
+   "name": "Train",
+   "category": "SoundEffect",
+   "group": "GM&XG",
+   "msb": 64,
+   "lsb": 0,
+   "prg": 86,
+   "type": "Regular"
+  },
+  {
+   "name": "JetPlane",
+   "category": "SoundEffect",
+   "group": "GM&XG",
+   "msb": 64,
+   "lsb": 0,
+   "prg": 87,
+   "type": "Regular"
+  },
+  {
+   "name": "Starship",
+   "category": "SoundEffect",
+   "group": "GM&XG",
+   "msb": 64,
+   "lsb": 0,
+   "prg": 88,
+   "type": "Regular"
+  },
+  {
+   "name": "Burst",
+   "category": "SoundEffect",
+   "group": "GM&XG",
+   "msb": 64,
+   "lsb": 0,
+   "prg": 89,
+   "type": "Regular"
+  },
+  {
+   "name": "RollrCoaster",
+   "category": "SoundEffect",
+   "group": "GM&XG",
+   "msb": 64,
+   "lsb": 0,
+   "prg": 90,
+   "type": "Regular"
+  },
+  {
+   "name": "Submarine",
+   "category": "SoundEffect",
+   "group": "GM&XG",
+   "msb": 64,
+   "lsb": 0,
+   "prg": 91,
+   "type": "Regular"
+  },
+  {
+   "name": "Laugh",
+   "category": "SoundEffect",
+   "group": "GM&XG",
+   "msb": 64,
+   "lsb": 0,
+   "prg": 97,
+   "type": "Regular"
+  },
+  {
+   "name": "Scream",
+   "category": "SoundEffect",
+   "group": "GM&XG",
+   "msb": 64,
+   "lsb": 0,
+   "prg": 98,
+   "type": "Regular"
+  },
+  {
+   "name": "Punch",
+   "category": "SoundEffect",
+   "group": "GM&XG",
+   "msb": 64,
+   "lsb": 0,
+   "prg": 99,
+   "type": "Regular"
+  },
+  {
+   "name": "Heartbeat",
+   "category": "SoundEffect",
+   "group": "GM&XG",
+   "msb": 64,
+   "lsb": 0,
+   "prg": 100,
+   "type": "Regular"
+  },
+  {
+   "name": "FootSteps",
+   "category": "SoundEffect",
+   "group": "GM&XG",
+   "msb": 64,
+   "lsb": 0,
+   "prg": 101,
+   "type": "Regular"
+  },
+  {
+   "name": "MachineGun",
+   "category": "SoundEffect",
+   "group": "GM&XG",
+   "msb": 64,
+   "lsb": 0,
+   "prg": 113,
+   "type": "Regular"
+  },
+  {
+   "name": "LaserGun",
+   "category": "SoundEffect",
+   "group": "GM&XG",
+   "msb": 64,
+   "lsb": 0,
+   "prg": 114,
+   "type": "Regular"
+  },
+  {
+   "name": "Explosion",
+   "category": "SoundEffect",
+   "group": "GM&XG",
+   "msb": 64,
+   "lsb": 0,
+   "prg": 115,
+   "type": "Regular"
+  },
+  {
+   "name": "Firework",
+   "category": "SoundEffect",
+   "group": "GM&XG",
+   "msb": 64,
+   "lsb": 0,
+   "prg": 116,
+   "type": "Regular"
+  },
+  {
+   "name": "GrandPiano",
+   "category": "Piano",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 0,
+   "prg": 1,
+   "type": "Regular"
+  },
+  {
+   "name": "GtrFeedback",
+   "category": "Guitar",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 1,
+   "prg": 32,
+   "type": "Regular"
+  },
+  {
+   "name": "GrandPianoW",
+   "category": "Piano",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 1,
+   "prg": 1,
+   "type": "Regular"
+  },
+  {
+   "name": "AcousticBass",
+   "category": "Bass",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 0,
+   "prg": 33,
+   "type": "Regular"
+  },
+  {
+   "name": "GrandPianoD",
+   "category": "Piano",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 2,
+   "prg": 1,
+   "type": "Regular"
+  },
+  {
+   "name": "FingerBass",
+   "category": "Bass",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 0,
+   "prg": 34,
+   "type": "Regular"
+  },
+  {
+   "name": "BrightPiano",
+   "category": "Piano",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 0,
+   "prg": 2,
+   "type": "Regular"
+  },
+  {
+   "name": "FingerSlap",
+   "category": "Bass",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 1,
+   "prg": 34,
+   "type": "Regular"
+  },
+  {
+   "name": "BrightPianoW",
+   "category": "Piano",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 1,
+   "prg": 2,
+   "type": "Regular"
+  },
+  {
+   "name": "PickBass",
+   "category": "Bass",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 0,
+   "prg": 35,
+   "type": "Regular"
+  },
+  {
+   "name": "ElecGrandPno",
+   "category": "Piano",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 0,
+   "prg": 3,
+   "type": "Regular"
+  },
+  {
+   "name": "FretlessBass",
+   "category": "Bass",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 0,
+   "prg": 36,
+   "type": "Regular"
+  },
+  {
+   "name": "ElecGrandPW",
+   "category": "Piano",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 1,
+   "prg": 3,
+   "type": "Regular"
+  },
+  {
+   "name": "SlapBass1",
+   "category": "Bass",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 0,
+   "prg": 37,
+   "type": "Regular"
+  },
+  {
+   "name": "Honkytonk",
+   "category": "Piano",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 0,
+   "prg": 4,
+   "type": "Regular"
+  },
+  {
+   "name": "SlapBass2",
+   "category": "Bass",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 0,
+   "prg": 38,
+   "type": "Regular"
+  },
+  {
+   "name": "HonkytonkW",
+   "category": "Piano",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 1,
+   "prg": 4,
+   "type": "Regular"
+  },
+  {
+   "name": "SynthBass1",
+   "category": "Bass",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 0,
+   "prg": 39,
+   "type": "Regular"
+  },
+  {
+   "name": "El.Piano1",
+   "category": "Piano",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 0,
+   "prg": 5,
+   "type": "Regular"
+  },
+  {
+   "name": "WarmSyBass",
+   "category": "Bass",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 1,
+   "prg": 39,
+   "type": "Regular"
+  },
+  {
+   "name": "DetunedEP1",
+   "category": "Piano",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 1,
+   "prg": 5,
+   "type": "Regular"
+  },
+  {
+   "name": "ResoSynhBass",
+   "category": "Bass",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 2,
+   "prg": 39,
+   "type": "Regular"
+  },
+  {
+   "name": "EP1VeloMix",
+   "category": "Piano",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 2,
+   "prg": 5,
+   "type": "Regular"
+  },
+  {
+   "name": "ClaviBass",
+   "category": "Bass",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 3,
+   "prg": 39,
+   "type": "Regular"
+  },
+  {
+   "name": "60sEl.Piano",
+   "category": "Piano",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 3,
+   "prg": 5,
+   "type": "Regular"
+  },
+  {
+   "name": "Hammer",
+   "category": "Bass",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 4,
+   "prg": 39,
+   "type": "Regular"
+  },
+  {
+   "name": "El.Piano2",
+   "category": "Piano",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 0,
+   "prg": 6,
+   "type": "Regular"
+  },
+  {
+   "name": "SynthBass2",
+   "category": "Bass",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 0,
+   "prg": 40,
+   "type": "Regular"
+  },
+  {
+   "name": "DetunedEP2",
+   "category": "Piano",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 1,
+   "prg": 6,
+   "type": "Regular"
+  },
+  {
+   "name": "AttackBass",
+   "category": "Bass",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 1,
+   "prg": 40,
+   "type": "Regular"
+  },
+  {
+   "name": "EP2VeloMix",
+   "category": "Piano",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 2,
+   "prg": 6,
+   "type": "Regular"
+  },
+  {
+   "name": "RubberBass",
+   "category": "Bass",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 2,
+   "prg": 40,
+   "type": "Regular"
+  },
+  {
+   "name": "EPLegend",
+   "category": "Piano",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 3,
+   "prg": 6,
+   "type": "Regular"
+  },
+  {
+   "name": "AttackPulse",
+   "category": "Bass",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 3,
+   "prg": 40,
+   "type": "Regular"
+  },
+  {
+   "name": "EPPhase",
+   "category": "Piano",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 4,
+   "prg": 6,
+   "type": "Regular"
+  },
+  {
+   "name": "Violin",
+   "category": "Strings",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 0,
+   "prg": 41,
+   "type": "Regular"
+  },
+  {
+   "name": "Harpsichord",
+   "category": "Piano",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 0,
+   "prg": 7,
+   "type": "Regular"
+  },
+  {
+   "name": "SlwAtkViolin",
+   "category": "Strings",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 1,
+   "prg": 41,
+   "type": "Regular"
+  },
+  {
+   "name": "Harpsi.OctMx",
+   "category": "Piano",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 1,
+   "prg": 7,
+   "type": "Regular"
+  },
+  {
+   "name": "Viola",
+   "category": "Strings",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 0,
+   "prg": 42,
+   "type": "Regular"
+  },
+  {
+   "name": "HarpsichordW",
+   "category": "Piano",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 2,
+   "prg": 7,
+   "type": "Regular"
+  },
+  {
+   "name": "Cello",
+   "category": "Strings",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 0,
+   "prg": 43,
+   "type": "Regular"
+  },
+  {
+   "name": "Harpsi.KOff",
+   "category": "Piano",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 3,
+   "prg": 7,
+   "type": "Regular"
+  },
+  {
+   "name": "Contrabass",
+   "category": "Strings",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 0,
+   "prg": 44,
+   "type": "Regular"
+  },
+  {
+   "name": "Clavi.",
+   "category": "Piano",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 0,
+   "prg": 8,
+   "type": "Regular"
+  },
+  {
+   "name": "Trem.Strings",
+   "category": "Strings",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 0,
+   "prg": 45,
+   "type": "Regular"
+  },
+  {
+   "name": "PulseClavi.",
+   "category": "Piano",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 1,
+   "prg": 8,
+   "type": "Regular"
+  },
+  {
+   "name": "PizzicatoStr",
+   "category": "Strings",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 0,
+   "prg": 46,
+   "type": "Regular"
+  },
+  {
+   "name": "Celesta",
+   "category": "ChromaticPerc",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 0,
+   "prg": 9,
+   "type": "Regular"
+  },
+  {
+   "name": "Orch.Harp",
+   "category": "Strings",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 0,
+   "prg": 47,
+   "type": "Regular"
+  },
+  {
+   "name": "Glockenspiel",
+   "category": "ChromaticPerc",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 0,
+   "prg": 10,
+   "type": "Regular"
+  },
+  {
+   "name": "YangChin",
+   "category": "Strings",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 1,
+   "prg": 47,
+   "type": "Regular"
+  },
+  {
+   "name": "MusicBox",
+   "category": "ChromaticPerc",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 0,
+   "prg": 11,
+   "type": "Regular"
+  },
+  {
+   "name": "Timpani",
+   "category": "Strings",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 0,
+   "prg": 48,
+   "type": "Regular"
+  },
+  {
+   "name": "Vibraphone",
+   "category": "ChromaticPerc",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 0,
+   "prg": 12,
+   "type": "Regular"
+  },
+  {
+   "name": "Strings1",
+   "category": "Ensemble",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 0,
+   "prg": 49,
+   "type": "Regular"
+  },
+  {
+   "name": "VibraphoneW",
+   "category": "ChromaticPerc",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 1,
+   "prg": 12,
+   "type": "Regular"
+  },
+  {
+   "name": "StringsBrass",
+   "category": "Ensemble",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 1,
+   "prg": 49,
+   "type": "Regular"
+  },
+  {
+   "name": "Marimba",
+   "category": "ChromaticPerc",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 0,
+   "prg": 13,
+   "type": "Regular"
+  },
+  {
+   "name": "60sStrings",
+   "category": "Ensemble",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 2,
+   "prg": 49,
+   "type": "Regular"
+  },
+  {
+   "name": "MarimbaW",
+   "category": "ChromaticPerc",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 1,
+   "prg": 13,
+   "type": "Regular"
+  },
+  {
+   "name": "Strings2",
+   "category": "Ensemble",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 0,
+   "prg": 50,
+   "type": "Regular"
+  },
+  {
+   "name": "Xylophone",
+   "category": "ChromaticPerc",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 0,
+   "prg": 14,
+   "type": "Regular"
+  },
+  {
+   "name": "SynStrings1",
+   "category": "Ensemble",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 0,
+   "prg": 51,
+   "type": "Regular"
+  },
+  {
+   "name": "TubularBells",
+   "category": "ChromaticPerc",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 0,
+   "prg": 15,
+   "type": "Regular"
+  },
+  {
+   "name": "SynStrings3",
+   "category": "Ensemble",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 1,
+   "prg": 51,
+   "type": "Regular"
+  },
+  {
+   "name": "ChurchBells",
+   "category": "ChromaticPerc",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 1,
+   "prg": 15,
+   "type": "Regular"
+  },
+  {
+   "name": "SynStrings2",
+   "category": "Ensemble",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 0,
+   "prg": 52,
+   "type": "Regular"
+  },
+  {
+   "name": "Carillon",
+   "category": "ChromaticPerc",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 2,
+   "prg": 15,
+   "type": "Regular"
+  },
+  {
+   "name": "ChoirAahs",
+   "category": "Ensemble",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 0,
+   "prg": 53,
+   "type": "Regular"
+  },
+  {
+   "name": "Dulcimer",
+   "category": "ChromaticPerc",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 0,
+   "prg": 16,
+   "type": "Regular"
+  },
+  {
+   "name": "ChoirAahs2",
+   "category": "Ensemble",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 1,
+   "prg": 53,
+   "type": "Regular"
+  },
+  {
+   "name": "DrawbarOrgan",
+   "category": "Organ",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 0,
+   "prg": 17,
+   "type": "Regular"
+  },
+  {
+   "name": "VoiceOohs",
+   "category": "Ensemble",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 0,
+   "prg": 54,
+   "type": "Regular"
+  },
+  {
+   "name": "DetDrawOrgan",
+   "category": "Organ",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 1,
+   "prg": 17,
+   "type": "Regular"
+  },
+  {
+   "name": "Humming",
+   "category": "Ensemble",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 1,
+   "prg": 54,
+   "type": "Regular"
+  },
+  {
+   "name": "It60sOrgan",
+   "category": "Organ",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 2,
+   "prg": 17,
+   "type": "Regular"
+  },
+  {
+   "name": "SynthVoice",
+   "category": "Ensemble",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 0,
+   "prg": 55,
+   "type": "Regular"
+  },
+  {
+   "name": "DrawbarOrg2",
+   "category": "Organ",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 3,
+   "prg": 17,
+   "type": "Regular"
+  },
+  {
+   "name": "AnalogVoice",
+   "category": "Ensemble",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 1,
+   "prg": 55,
+   "type": "Regular"
+  },
+  {
+   "name": "Perc.Organ",
+   "category": "Organ",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 0,
+   "prg": 18,
+   "type": "Regular"
+  },
+  {
+   "name": "OrchestraHit",
+   "category": "Ensemble",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 0,
+   "prg": 56,
+   "type": "Regular"
+  },
+  {
+   "name": "DetPercOrgan",
+   "category": "Organ",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 1,
+   "prg": 18,
+   "type": "Regular"
+  },
+  {
+   "name": "BassHitPlus",
+   "category": "Ensemble",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 1,
+   "prg": 56,
+   "type": "Regular"
+  },
+  {
+   "name": "Perc.Organ2",
+   "category": "Organ",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 2,
+   "prg": 18,
+   "type": "Regular"
+  },
+  {
+   "name": "6thHit",
+   "category": "Ensemble",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 2,
+   "prg": 56,
+   "type": "Regular"
+  },
+  {
+   "name": "RockOrgan",
+   "category": "Organ",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 0,
+   "prg": 19,
+   "type": "Regular"
+  },
+  {
+   "name": "EuroHit",
+   "category": "Ensemble",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 3,
+   "prg": 56,
+   "type": "Regular"
+  },
+  {
+   "name": "ChurchOrgan",
+   "category": "Organ",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 0,
+   "prg": 20,
+   "type": "Regular"
+  },
+  {
+   "name": "Trumpet",
+   "category": "Brass",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 0,
+   "prg": 57,
+   "type": "Regular"
+  },
+  {
+   "name": "ChrchOrgOctM",
+   "category": "Organ",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 1,
+   "prg": 20,
+   "type": "Regular"
+  },
+  {
+   "name": "DarkTpSoft",
+   "category": "Brass",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 1,
+   "prg": 57,
+   "type": "Regular"
+  },
+  {
+   "name": "DetChurchOrg",
+   "category": "Organ",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 2,
+   "prg": 20,
+   "type": "Regular"
+  },
+  {
+   "name": "Trombone",
+   "category": "Brass",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 0,
+   "prg": 58,
+   "type": "Regular"
+  },
+  {
+   "name": "ReedOrgan",
+   "category": "Organ",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 0,
+   "prg": 21,
+   "type": "Regular"
+  },
+  {
+   "name": "Trombone2",
+   "category": "Brass",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 1,
+   "prg": 58,
+   "type": "Regular"
+  },
+  {
+   "name": "PuffOrgan",
+   "category": "Organ",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 1,
+   "prg": 21,
+   "type": "Regular"
+  },
+  {
+   "name": "BriteTrombon",
+   "category": "Brass",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 2,
+   "prg": 58,
+   "type": "Regular"
+  },
+  {
+   "name": "Accordion",
+   "category": "Organ",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 0,
+   "prg": 22,
+   "type": "Regular"
+  },
+  {
+   "name": "Tuba",
+   "category": "Brass",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 0,
+   "prg": 59,
+   "type": "Regular"
+  },
+  {
+   "name": "Accordion2",
+   "category": "Organ",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 1,
+   "prg": 22,
+   "type": "Regular"
+  },
+  {
+   "name": "MutedTrumpet",
+   "category": "Brass",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 0,
+   "prg": 60,
+   "type": "Regular"
+  },
+  {
+   "name": "Harmonica",
+   "category": "Organ",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 0,
+   "prg": 23,
+   "type": "Regular"
+  },
+  {
+   "name": "MuteTrumpet2",
+   "category": "Brass",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 1,
+   "prg": 60,
+   "type": "Regular"
+  },
+  {
+   "name": "TangoAccord",
+   "category": "Organ",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 0,
+   "prg": 24,
+   "type": "Regular"
+  },
+  {
+   "name": "FrenchHorn",
+   "category": "Brass",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 0,
+   "prg": 61,
+   "type": "Regular"
+  },
+  {
+   "name": "NylonGuitar",
+   "category": "Guitar",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 0,
+   "prg": 25,
+   "type": "Regular"
+  },
+  {
+   "name": "FrenchHorn2",
+   "category": "Brass",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 1,
+   "prg": 61,
+   "type": "Regular"
+  },
+  {
+   "name": "Ukulele",
+   "category": "Guitar",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 1,
+   "prg": 25,
+   "type": "Regular"
+  },
+  {
+   "name": "BrassSection",
+   "category": "Brass",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 0,
+   "prg": 62,
+   "type": "Regular"
+  },
+  {
+   "name": "NylonGtrKOff",
+   "category": "Guitar",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 2,
+   "prg": 25,
+   "type": "Regular"
+  },
+  {
+   "name": "BrassSect2",
+   "category": "Brass",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 1,
+   "prg": 62,
+   "type": "Regular"
+  },
+  {
+   "name": "NylonGuitar2",
+   "category": "Guitar",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 3,
+   "prg": 25,
+   "type": "Regular"
+  },
+  {
+   "name": "SynthBrass1",
+   "category": "Brass",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 0,
+   "prg": 63,
+   "type": "Regular"
+  },
+  {
+   "name": "SteelGuitar",
+   "category": "Guitar",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 0,
+   "prg": 26,
+   "type": "Regular"
+  },
+  {
+   "name": "SynthBrass3",
+   "category": "Brass",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 1,
+   "prg": 63,
+   "type": "Regular"
+  },
+  {
+   "name": "12StrGuitar",
+   "category": "Guitar",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 1,
+   "prg": 26,
+   "type": "Regular"
+  },
+  {
+   "name": "AnaSynBrass1",
+   "category": "Brass",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 2,
+   "prg": 63,
+   "type": "Regular"
+  },
+  {
+   "name": "Mandolin",
+   "category": "Guitar",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 2,
+   "prg": 26,
+   "type": "Regular"
+  },
+  {
+   "name": "JumpBrass",
+   "category": "Brass",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 3,
+   "prg": 63,
+   "type": "Regular"
+  },
+  {
+   "name": "Steel&Body",
+   "category": "Guitar",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 3,
+   "prg": 26,
+   "type": "Regular"
+  },
+  {
+   "name": "SynthBrass2",
+   "category": "Brass",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 0,
+   "prg": 64,
+   "type": "Regular"
+  },
+  {
+   "name": "JazzGuitar",
+   "category": "Guitar",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 0,
+   "prg": 27,
+   "type": "Regular"
+  },
+  {
+   "name": "SynthBrass4",
+   "category": "Brass",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 1,
+   "prg": 64,
+   "type": "Regular"
+  },
+  {
+   "name": "PedlSteelGtr",
+   "category": "Guitar",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 1,
+   "prg": 27,
+   "type": "Regular"
+  },
+  {
+   "name": "AnaSynBrass2",
+   "category": "Brass",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 2,
+   "prg": 64,
+   "type": "Regular"
+  },
+  {
+   "name": "CleanGuitar",
+   "category": "Guitar",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 0,
+   "prg": 28,
+   "type": "Regular"
+  },
+  {
+   "name": "SopranoSax",
+   "category": "Reed",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 0,
+   "prg": 65,
+   "type": "Regular"
+  },
+  {
+   "name": "DetCleanGtr",
+   "category": "Guitar",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 1,
+   "prg": 28,
+   "type": "Regular"
+  },
+  {
+   "name": "AltoSax",
+   "category": "Reed",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 0,
+   "prg": 66,
+   "type": "Regular"
+  },
+  {
+   "name": "MidToneGtr",
+   "category": "Guitar",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 2,
+   "prg": 28,
+   "type": "Regular"
+  },
+  {
+   "name": "TenorSax",
+   "category": "Reed",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 0,
+   "prg": 67,
+   "type": "Regular"
+  },
+  {
+   "name": "MutedGuitar",
+   "category": "Guitar",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 0,
+   "prg": 29,
+   "type": "Regular"
+  },
+  {
+   "name": "BaritoneSax",
+   "category": "Reed",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 0,
+   "prg": 68,
+   "type": "Regular"
+  },
+  {
+   "name": "FunkGuitar",
+   "category": "Guitar",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 1,
+   "prg": 29,
+   "type": "Regular"
+  },
+  {
+   "name": "Oboe",
+   "category": "Reed",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 0,
+   "prg": 69,
+   "type": "Regular"
+  },
+  {
+   "name": "MutedV-SwGtr",
+   "category": "Guitar",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 2,
+   "prg": 29,
+   "type": "Regular"
+  },
+  {
+   "name": "EnglishHorn",
+   "category": "Reed",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 0,
+   "prg": 70,
+   "type": "Regular"
+  },
+  {
+   "name": "JazzMan",
+   "category": "Guitar",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 3,
+   "prg": 29,
+   "type": "Regular"
+  },
+  {
+   "name": "Bassoon",
+   "category": "Reed",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 0,
+   "prg": 71,
+   "type": "Regular"
+  },
+  {
+   "name": "Overdriven",
+   "category": "Guitar",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 0,
+   "prg": 30,
+   "type": "Regular"
+  },
+  {
+   "name": "Clarinet",
+   "category": "Reed",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 0,
+   "prg": 72,
+   "type": "Regular"
+  },
+  {
+   "name": "GuitarPinch",
+   "category": "Guitar",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 1,
+   "prg": 30,
+   "type": "Regular"
+  },
+  {
+   "name": "Piccolo",
+   "category": "Pipe",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 0,
+   "prg": 73,
+   "type": "Regular"
+  },
+  {
+   "name": "Distortion",
+   "category": "Guitar",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 0,
+   "prg": 31,
+   "type": "Regular"
+  },
+  {
+   "name": "Flute",
+   "category": "Pipe",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 0,
+   "prg": 74,
+   "type": "Regular"
+  },
+  {
+   "name": "FeedbackGtr",
+   "category": "Guitar",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 1,
+   "prg": 31,
+   "type": "Regular"
+  },
+  {
+   "name": "Recorder",
+   "category": "Pipe",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 0,
+   "prg": 75,
+   "type": "Regular"
+  },
+  {
+   "name": "DstRhythmGtr",
+   "category": "Guitar",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 2,
+   "prg": 31,
+   "type": "Regular"
+  },
+  {
+   "name": "PanFlute",
+   "category": "Pipe",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 0,
+   "prg": 76,
+   "type": "Regular"
+  },
+  {
+   "name": "GtrHarmonics",
+   "category": "Guitar",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 0,
+   "prg": 32,
+   "type": "Regular"
+  },
+  {
+   "name": "BlownBottle",
+   "category": "Pipe",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 0,
+   "prg": 77,
+   "type": "Regular"
+  },
+  {
+   "name": "Shakuhachi",
+   "category": "Pipe",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 0,
+   "prg": 78,
+   "type": "Regular"
+  },
+  {
+   "name": "HorseGallop",
+   "category": "SoundEffect",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 2,
+   "prg": 124,
+   "type": "Regular"
+  },
+  {
+   "name": "Whistle",
+   "category": "Pipe",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 0,
+   "prg": 79,
+   "type": "Regular"
+  },
+  {
+   "name": "BirdTweet2",
+   "category": "SoundEffect",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 3,
+   "prg": 124,
+   "type": "Regular"
+  },
+  {
+   "name": "Ocarina",
+   "category": "Pipe",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 0,
+   "prg": 80,
+   "type": "Regular"
+  },
+  {
+   "name": "TelephonRing",
+   "category": "SoundEffect",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 0,
+   "prg": 125,
+   "type": "Regular"
+  },
+  {
+   "name": "SquareLead",
+   "category": "Synth.Lead",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 0,
+   "prg": 81,
+   "type": "Regular"
+  },
+  {
+   "name": "TelRing2",
+   "category": "SoundEffect",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 1,
+   "prg": 125,
+   "type": "Regular"
+  },
+  {
+   "name": "SquareLead2",
+   "category": "Synth.Lead",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 1,
+   "prg": 81,
+   "type": "Regular"
+  },
+  {
+   "name": "DoorCreaking",
+   "category": "SoundEffect",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 2,
+   "prg": 125,
+   "type": "Regular"
+  },
+  {
+   "name": "SineLead",
+   "category": "Synth.Lead",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 2,
+   "prg": 81,
+   "type": "Regular"
+  },
+  {
+   "name": "Door",
+   "category": "SoundEffect",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 3,
+   "prg": 125,
+   "type": "Regular"
+  },
+  {
+   "name": "SawtoothLead",
+   "category": "Synth.Lead",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 0,
+   "prg": 82,
+   "type": "Regular"
+  },
+  {
+   "name": "Scratch",
+   "category": "SoundEffect",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 4,
+   "prg": 125,
+   "type": "Regular"
+  },
+  {
+   "name": "SawtoothLd2",
+   "category": "Synth.Lead",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 1,
+   "prg": 82,
+   "type": "Regular"
+  },
+  {
+   "name": "WindChime",
+   "category": "SoundEffect",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 5,
+   "prg": 125,
+   "type": "Regular"
+  },
+  {
+   "name": "SawPulseLead",
+   "category": "Synth.Lead",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 2,
+   "prg": 82,
+   "type": "Regular"
+  },
+  {
+   "name": "Helicopter",
+   "category": "SoundEffect",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 0,
+   "prg": 126,
+   "type": "Regular"
+  },
+  {
+   "name": "DoublSawLead",
+   "category": "Synth.Lead",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 3,
+   "prg": 82,
+   "type": "Regular"
+  },
+  {
+   "name": "CarEngine",
+   "category": "SoundEffect",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 1,
+   "prg": 126,
+   "type": "Regular"
+  },
+  {
+   "name": "Seq.Analog",
+   "category": "Synth.Lead",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 4,
+   "prg": 82,
+   "type": "Regular"
+  },
+  {
+   "name": "CarStop",
+   "category": "SoundEffect",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 2,
+   "prg": 126,
+   "type": "Regular"
+  },
+  {
+   "name": "CalliopeLead",
+   "category": "Synth.Lead",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 0,
+   "prg": 83,
+   "type": "Regular"
+  },
+  {
+   "name": "CarPass",
+   "category": "SoundEffect",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 3,
+   "prg": 126,
+   "type": "Regular"
+  },
+  {
+   "name": "ChiffLead",
+   "category": "Synth.Lead",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 0,
+   "prg": 84,
+   "type": "Regular"
+  },
+  {
+   "name": "CarCrash",
+   "category": "SoundEffect",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 4,
+   "prg": 126,
+   "type": "Regular"
+  },
+  {
+   "name": "CharangLead",
+   "category": "Synth.Lead",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 0,
+   "prg": 85,
+   "type": "Regular"
+  },
+  {
+   "name": "Siren",
+   "category": "SoundEffect",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 5,
+   "prg": 126,
+   "type": "Regular"
+  },
+  {
+   "name": "WireLead",
+   "category": "Synth.Lead",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 1,
+   "prg": 85,
+   "type": "Regular"
+  },
+  {
+   "name": "Train",
+   "category": "SoundEffect",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 6,
+   "prg": 126,
+   "type": "Regular"
+  },
+  {
+   "name": "VoiceLead",
+   "category": "Synth.Lead",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 0,
+   "prg": 86,
+   "type": "Regular"
+  },
+  {
+   "name": "Jetplane",
+   "category": "SoundEffect",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 7,
+   "prg": 126,
+   "type": "Regular"
+  },
+  {
+   "name": "FifthsLead",
+   "category": "Synth.Lead",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 0,
+   "prg": 87,
+   "type": "Regular"
+  },
+  {
+   "name": "Starship",
+   "category": "SoundEffect",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 8,
+   "prg": 126,
+   "type": "Regular"
+  },
+  {
+   "name": "Bass&Lead",
+   "category": "Synth.Lead",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 0,
+   "prg": 88,
+   "type": "Regular"
+  },
+  {
+   "name": "BurstNoise",
+   "category": "SoundEffect",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 9,
+   "prg": 126,
+   "type": "Regular"
+  },
+  {
+   "name": "SoftWhirl",
+   "category": "Synth.Lead",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 1,
+   "prg": 88,
+   "type": "Regular"
+  },
+  {
+   "name": "Applause",
+   "category": "SoundEffect",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 0,
+   "prg": 127,
+   "type": "Regular"
+  },
+  {
+   "name": "NewAgePad",
+   "category": "Synth.Pad",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 0,
+   "prg": 89,
+   "type": "Regular"
+  },
+  {
+   "name": "Laughing",
+   "category": "SoundEffect",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 1,
+   "prg": 127,
+   "type": "Regular"
+  },
+  {
+   "name": "WarmPad",
+   "category": "Synth.Pad",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 0,
+   "prg": 90,
+   "type": "Regular"
+  },
+  {
+   "name": "Screaming",
+   "category": "SoundEffect",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 2,
+   "prg": 127,
+   "type": "Regular"
+  },
+  {
+   "name": "SinePad",
+   "category": "Synth.Pad",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 1,
+   "prg": 90,
+   "type": "Regular"
+  },
+  {
+   "name": "Punch",
+   "category": "SoundEffect",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 3,
+   "prg": 127,
+   "type": "Regular"
+  },
+  {
+   "name": "PolySynthPad",
+   "category": "Synth.Pad",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 0,
+   "prg": 91,
+   "type": "Regular"
+  },
+  {
+   "name": "HeartBeat",
+   "category": "SoundEffect",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 4,
+   "prg": 127,
+   "type": "Regular"
+  },
+  {
+   "name": "ChoirPad",
+   "category": "Synth.Pad",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 0,
+   "prg": 92,
+   "type": "Regular"
+  },
+  {
+   "name": "Footsteps",
+   "category": "SoundEffect",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 5,
+   "prg": 127,
+   "type": "Regular"
+  },
+  {
+   "name": "ItopiaPad",
+   "category": "Synth.Pad",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 1,
+   "prg": 92,
+   "type": "Regular"
+  },
+  {
+   "name": "Gunshot",
+   "category": "SoundEffect",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 0,
+   "prg": 128,
+   "type": "Regular"
+  },
+  {
+   "name": "BowedPad",
+   "category": "Synth.Pad",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 0,
+   "prg": 93,
+   "type": "Regular"
+  },
+  {
+   "name": "MachineGun",
+   "category": "SoundEffect",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 1,
+   "prg": 128,
+   "type": "Regular"
+  },
+  {
+   "name": "MetallicPad",
+   "category": "Synth.Pad",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 0,
+   "prg": 94,
+   "type": "Regular"
+  },
+  {
+   "name": "Lasergun",
+   "category": "SoundEffect",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 2,
+   "prg": 128,
+   "type": "Regular"
+  },
+  {
+   "name": "HaloPad",
+   "category": "Synth.Pad",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 0,
+   "prg": 95,
+   "type": "Regular"
+  },
+  {
+   "name": "Explosion",
+   "category": "SoundEffect",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 3,
+   "prg": 128,
+   "type": "Regular"
+  },
+  {
+   "name": "SweepPad",
+   "category": "Synth.Pad",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 0,
+   "prg": 96,
+   "type": "Regular"
+  },
+  {
+   "name": "StandardSet",
+   "category": "Drum",
+   "group": "GM2",
+   "msb": 120,
+   "lsb": 0,
+   "prg": 1,
+   "type": "Drums"
+  },
+  {
+   "name": "Rain",
+   "category": "Synth.Effect",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 0,
+   "prg": 97,
+   "type": "Regular"
+  },
+  {
+   "name": "RoomSet",
+   "category": "Drum",
+   "group": "GM2",
+   "msb": 120,
+   "lsb": 0,
+   "prg": 9,
+   "type": "Drums"
+  },
+  {
+   "name": "SoundTrack",
+   "category": "Synth.Effect",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 0,
+   "prg": 98,
+   "type": "Regular"
+  },
+  {
+   "name": "PowerSet",
+   "category": "Drum",
+   "group": "GM2",
+   "msb": 120,
+   "lsb": 0,
+   "prg": 17,
+   "type": "Drums"
+  },
+  {
+   "name": "Crystal",
+   "category": "Synth.Effect",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 0,
+   "prg": 99,
+   "type": "Regular"
+  },
+  {
+   "name": "ElectroSet",
+   "category": "Drum",
+   "group": "GM2",
+   "msb": 120,
+   "lsb": 0,
+   "prg": 25,
+   "type": "Drums"
+  },
+  {
+   "name": "SynthMallet",
+   "category": "Synth.Effect",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 1,
+   "prg": 99,
+   "type": "Regular"
+  },
+  {
+   "name": "AnalogSet",
+   "category": "Drum",
+   "group": "GM2",
+   "msb": 120,
+   "lsb": 0,
+   "prg": 26,
+   "type": "Drums"
+  },
+  {
+   "name": "Atmosphere",
+   "category": "Synth.Effect",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 0,
+   "prg": 100,
+   "type": "Regular"
+  },
+  {
+   "name": "JazzSet",
+   "category": "Drum",
+   "group": "GM2",
+   "msb": 120,
+   "lsb": 0,
+   "prg": 33,
+   "type": "Drums"
+  },
+  {
+   "name": "Brightness",
+   "category": "Synth.Effect",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 0,
+   "prg": 101,
+   "type": "Regular"
+  },
+  {
+   "name": "BrushSet",
+   "category": "Drum",
+   "group": "GM2",
+   "msb": 120,
+   "lsb": 0,
+   "prg": 41,
+   "type": "Drums"
+  },
+  {
+   "name": "Goblins",
+   "category": "Synth.Effect",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 0,
+   "prg": 102,
+   "type": "Regular"
+  },
+  {
+   "name": "OrchestraSet",
+   "category": "Drum",
+   "group": "GM2",
+   "msb": 120,
+   "lsb": 0,
+   "prg": 49,
+   "type": "Drums"
+  },
+  {
+   "name": "Echoes",
+   "category": "Synth.Effect",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 0,
+   "prg": 103,
+   "type": "Regular"
+  },
+  {
+   "name": "SFXSet",
+   "category": "Drum",
+   "group": "GM2",
+   "msb": 120,
+   "lsb": 0,
+   "prg": 57,
+   "type": "SFX Kit"
+  },
+  {
+   "name": "EchoBell",
+   "category": "Synth.Effect",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 1,
+   "prg": 103,
+   "type": "Regular"
+  },
+  {
+   "name": "EchoPan",
+   "category": "Synth.Effect",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 2,
+   "prg": 103,
+   "type": "Regular"
+  },
+  {
+   "name": "Sci-Fi",
+   "category": "Synth.Effect",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 0,
+   "prg": 104,
+   "type": "Regular"
+  },
+  {
+   "name": "Sitar",
+   "category": "Ethnic",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 0,
+   "prg": 105,
+   "type": "Regular"
+  },
+  {
+   "name": "Sitar2",
+   "category": "Ethnic",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 1,
+   "prg": 105,
+   "type": "Regular"
+  },
+  {
+   "name": "Banjo",
+   "category": "Ethnic",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 0,
+   "prg": 106,
+   "type": "Regular"
+  },
+  {
+   "name": "Shamisen",
+   "category": "Ethnic",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 0,
+   "prg": 107,
+   "type": "Regular"
+  },
+  {
+   "name": "Koto",
+   "category": "Ethnic",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 0,
+   "prg": 108,
+   "type": "Regular"
+  },
+  {
+   "name": "TaishoKoto",
+   "category": "Ethnic",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 1,
+   "prg": 108,
+   "type": "Regular"
+  },
+  {
+   "name": "Kalimba",
+   "category": "Ethnic",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 0,
+   "prg": 109,
+   "type": "Regular"
+  },
+  {
+   "name": "Bagpipe",
+   "category": "Ethnic",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 0,
+   "prg": 110,
+   "type": "Regular"
+  },
+  {
+   "name": "Fiddle",
+   "category": "Ethnic",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 0,
+   "prg": 111,
+   "type": "Regular"
+  },
+  {
+   "name": "Shanai",
+   "category": "Ethnic",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 0,
+   "prg": 112,
+   "type": "Regular"
+  },
+  {
+   "name": "TinkleBell",
+   "category": "Percussive",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 0,
+   "prg": 113,
+   "type": "Regular"
+  },
+  {
+   "name": "Agogo",
+   "category": "Percussive",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 0,
+   "prg": 114,
+   "type": "Regular"
+  },
+  {
+   "name": "SteelDrums",
+   "category": "Percussive",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 0,
+   "prg": 115,
+   "type": "Regular"
+  },
+  {
+   "name": "Woodblock",
+   "category": "Percussive",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 0,
+   "prg": 116,
+   "type": "Regular"
+  },
+  {
+   "name": "Castanets",
+   "category": "Percussive",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 1,
+   "prg": 116,
+   "type": "Regular"
+  },
+  {
+   "name": "TaikoDrum",
+   "category": "Percussive",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 0,
+   "prg": 117,
+   "type": "Regular"
+  },
+  {
+   "name": "ConcertBD",
+   "category": "Percussive",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 1,
+   "prg": 117,
+   "type": "Regular"
+  },
+  {
+   "name": "MelodicTom",
+   "category": "Percussive",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 0,
+   "prg": 118,
+   "type": "Regular"
+  },
+  {
+   "name": "MelodicTom2",
+   "category": "Percussive",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 1,
+   "prg": 118,
+   "type": "Regular"
+  },
+  {
+   "name": "SynthDrum",
+   "category": "Percussive",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 0,
+   "prg": 119,
+   "type": "Regular"
+  },
+  {
+   "name": "RhythmBoxTom",
+   "category": "Percussive",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 1,
+   "prg": 119,
+   "type": "Regular"
+  },
+  {
+   "name": "ElectricDrum",
+   "category": "Percussive",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 2,
+   "prg": 119,
+   "type": "Regular"
+  },
+  {
+   "name": "Rev.Cymbal",
+   "category": "Percussive",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 0,
+   "prg": 120,
+   "type": "Regular"
+  },
+  {
+   "name": "GtrFretNoise",
+   "category": "SoundEffect",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 0,
+   "prg": 121,
+   "type": "Regular"
+  },
+  {
+   "name": "GtrCutNoise",
+   "category": "SoundEffect",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 1,
+   "prg": 121,
+   "type": "Regular"
+  },
+  {
+   "name": "StringSlap",
+   "category": "SoundEffect",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 2,
+   "prg": 121,
+   "type": "Regular"
+  },
+  {
+   "name": "BreathNoise",
+   "category": "SoundEffect",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 0,
+   "prg": 122,
+   "type": "Regular"
+  },
+  {
+   "name": "Fl.KeyClick",
+   "category": "SoundEffect",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 1,
+   "prg": 122,
+   "type": "Regular"
+  },
+  {
+   "name": "Seashore",
+   "category": "SoundEffect",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 0,
+   "prg": 123,
+   "type": "Regular"
+  },
+  {
+   "name": "Rain",
+   "category": "SoundEffect",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 1,
+   "prg": 123,
+   "type": "Regular"
+  },
+  {
+   "name": "Thunder",
+   "category": "SoundEffect",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 2,
+   "prg": 123,
+   "type": "Regular"
+  },
+  {
+   "name": "Wind",
+   "category": "SoundEffect",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 3,
+   "prg": 123,
+   "type": "Regular"
+  },
+  {
+   "name": "Stream",
+   "category": "SoundEffect",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 4,
+   "prg": 123,
+   "type": "Regular"
+  },
+  {
+   "name": "Bubble",
+   "category": "SoundEffect",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 5,
+   "prg": 123,
+   "type": "Regular"
+  },
+  {
+   "name": "BirdTweet",
+   "category": "SoundEffect",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 0,
+   "prg": 124,
+   "type": "Regular"
+  },
+  {
+   "name": "Dog",
+   "category": "SoundEffect",
+   "group": "GM2",
+   "msb": 121,
+   "lsb": 1,
+   "prg": 124,
+   "type": "Regular"
+  }
+ ]
+}
